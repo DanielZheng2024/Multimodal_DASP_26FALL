@@ -1,0 +1,39 @@
+{
+  "state": "complete",
+  "completed": [
+    {
+      "name": "ks50_source_clean",
+      "wall_seconds": 20.898309119045734
+    },
+    {
+      "name": "ks50_source_single5",
+      "wall_seconds": 119.02000116929412
+    },
+    {
+      "name": "ks50_dasp_clean",
+      "wall_seconds": 20.16551117785275
+    },
+    {
+      "name": "ks50_dasp_single5",
+      "wall_seconds": 119.12128794007003
+    },
+    {
+      "name": "vggsound_source_clean",
+      "wall_seconds": 69.50226670131087
+    },
+    {
+      "name": "vggsound_source_single5",
+      "wall_seconds": 624.2724334280938
+    },
+    {
+      "name": "vggsound_dasp_clean",
+      "wall_seconds": 68.22940428368747
+    },
+    {
+      "name": "vggsound_dasp_single5",
+      "wall_seconds": 646.6328729055822
+    }
+  ],
+  "total_jobs": 8,
+  "results": 28
+}

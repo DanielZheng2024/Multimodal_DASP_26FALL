@@ -1,0 +1,17 @@
+START ks50_source_clean
+DONE ks50_source_clean 20.9
+START ks50_source_single5
+DONE ks50_source_single5 119.02
+START ks50_dasp_clean
+DONE ks50_dasp_clean 20.17
+START ks50_dasp_single5
+DONE ks50_dasp_single5 119.12
+START vggsound_source_clean
+DONE vggsound_source_clean 69.5
+START vggsound_source_single5
+DONE vggsound_source_single5 624.27
+START vggsound_dasp_clean
+DONE vggsound_dasp_clean 68.23
+START vggsound_dasp_single5
+DONE vggsound_dasp_single5 646.63
+BASELINE_COMPLETE

@@ -62,12 +62,13 @@ def calculate_redundancy_with_filter(embed1: torch.Tensor, embed2: torch.Tensor,
 
 @ADAPTATION_REGISTRY.register()
 class DASP(TTAMethod):
-    def __init__(self, cfg, model, num_classes):
+    def __init__(self, cfg, model, num_classes, *, observe_batch=None):
         super().__init__(cfg, model, num_classes)
         self.softmax_entropy = Entropy()
         self.delta = cfg.DASP.DELTA
         self.lambda_ent = cfg.DASP.LAMBDA_ENT
         self.lambda_kl = cfg.DASP.LAMBDA_KL
+        self.observe_batch = observe_batch
 
     def loss_calculation(self, test_input, eps: float = 1e-7):
         # z - tokens after encoder, h - embeddings before classifier
@@ -114,6 +115,8 @@ class DASP(TTAMethod):
         loss_div = (p_mean * p_mean.log()).sum()
         loss_total = loss_div + self.lambda_ent * loss_ent + self.lambda_kl * loss_kl
 
+        if self.observe_batch is not None:
+            self.observe_batch(z_a.detach(), z_v.detach(), (r_a, r_v), perform_update)
         return outputs_2, loss_total, perform_update
 
     @torch.enable_grad()

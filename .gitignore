@@ -1,0 +1,28 @@
+# Local datasets, checkpoints, runtime state, and credentials.
+/.omx/
+/.venv/
+/venv/
+/data/
+/ckpt/
+/logs/
+/output/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.tar
+*.tar.gz
+*.zip
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+/.ssh/
+# Local reading material and unpublished experimental output.
+/papers/
+/NotesAndRevise.md
+/image.png
+/experiments/results/*
+!/experiments/results/baseline-B-20261201T142133Z/

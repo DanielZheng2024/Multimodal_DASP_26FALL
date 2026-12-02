@@ -1,0 +1,122 @@
+[
+  {
+    "method": "source",
+    "corruption": {
+      "video": "gaussian_noise"
+    },
+    "samples": 2466,
+    "A_correct": 1200,
+    "B_correct": 1200,
+    "difference_in_correct": 0
+  },
+  {
+    "method": "source",
+    "corruption": {
+      "audio": "gaussian_noise"
+    },
+    "samples": 2466,
+    "A_correct": 1832,
+    "B_correct": 1833,
+    "difference_in_correct": 1
+  },
+  {
+    "method": "source",
+    "corruption": {
+      "video": "glass_blur"
+    },
+    "samples": 2466,
+    "A_correct": 1500,
+    "B_correct": 1499,
+    "difference_in_correct": -1
+  },
+  {
+    "method": "source",
+    "corruption": {
+      "audio": "traffic"
+    },
+    "samples": 2466,
+    "A_correct": 1607,
+    "B_correct": 1607,
+    "difference_in_correct": 0
+  },
+  {
+    "method": "source",
+    "corruption": {
+      "video": "fog"
+    },
+    "samples": 2466,
+    "A_correct": 1149,
+    "B_correct": 1149,
+    "difference_in_correct": 0
+  },
+  {
+    "method": "source",
+    "corruption": {
+      "audio": "rain"
+    },
+    "samples": 2466,
+    "A_correct": 1733,
+    "B_correct": 1732,
+    "difference_in_correct": -1
+  },
+  {
+    "method": "dasp",
+    "corruption": {
+      "video": "gaussian_noise"
+    },
+    "samples": 2466,
+    "A_correct": 1318,
+    "B_correct": 1318,
+    "difference_in_correct": 0
+  },
+  {
+    "method": "dasp",
+    "corruption": {
+      "audio": "gaussian_noise"
+    },
+    "samples": 2466,
+    "A_correct": 1850,
+    "B_correct": 1850,
+    "difference_in_correct": 0
+  },
+  {
+    "method": "dasp",
+    "corruption": {
+      "video": "glass_blur"
+    },
+    "samples": 2466,
+    "A_correct": 1691,
+    "B_correct": 1691,
+    "difference_in_correct": 0
+  },
+  {
+    "method": "dasp",
+    "corruption": {
+      "audio": "traffic"
+    },
+    "samples": 2466,
+    "A_correct": 1753,
+    "B_correct": 1753,
+    "difference_in_correct": 0
+  },
+  {
+    "method": "dasp",
+    "corruption": {
+      "video": "fog"
+    },
+    "samples": 2466,
+    "A_correct": 1576,
+    "B_correct": 1576,
+    "difference_in_correct": 0
+  },
+  {
+    "method": "dasp",
+    "corruption": {
+      "audio": "rain"
+    },
+    "samples": 2466,
+    "A_correct": 1778,
+    "B_correct": 1778,
+    "difference_in_correct": 0
+  }
+]

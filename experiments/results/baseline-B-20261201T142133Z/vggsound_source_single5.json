@@ -1,0 +1,78 @@
+{
+  "dataset": "vggsound",
+  "method": "source",
+  "seed": 1,
+  "setting": "reset_each_shift",
+  "batch_size": 64,
+  "num_workers": 4,
+  "mixed_precision": true,
+  "checkpoint": "ckpt/cav-mae-ft-vgg.pth",
+  "rows": [
+    {
+      "corruption": {
+        "video": "gaussian_noise"
+      },
+      "severity": 5,
+      "samples": 14046,
+      "correct": 7437,
+      "accuracy_percent": 52.94745835113199,
+      "elapsed_seconds": 62.51463725604117,
+      "peak_allocated_MiB": 2464.15185546875
+    },
+    {
+      "corruption": {
+        "audio": "gaussian_noise"
+      },
+      "severity": 5,
+      "samples": 14046,
+      "correct": 5225,
+      "accuracy_percent": 37.19920261996298,
+      "elapsed_seconds": 58.332935623824596,
+      "peak_allocated_MiB": 2464.15185546875
+    },
+    {
+      "corruption": {
+        "video": "glass_blur"
+      },
+      "severity": 5,
+      "samples": 14046,
+      "correct": 8036,
+      "accuracy_percent": 57.21201765627225,
+      "elapsed_seconds": 60.47781447507441,
+      "peak_allocated_MiB": 2464.15185546875
+    },
+    {
+      "corruption": {
+        "audio": "traffic"
+      },
+      "severity": 5,
+      "samples": 14046,
+      "correct": 2980,
+      "accuracy_percent": 21.216004556457353,
+      "elapsed_seconds": 183.62332782708108,
+      "peak_allocated_MiB": 2464.15185546875
+    },
+    {
+      "corruption": {
+        "video": "fog"
+      },
+      "severity": 5,
+      "samples": 14046,
+      "correct": 7786,
+      "accuracy_percent": 55.43215150220704,
+      "elapsed_seconds": 57.55112210661173,
+      "peak_allocated_MiB": 2464.15185546875
+    },
+    {
+      "corruption": {
+        "audio": "rain"
+      },
+      "severity": 5,
+      "samples": 14046,
+      "correct": 3061,
+      "accuracy_percent": 21.792681190374484,
+      "elapsed_seconds": 193.47563516534865,
+      "peak_allocated_MiB": 2464.15185546875
+    }
+  ]
+}

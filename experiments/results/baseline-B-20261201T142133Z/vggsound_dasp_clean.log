@@ -1,0 +1,77 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+[26/12/01 14:37:51] [conf.py:  272]: PyTorch Version: torch=2.7.0+cu128, cuda=12.8, cudnn=90701
+[26/12/01 14:37:51] [conf.py:  273]: ABPEM:
+  LAMBDA_ATTN: 1.0
+  LAMBDA_BAL: 1.0
+  LAMBDA_ENT: 1.0
+  PRIME_ENT_K: 8
+CKPT_DIR: ./ckpt
+CORRUPTION:
+  DATASET: vggsound
+  DOMAIN_SEQUENCE: [{}]
+  NUM_EX: -1
+  SEVERITY: [0]
+CUDNN:
+  BENCHMARK: True
+DASP:
+  DELTA: 0.05
+  LAMBDA_ENT: 0.8
+  LAMBDA_KL: 1.0
+DATA_DIR: ./data
+DETERMINISM: False
+EATA:
+  D_MARGIN: 0.05
+  FISHER_ALPHA: 2000.0
+  MARGIN_E0: 0.4
+GPU_ID: 0
+LOG_DEST: dasp_261201_143751.txt
+LOG_TIME: 261201_143751
+MIXED_PRECISION: True
+MODEL:
+  ADAPTATION: dasp
+  ARCH: cav-mae-ft
+  CKPT_PATH: ckpt/cav-mae-ft-vgg.pth
+  EPISODIC: False
+  RESET_AFTER_NUM_UPDATES: 0
+OPTIM:
+  BETA: 0.9
+  DAMPENING: 0.0
+  LR: 0.0001
+  METHOD: Adam
+  MOMENTUM: 0.9
+  NESTEROV: True
+  STEPS: 1
+  WD: 0.0
+PRINT_EVERY: 25
+RNG_SEED: 1
+SAR:
+  RESET_CONSTANT_EM: 0.2
+SAVE_DIR: /workspace/DASP/logs/baseline-B-20261201T142133Z/details/dasp_vggsound_261201_143751
+SETTING: reset_each_shift
+TEST:
+  BATCH_SIZE: 64
+  DEBUG: False
+  NUM_WORKERS: 4
+  WINDOW_LENGTH: 1
+TSA:
+  CONF_THRE: 0.95
+  GUMBEL_SOFTMAX_TAU: 0.001
+  LOSS_COEFF: 0.5
+[26/12/01 14:37:54] [model.py:   26]: load cav-mae finetuned weights from ckpt/cav-mae-ft-vgg.pth
+[26/12/01 14:37:54] [model.py:   27]: missing keys: [], unexpected keys: []
+[26/12/01 14:37:54] [base.py:  111]: #Trainable/total parameters: 1,277,952/166,017,333, Ratio: 0.770% 
+[26/12/01 14:37:54] [test_time.py:   39]: Successfully prepared test-time adaptation method: dasp
+[26/12/01 14:37:54] [test_time.py:   43]: Using vggsound_c with the following domain sequence: [{}]
+[26/12/01 14:37:54] [test_time.py:   63]: resetting model
+[26/12/01 14:38:03] [eval_utils.py:   30]: #batches=25     #samples=1600      accuracy = 64.00%
+[26/12/01 14:38:11] [eval_utils.py:   30]: #batches=50     #samples=3200      accuracy = 63.03%
+[26/12/01 14:38:17] [eval_utils.py:   30]: #batches=75     #samples=4800      accuracy = 63.73%
+[26/12/01 14:38:24] [eval_utils.py:   30]: #batches=100    #samples=6400      accuracy = 63.67%
+[26/12/01 14:38:30] [eval_utils.py:   30]: #batches=125    #samples=8000      accuracy = 63.76%
+[26/12/01 14:38:37] [eval_utils.py:   30]: #batches=150    #samples=9600      accuracy = 63.56%
+[26/12/01 14:38:43] [eval_utils.py:   30]: #batches=175    #samples=11200     accuracy = 63.57%
+[26/12/01 14:38:49] [eval_utils.py:   30]: #batches=200    #samples=12800     accuracy = 63.56%
+BASELINE_RESULT {"corruption": {}, "severity": 0, "samples": 14046, "correct": 8883, "accuracy_percent": 63.242204186245196, "elapsed_seconds": 60.466513227671385, "peak_allocated_MiB": 2474.31494140625}
+[26/12/01 14:38:55] [test_time.py:   97]: vggsound accuracy % [{}-0][#samples=14046]: 63.24%
+[26/12/01 14:38:55] [test_time.py:  102]: mean accuracy: 63.24%

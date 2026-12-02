@@ -1,0 +1,67 @@
+[26/12/01 14:23:58] [conf.py:  272]: PyTorch Version: torch=2.7.0+cu128, cuda=12.8, cudnn=90701
+[26/12/01 14:23:58] [conf.py:  273]: ABPEM:
+  LAMBDA_ATTN: 1.0
+  LAMBDA_BAL: 1.0
+  LAMBDA_ENT: 1.0
+  PRIME_ENT_K: 8
+CKPT_DIR: ./ckpt
+CORRUPTION:
+  DATASET: ks50
+  DOMAIN_SEQUENCE: [{}]
+  NUM_EX: -1
+  SEVERITY: [0]
+CUDNN:
+  BENCHMARK: True
+DASP:
+  DELTA: 0.05
+  LAMBDA_ENT: 0.5
+  LAMBDA_KL: 1.0
+DATA_DIR: ./data
+DETERMINISM: False
+EATA:
+  D_MARGIN: 0.05
+  FISHER_ALPHA: 2000.0
+  MARGIN_E0: 0.4
+GPU_ID: 0
+LOG_DEST: dasp_261201_142358.txt
+LOG_TIME: 261201_142358
+MIXED_PRECISION: True
+MODEL:
+  ADAPTATION: dasp
+  ARCH: cav-mae-ft
+  CKPT_PATH: ckpt/cav-mae-ft-ks50.pth
+  EPISODIC: False
+  RESET_AFTER_NUM_UPDATES: 0
+OPTIM:
+  BETA: 0.9
+  DAMPENING: 0.0
+  LR: 0.0001
+  METHOD: Adam
+  MOMENTUM: 0.9
+  NESTEROV: True
+  STEPS: 1
+  WD: 0.0
+PRINT_EVERY: 25
+RNG_SEED: 1
+SAR:
+  RESET_CONSTANT_EM: 0.2
+SAVE_DIR: /workspace/DASP/logs/baseline-B-20261201T142133Z/details/dasp_ks50_261201_142358
+SETTING: reset_each_shift
+TEST:
+  BATCH_SIZE: 64
+  DEBUG: False
+  NUM_WORKERS: 4
+  WINDOW_LENGTH: 1
+TSA:
+  CONF_THRE: 0.95
+  GUMBEL_SOFTMAX_TAU: 0.001
+  LOSS_COEFF: 0.5
+[26/12/01 14:24:01] [model.py:   26]: load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+[26/12/01 14:24:01] [model.py:   27]: missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+[26/12/01 14:24:01] [base.py:  111]: #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+[26/12/01 14:24:01] [test_time.py:   39]: Successfully prepared test-time adaptation method: dasp
+[26/12/01 14:24:01] [test_time.py:   43]: Using ks50_c with the following domain sequence: [{}]
+[26/12/01 14:24:01] [test_time.py:   63]: resetting model
+[26/12/01 14:24:09] [eval_utils.py:   30]: #batches=25     #samples=1600      accuracy = 81.75%
+[26/12/01 14:24:14] [test_time.py:   97]: ks50 accuracy % [{}-0][#samples=2466]: 82.24%
+[26/12/01 14:24:14] [test_time.py:  102]: mean accuracy: 82.24%

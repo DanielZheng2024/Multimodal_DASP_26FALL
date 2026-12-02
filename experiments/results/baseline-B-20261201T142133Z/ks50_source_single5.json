@@ -1,0 +1,78 @@
+{
+  "dataset": "ks50",
+  "method": "source",
+  "seed": 1,
+  "setting": "reset_each_shift",
+  "batch_size": 64,
+  "num_workers": 4,
+  "mixed_precision": true,
+  "checkpoint": "ckpt/cav-mae-ft-ks50.pth",
+  "rows": [
+    {
+      "corruption": {
+        "video": "gaussian_noise"
+      },
+      "severity": 5,
+      "samples": 2466,
+      "correct": 1200,
+      "accuracy_percent": 48.661800486618006,
+      "elapsed_seconds": 12.302002780139446,
+      "peak_allocated_MiB": 2462.6005859375
+    },
+    {
+      "corruption": {
+        "audio": "gaussian_noise"
+      },
+      "severity": 5,
+      "samples": 2466,
+      "correct": 1833,
+      "accuracy_percent": 74.330900243309,
+      "elapsed_seconds": 11.68964865989983,
+      "peak_allocated_MiB": 2462.6005859375
+    },
+    {
+      "corruption": {
+        "video": "glass_blur"
+      },
+      "severity": 5,
+      "samples": 2466,
+      "correct": 1499,
+      "accuracy_percent": 60.786699107866994,
+      "elapsed_seconds": 14.28849077038467,
+      "peak_allocated_MiB": 2462.6005859375
+    },
+    {
+      "corruption": {
+        "audio": "traffic"
+      },
+      "severity": 5,
+      "samples": 2466,
+      "correct": 1607,
+      "accuracy_percent": 65.16626115166261,
+      "elapsed_seconds": 30.392398610711098,
+      "peak_allocated_MiB": 2462.6005859375
+    },
+    {
+      "corruption": {
+        "video": "fog"
+      },
+      "severity": 5,
+      "samples": 2466,
+      "correct": 1149,
+      "accuracy_percent": 46.59367396593674,
+      "elapsed_seconds": 11.781923685222864,
+      "peak_allocated_MiB": 2462.6005859375
+    },
+    {
+      "corruption": {
+        "audio": "rain"
+      },
+      "severity": 5,
+      "samples": 2466,
+      "correct": 1732,
+      "accuracy_percent": 70.23519870235198,
+      "elapsed_seconds": 30.676188487559557,
+      "peak_allocated_MiB": 2462.6005859375
+    }
+  ]
+}

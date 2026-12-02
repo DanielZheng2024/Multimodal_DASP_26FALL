@@ -1,0 +1,60 @@
+{
+  "source_base": "f43db39",
+  "protocol": "clean and six prepared severity-5 single-modality corruptions; reset per corruption; seed 1; full test sets",
+  "conditions": [
+    {
+      "video": "gaussian_noise"
+    },
+    {
+      "audio": "gaussian_noise"
+    },
+    {
+      "video": "glass_blur"
+    },
+    {
+      "audio": "traffic"
+    },
+    {
+      "video": "fog"
+    },
+    {
+      "audio": "rain"
+    }
+  ],
+  "checkpoint_sha256": {
+    "ckpt/cav-mae-ft-ks50.pth": "d850fcc147bbecd9c01b612b54021481b1007ce8cfe4975424cf292683138789",
+    "ckpt/cav-mae-ft-vgg.pth": "39ae5324aa39c6e87868a914424706505c611d899a124235a2eaf4bde3804527"
+  },
+  "code_and_manifest_sha256": {
+    ".source-commit": "cac49d6c9a04e043e7f154485238c93cb31cfde6f302890a39c13ffffe720766",
+    "conf.py": "d4988472a077eeccdba3d7b665690189733c973a60057b6d8af79f188f3ccce2",
+    "test_time.py": "04df71f4ce766340e775aab826ed8425a9a9a4012f39ce267791b945dc447ac9",
+    "utils/eval_utils.py": "dfc182cb879f21da7221f31de7e0188208625c23d4d5a7ff0e65757fe4d71108",
+    "methods/base.py": "5175ef230c1e9d8e09e6473f07c8edcf2e36a98c44a6772bc710f7dbdcc70dd5",
+    "methods/source.py": "ac0b2a3dd632bb7f974d7300e8b1467598a135cddf6f2a43afdfb736b69d086f",
+    "methods/dasp.py": "214336781bc19114260c44145edba88cfa5dc4748cfc4ee4efce292e48323024",
+    "models/model.py": "d8fe6e0ae6aa67144da1e3f911287fccc708f1ee34df01241a22c6ee6df163d2",
+    "models/cav_mae.py": "3e98270ce4d7f0eda33d4250bc6d05e8988cd151bf07ecb79fe63276c7e872be",
+    "datasets/AudiosetDataset.py": "0fd65ed52027e57ef8ee8123cad81b4e1fac5c14141c86f22cbd5eecca1d09db",
+    "datasets/corruption_datasets.py": "63eeb6ea1ef8e35d167b1c81017e98fb2fe7156074e6f3ed6a762a14d2a7c4b6",
+    "datasets/data_loading.py": "5bfb0f0e27ab970e02833a35b0c5e7750a5ee944d249221231b5b3094bec1cac",
+    "preprocess/make_corruptions_audio.py": "3e68a640320bf411e997c97422430cd4f25d8d6aab0ccae0784be222114df2a5",
+    "prep/run_dual.py": "2abe03391a590cd20a17cf6da4d21a241e655ec4086ef8d4507f882f13fe46da",
+    "cfgs/ks50_c/dasp.yaml": "949090baa2b0024c313e50262faccb8d9f08511a38b713af46127d3d689bff80",
+    "cfgs/vggsound_c/dasp.yaml": "651ffc648b3f58b8c984792b5b5de6a87355c7ee4f8cc99916339bc43f91ee0d",
+    "datasets/ks50_list/test_list.json": "b26bbb481688075a292ec14385c9f19cb5de9695dda766fcc9c5cf64d864db4b",
+    "datasets/ks50_list/class_labels_indices.csv": "8c06f29978239fbc4939be030ade1e87ba1ff5bfe89bad7970397d17cc21b5fa",
+    "datasets/vggsound_list/test_list.json": "a1cb923d2b3f683d37cac3adefa44ec030bf3b288a10bd3a6379add6ecc49af8",
+    "datasets/vggsound_list/class_labels_indices.csv": "676fce3e98ba7902aa5a76d6fc8f986a240217de53f4403446fa061dd6e3d870"
+  },
+  "noise_sha256": {
+    "preprocess/noisy_audios/crowd.wav": "c930f3ac9dfdb9b79b679534ce05d6ffad3986fe1ed521740a972b492dd10ea3",
+    "preprocess/noisy_audios/rain.wav": "5ec07562c87a3e24a2dcdf054ee326dd3ddcb87e1b76e9ad7f37b3c9ae22df72",
+    "preprocess/noisy_audios/thunder.wav": "f5c11ff6c5bf4b17d971cc76498ebe4429c74f844cdbec844442c2f0dc32db48",
+    "preprocess/noisy_audios/traffic.wav": "e5417b97e818cb1fed328d62d3d72095d57a4c896124dc4e90e4c86df1c0e85d",
+    "preprocess/noisy_audios/wind.wav": "a67bd0d10d50a99c90b9e0fecbf4c9dfcfc2346bc1e465919370ac7f2459b987"
+  },
+  "dasp_observer": "optional observer present in workspace, disabled for all baseline runs",
+  "vggsound_external_noise": "official overlay in memory via prep/run_dual.py",
+  "model_change": "none"
+}

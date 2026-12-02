@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.wav binary
+# Preserve archived bytes so their historical SHA-256 manifest remains valid.
+experiments/results/baseline-B-20261201T142133Z/** -text

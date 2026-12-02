@@ -1,0 +1,104 @@
+{
+  "verified_date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "archive": {
+    "archive_files_verified": 39,
+    "condition_rows_verified": 28,
+    "historical_source_files_matched": 19,
+    "noise_assets_matched": 5,
+    "historical_wrapper_not_in_publication": "prep/run_dual.py",
+    "replacement": "experiments/baseline/audio_overlay.py; GPU replay of new runner not yet performed",
+    "source_hash_policy": "Exact SHA or LF/CRLF normalization only; archived files require exact bytes",
+    "datasets": {
+      "ks50": {
+        "samples_per_condition": 2466,
+        "source_clean": 82.23844282238443,
+        "dasp_clean": 82.23844282238443,
+        "source_corruption_mean": 60.96242227629089,
+        "dasp_corruption_mean": 67.35604217356043,
+        "gain_percentage_points": 6.393619897269538
+      },
+      "vggsound": {
+        "samples_per_condition": 14046,
+        "source_clean": 63.242204186245196,
+        "dasp_clean": 63.242204186245196,
+        "source_corruption_mean": 40.96658597940102,
+        "dasp_corruption_mean": 47.38952964070435,
+        "gain_percentage_points": 6.422943661303336
+      }
+    },
+    "all_checks_passed": true
+  },
+  "audio_overlay": {
+    "cases": [
+      {
+        "corruption": "traffic",
+        "samples": 2400,
+        "severity": 1,
+        "wav_sha256": "685b2ef973759811b9325318ad3741d651625b2786635ff3c2a738c5b4566991",
+        "bytes_equal": true
+      },
+      {
+        "corruption": "traffic",
+        "samples": 2400,
+        "severity": 5,
+        "wav_sha256": "fca2df5c0e417bfdd1fbd1e7a5e1ca7ed71a765ddbc53958c0b39dc7bacdc330",
+        "bytes_equal": true
+      },
+      {
+        "corruption": "traffic",
+        "samples": 16000,
+        "severity": 1,
+        "wav_sha256": "6b5278eff059c25b4aefbbdad107c1d54192fb7cb0e146f4b2ea89913267bf07",
+        "bytes_equal": true
+      },
+      {
+        "corruption": "traffic",
+        "samples": 16000,
+        "severity": 5,
+        "wav_sha256": "5b3a6d6204bd337404742bc4245367d1c3dc623f1be5ace9c3ce7593126c721a",
+        "bytes_equal": true
+      },
+      {
+        "corruption": "rain",
+        "samples": 2400,
+        "severity": 1,
+        "wav_sha256": "7668c3d84152aba7ae922cd115008cd9d1944588db889de8f8dbf557e7cfb1c7",
+        "bytes_equal": true
+      },
+      {
+        "corruption": "rain",
+        "samples": 2400,
+        "severity": 5,
+        "wav_sha256": "4e750341d1911de58de14a7e47311a32ed114e4fe41f5584c6185458eda822f0",
+        "bytes_equal": true
+      },
+      {
+        "corruption": "rain",
+        "samples": 16000,
+        "severity": 1,
+        "wav_sha256": "488e335d0ffe0704e5b43fea4032e317764751a34d29dcbdcc380e7d45e8b171",
+        "bytes_equal": true
+      },
+      {
+        "corruption": "rain",
+        "samples": 16000,
+        "severity": 5,
+        "wav_sha256": "edc1947caf0d54b0a90030cfc64a9b3e40ab79f645544b0dba5ae0ee1b4ddd45",
+        "bytes_equal": true
+      }
+    ],
+    "all_passed": true,
+    "scope": "PCM WAV equivalence; not a GPU inference replay"
+  },
+  "portable_runner_command_jobs": 8,
+  "syntax_checked_files": [
+    "experiments/baseline/audio_overlay.py",
+    "experiments/baseline/check_audio_overlay.py",
+    "experiments/baseline/record_run.py",
+    "experiments/baseline/run.py",
+    "experiments/baseline/verify_results.py"
+  ],
+  "gpu_replay_of_portable_runner": false,
+  "scope_note": "Published measurements are archived baseline results. This check does not rerun GPU inference."
+}

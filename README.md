@@ -1,129 +1,38 @@
-# <div align="center">✨Decoupling Stability and Plasticity for Multi-Modal Test-Time Adaptation</div>
+# Multimodal_DASP_26FALL
 
-<div align="center">
-<a href="https://arxiv.org/abs/2603.00574" target="_blank">
-    <img alt="arXiv" src="https://img.shields.io/badge/arXiv-paper_DASP-red?logo=arxiv" height="20" />
-</a>
-</div>
+DASP 多模态测试时适应复现项目。目前研究重点为 **Kinetics50 单模态受损**。
 
-</p>
+本仓库基于 [he4cs/DASP](https://github.com/he4cs/DASP) 的 `f43db39`，保留原作者提交历史。本次发布包括原版 Source/DASP baseline、运行与校验工具以及已完成实验的原始结果。
 
-<div align="center">
-<p align="center">
-  <img src="assets/pipeline.png" width="100%" height="100%" />
-</p>
-</div>
+- [项目状态、历史尝试与下一步](PROJECT_STATE.md)
+- [Baseline 环境、数据、运行命令和验证范围](docs/BASELINE.md)
+- [Baseline 逐条件结果](experiments/results/baseline-B-20261201T142133Z/results.csv)
+- [原作者文档与论文引用](docs/UPSTREAM_README.md)
 
-## 📢 News
-- **[2026-3-05]** 🔍 Codebase released!
-- **[2026-3-03]** 📄 Paper available on [arXiv](https://arxiv.org/abs/2603.00574).
-- **[2026-2-21]** 🎉 **DASP** has been accepted at **CVPR 2026**!
+## 已完成的 baseline
 
-## 🚀 Quick Start
+| 数据集 | Source 受损均值 % | DASP 受损均值 % | 增益（百分点） | 干净准确率 % |
+|---|---:|---:|---:|---:|
+| Kinetics50 | 60.96 | 67.36 | +6.39 | 82.24 |
+| VGGSound | 40.97 | 47.39 | +6.42 | 63.24 |
 
-### 1. Installation
-``` bash
-conda create -n dasp python=3.10 -y
-conda activate dasp
-pip install -r requirements.txt
+协议：六种5级单模态损坏、每域重置、种子1；每条件分别2,466/14,046视频。干净准确率两种方法相同。以上不是论文全部损坏类型/强度的完整均值。
+
+## 使用
+
+按[复现说明](docs/BASELINE.md)准备环境、数据和权重后：
+
+```bash
+python experiments/baseline/run.py --datasets ks50
+python experiments/baseline/run.py --datasets ks50 vggsound
 ```
 
-### 2. Preparation
-We evaluate Multi-Modal Test-Time Adaptation on the **VGGSound-C** and **Kinetics50-C** benchmarks, following the [READ (ICLR 2024)](https://github.com/XLearning-SCU/2024-ICLR-READ) protocol.
+无需GPU即可复核历史归档：
 
-#### 📂 External Resources
-
-| **Item**                  | **Source**                                                                                               |
-| ------------------------- | -------------------------------------------------------------------------------------------------------- |
-| **Benchmark Datasets**    | [Google Drive](https://drive.google.com/drive/folders/1SWkNwTqI08xbNJgz-YU2TwWHPn5Q4z5b?usp=sharing) / [Baidu Cloud](https://pan.baidu.com/s/1Xo3IxQyd_fkzMVofDWKYVw?pwd=fnha)    |
-| **Kinetics50 Checkpoint**   | [cav-mae-ft-vgg.pth](https://drive.google.com/file/d/1m38uCAfwL--RP6rWtOvGee4i2SfAzbjl/view?usp=sharing) |
-| **VGGSound Checkpoint** | [cav-mae-ft-ks50.pth](https://www.dropbox.com/s/dl/f4wrbxv2unewss9/vgg_65.5.pth)                         |
-
-
-#### 🏗️ Directory Structure
-Please ensure your workspace is organized as follows:
-```
-├── ckpt/
-│   ├── cav-mae-ft-ks50.pth     # Renamed from cav_mae_ks50.pth
-│   └── cav-mae-ft-vgg.pth      # Renamed from vgg_65.5.pth
-├── data/
-│   ├── Kinetics50/             # Extracted from Kinetics50.zip
-│   │   ├── audio_val256_k=50/
-│   │   └── image_mulframe_val256_k=50/
-│   └── VGGSound/               # Extracted from VGGSound.zip
-│       ├── audio_test/
-│       └── image_mulframe_test/
-└── preprocess/
-    ├── frost_images/
-    └── noisy_audios/         # Extracted from NoisyAudios.zip
+```bash
+python experiments/baseline/verify_results.py
 ```
 
-#### 🛠️ Data Preprocessing
-To evaluate robustness, you must generate synthetic corruptions for video or audio modalities.
+新可移植入口已做静态及音频处理等价检查，尚未重新执行完整GPU评测；这里发布的是历史完成结果。数据集和模型权重不纳入Git，原仓库附带的噪声/图像素材保留。
 
-**Video Corruptions**
-``` bash
-python ./preprocess/make_corruptions_image.py \
-    --corruption 'all' \
-    --severity [5/4/3/2/1] \
-    --data_path 'data/Kinetics50/image_mulframe_val256_k=50' \
-    --save_path 'data/Kinetics50/image_mulframe_val256_k=50-C'
-```
-**Audio Corruptions**
-``` bash
-python ./preprocess/make_corruptions_audio.py \
-    --corruption 'all' \
-    --severity [5/4/3/2/1] \
-    --data_path 'data/Kinetics50/audio_val256_k=50' \
-    --save_path 'data/Kinetics50/audio_val256_k=50-C' \
-    --noise_path 'preprocess/noisy_audios'
-```
-
-### 3. Evaluation
-Run the following command using the provided configuration files. You can choose between `reset_each_shift` or `continual` adaptation settings.
-``` bash
-python test_time.py \
-    --cfg cfgs/[ks50_c/vggsound_c]/[dasp/read/abpem/tsa/pta].yaml \
-    SETTING [reset_each_shift/continual]
-```
-
-#### ⚙️ Customizing Domain Sequences
-You can easily configure the sequence of domain shifts (corruptions) by modifying the `DOMAIN_SEQUENCE` list within the respective configuration YAML files. We provide three standard scenarios (interleaved, video-only, audio-only) that you can uncomment as needed:
-
-``` yaml
-CORRUPTION:
-  DATASET: ks50
-  NUM_EX: -1
-  SEVERITY:
-    - 5
-  DOMAIN_SEQUENCE:
-    # S1: interleaved modality corruptions
-    - {'video': 'gaussian_noise'}
-    - {'video': 'shot_noise'}
-    - {'audio': 'gaussian_noise'}
-    # ...
-
-    # S2: video corruptions only
-    # - {'video': 'gaussian_noise'}
-    # - {'video': 'shot_noise'}
-    # ...
-
-    # S3: audio corruptions only
-    # - {'audio': 'gaussian_noise'}
-    # - {'audio': 'traffic'}
-    # ...
-```
-
-## 🙏 Acknowledge
-This work is implemented based on [test-time-adaptation](https://github.com/mariodoebler/test-time-adaptation). We greatly appreciate their valuable contributions to the community.
-
-## 📚 Citation
-If you find our work useful for your research, please cite:
-``` bibtex
-@article{he2026decoupling,
-    title={Decoupling Stability and Plasticity for Multi-Modal Test-Time Adaptation}, 
-    author={Yongbo He and Zirun Guo and Tao Jin},
-    journal={arXiv preprint arXiv:2603.00574},
-    year={2026}
-}
-```
+失败改动、学习率×4及其结果**只记录在`PROJECT_STATE.md`**，不包含对应实验实现；默认baseline学习率与算法保持原设置。
