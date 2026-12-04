@@ -26,3 +26,15 @@ __pycache__/
 /image.png
 /experiments/results/*
 !/experiments/results/baseline-B-20261201T142133Z/
+# Experimental branch: explicitly archived measurements only.
+!/experiments/results/ks50-single-20261130T070138Z/
+!/experiments/results/ks50-adaptation-20261201T155139Z/
+!/experiments/results/ks50-dynamics-20261201T161220Z/
+!/experiments/results/ks50-methods-20261202T154213Z/
+!/experiments/results/ks50-pairing-20261202T155915Z/
+!/experiments/results/ks50-fusion-20261202T162912Z/
+!/experiments/results/ks50-tokens-20261204T071953Z/
+# Process handles and launch bookkeeping remain local, including in archives.
+/experiments/results/**/pid
+/experiments/results/**/*process*.json
+/experiments/results/**/launch-status.json

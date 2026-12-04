@@ -1,0 +1,9 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-02 16:22:54,375 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-02 16:22:54,375 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-02 16:22:54,473 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+RESULT {"suite": "novel", "phase": "holdout", "seed": 1, "variant": "baseline", "condition": "video_contrast", "correct": 1114, "n": 1968, "seconds": 11.481323638930917}
+RESULT {"suite": "novel", "phase": "holdout", "seed": 1, "variant": "baseline", "condition": "audio_crowd", "correct": 1402, "n": 1968, "seconds": 28.654625198803842}
+RESULT {"suite": "novel", "phase": "holdout", "seed": 1, "variant": "baseline", "condition": "clean", "correct": 1620, "n": 1968, "seconds": 9.985073026269674}
+COMPLETE {"corrupt_mean": 0.6392276422764227, "clean": 0.823170731707317, "seconds": 50.12102186400443, "peak_MiB": 3595.259765625}

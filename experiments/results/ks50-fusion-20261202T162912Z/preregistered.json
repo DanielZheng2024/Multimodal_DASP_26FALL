@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-02T16:29:12.754908+00:00",
+  "development_seed": 1,
+  "confirmation_seeds": [
+    1,
+    2,
+    3
+  ],
+  "selection_rule": "Choose at most one of directed_lr1/directed_lr4/soft_directed_lr4 by six-condition dev accuracy; require >=0.3pp over plastic_lr4, >=0.2pp over original, clean drop <=0.5pp. No further search. This final family is frozen before reviewing reserved-condition accuracy.",
+  "confirmation_rule": "Selected method: existing 1968-video holdout, 3 seeds, original six and reserved two corruptions; frozen. Reuse identical protocol/code B references if baseline dev predictions match and LR4 differs by <=1 prediction, otherwise rerun references. Single-seed source_plain/source_directed/bidirectional ablations in both suites. No additional full evaluation.",
+  "mask_rule": "Original DASP redundancy gate only. Hard: reliable queries cannot read damaged keys; reverse allowed. Soft: attention factor r_reliable/r_damaged. Bidirectional blocks both directions. No additional parameters.",
+  "readout": "Same original joint average pooling and classifier, loss and stable/plastic adaptation unchanged; predictions scored before updating.",
+  "bounded_scope": "Kinetics50, single-modality corruption only; last new method family in this session."
+}

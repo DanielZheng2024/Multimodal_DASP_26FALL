@@ -1,0 +1,56 @@
+{
+  "state": "complete",
+  "jobs": [
+    {
+      "variant": "baseline",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics_probe.py",
+        "--variant",
+        "baseline",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z/probe-v2",
+        "--previous",
+        "/workspace/DASP/logs/ks50-adaptation-20261201T155139Z"
+      ],
+      "state": "complete",
+      "exit_code": 0,
+      "seconds": 43.25316068902612
+    },
+    {
+      "variant": "plastic_linear384",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics_probe.py",
+        "--variant",
+        "plastic_linear384",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z/probe-v2",
+        "--previous",
+        "/workspace/DASP/logs/ks50-adaptation-20261201T155139Z"
+      ],
+      "state": "complete",
+      "exit_code": 0,
+      "seconds": 34.58381113409996
+    },
+    {
+      "variant": "plastic_relu384",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics_probe.py",
+        "--variant",
+        "plastic_relu384",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z/probe-v2",
+        "--previous",
+        "/workspace/DASP/logs/ks50-adaptation-20261201T155139Z"
+      ],
+      "state": "complete",
+      "exit_code": 0,
+      "seconds": 34.98199698701501
+    }
+  ]
+}

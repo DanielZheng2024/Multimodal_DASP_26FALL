@@ -1,0 +1,9 @@
+{
+  "video_gaussian": 0,
+  "audio_gaussian": 0,
+  "video_glass": 0,
+  "audio_traffic": 0,
+  "video_fog": 0,
+  "audio_rain": 0,
+  "clean": 0
+}

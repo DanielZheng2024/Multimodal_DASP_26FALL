@@ -1,0 +1,60 @@
+{
+  "state": "complete",
+  "created_utc": "2026-12-01T16:38:41.603230+00:00",
+  "jobs": [
+    {
+      "variant": "baseline",
+      "run_dir": "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "full",
+        "--seed",
+        "1",
+        "--variant",
+        "baseline",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "exit_code": 0,
+      "seconds": 132.81822736375034
+    },
+    {
+      "variant": "plastic_lr4",
+      "run_dir": "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "full",
+        "--seed",
+        "1",
+        "--variant",
+        "plastic_lr4",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "previous_attempt": {
+        "state": "interrupted_by_user",
+        "archive": "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z/interrupted/before-resume-20261202T150504Z"
+      },
+      "resumed_utc": "2026-12-02T15:05:04.344642+00:00",
+      "exit_code": 0,
+      "seconds": 147.80651019513607
+    }
+  ],
+  "rule": "Full seed-1 check only for fixed candidates whose three confirmation seeds all improve over original. A feature-cap candidate must also improve over plastic_lr4 on average. This is descriptive, not a new independent test.",
+  "paused_utc": "2026-12-01T16:51:29.451420+00:00",
+  "pause_reason": "User requested pause before server shutdown",
+  "resumed_utc": "2026-12-02T15:05:04.337287+00:00",
+  "resume_script_sha256": "3ac4f5b5716f43e6cd37e681273315813221c145849c4dd59a8e82eab9db0fe4",
+  "resume_note": "Restart interrupted online adaptation from initialization; completed jobs reused unchanged",
+  "seconds": 280.6247375588864,
+  "resume_seconds": 147.82087120600045,
+  "finished_utc": "2026-12-02T15:07:32.165515+00:00"
+}

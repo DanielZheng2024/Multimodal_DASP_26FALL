@@ -1,0 +1,37 @@
+{
+  "video_gaussian": {
+    "baseline_prediction_mismatches": 0,
+    "baseline_correct_difference": 0,
+    "candidate_gain_pp": 0.44606650446066504
+  },
+  "audio_gaussian": {
+    "baseline_prediction_mismatches": 0,
+    "baseline_correct_difference": 0,
+    "candidate_gain_pp": -1.094890510948905
+  },
+  "video_glass": {
+    "baseline_prediction_mismatches": 0,
+    "baseline_correct_difference": 0,
+    "candidate_gain_pp": 0.36496350364963503
+  },
+  "audio_traffic": {
+    "baseline_prediction_mismatches": 0,
+    "baseline_correct_difference": 0,
+    "candidate_gain_pp": 0.20275750202757503
+  },
+  "video_fog": {
+    "baseline_prediction_mismatches": 0,
+    "baseline_correct_difference": 0,
+    "candidate_gain_pp": 1.70316301703163
+  },
+  "audio_rain": {
+    "baseline_prediction_mismatches": 0,
+    "baseline_correct_difference": 0,
+    "candidate_gain_pp": -0.48661800486618007
+  },
+  "clean": {
+    "baseline_prediction_mismatches": 0,
+    "baseline_correct_difference": 0,
+    "candidate_gain_pp": 0.0
+  }
+}

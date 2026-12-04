@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-12-02T16:09:28.126274+00:00",
+  "method": "context_self_lr4",
+  "ratios": {
+    "video_gaussian": 1.2132485262616215,
+    "audio_gaussian": 1.036924883351258
+  },
+  "plastic_lr_multiplier": 4.486508819240043,
+  "calibration": "Geometric mean of unlabeled first-update feature-norm ratios on the two existing smoke batches, fixed before inspecting confirmation accuracies",
+  "execution_rule": "Run only if candidate is positive against original in all three original holdout seeds and has positive mean gain against plastic_lr4 in both original and reserved suites. Three seeds per suite; no new parameter search.",
+  "purpose": "Check whether a global learning-rate rescaling alone explains the global-context mechanism gain",
+  "amended_utc": "2026-12-02T16:11:22.420764+00:00",
+  "amendment_reason": "Use stricter modality-specific first-step matching because the unlabeled measured ratios differ across modalities; confirmation accuracies still not inspected.",
+  "plastic_lr_multipliers": {
+    "a": 4.147699533405032,
+    "v": 4.852994105046486
+  },
+  "control": "Original DASP with fixed modality-specific plastic step sizes, stable LR unchanged. Global geometric multiplier retained as diagnostic only, not evaluated."
+}

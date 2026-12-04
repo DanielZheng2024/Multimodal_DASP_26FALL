@@ -1,0 +1,4 @@
+{
+  "variants": [],
+  "rule": "Full seed1 check only if a selected method improves over original in all three original-condition holdout seeds, and has positive mean gain over plastic_lr4 on both original and reserved conditions."
+}

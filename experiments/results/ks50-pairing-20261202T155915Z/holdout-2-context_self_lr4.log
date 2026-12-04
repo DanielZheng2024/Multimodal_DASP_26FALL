@@ -1,0 +1,13 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-02 16:15:07,420 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-02 16:15:07,421 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-02 16:15:07,513 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "context_self_lr4", "condition": "video_gaussian", "correct": 1076, "n": 1968, "seconds": 10.615810985676944}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "context_self_lr4", "condition": "audio_gaussian", "correct": 1474, "n": 1968, "seconds": 10.188905268907547}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "context_self_lr4", "condition": "video_glass", "correct": 1369, "n": 1968, "seconds": 10.183483565226197}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "context_self_lr4", "condition": "audio_traffic", "correct": 1394, "n": 1968, "seconds": 28.875901806168258}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "context_self_lr4", "condition": "video_fog", "correct": 1269, "n": 1968, "seconds": 10.231229655444622}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "context_self_lr4", "condition": "audio_rain", "correct": 1410, "n": 1968, "seconds": 28.502465601079166}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "context_self_lr4", "condition": "clean", "correct": 1620, "n": 1968, "seconds": 10.388130236417055}
+COMPLETE {"corrupt_mean": 0.676829268292683, "clean": 0.823170731707317, "seconds": 108.98592711891979, "peak_MiB": 3824.27880859375}

@@ -1,0 +1,13 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-02 15:49:57,525 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-02 15:49:57,526 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-02 15:49:57,613 #Trainable/total parameters: 1,376,256/165,916,466, Ratio: 0.829% 
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "context_cross_lr4", "condition": "video_gaussian", "correct": 253, "n": 498, "seconds": 4.629774520173669}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "context_cross_lr4", "condition": "audio_gaussian", "correct": 374, "n": 498, "seconds": 3.2638002345338464}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "context_cross_lr4", "condition": "video_glass", "correct": 329, "n": 498, "seconds": 3.376893405802548}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "context_cross_lr4", "condition": "audio_traffic", "correct": 354, "n": 498, "seconds": 7.674093001522124}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "context_cross_lr4", "condition": "video_fog", "correct": 305, "n": 498, "seconds": 3.2850627610459924}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "context_cross_lr4", "condition": "audio_rain", "correct": 361, "n": 498, "seconds": 7.368012730963528}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "context_cross_lr4", "condition": "clean", "correct": 408, "n": 498, "seconds": 3.0843273801729083}
+COMPLETE {"corrupt_mean": 0.6613119143239625, "clean": 0.8192771084337349, "seconds": 32.681964034214616, "peak_MiB": 3825.29833984375}

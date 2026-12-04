@@ -1,0 +1,454 @@
+{
+  "state": "complete",
+  "started_utc": "2026-12-01T16:19:46.759192+00:00",
+  "jobs": [
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "baseline",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "baseline",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 40.90151490084827,
+      "exit_code": 0
+    },
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "control",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "control",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 39.56415331736207,
+      "exit_code": 0
+    },
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "audio_div_0",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "audio_div_0",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 41.65988549217582,
+      "exit_code": 0
+    },
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "audio_div_05",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "audio_div_05",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 39.95578891597688,
+      "exit_code": 0
+    },
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "global_div_05",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "global_div_05",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 40.84496635757387,
+      "exit_code": 0
+    },
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "ema_div_05",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ema_div_05",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 41.52601698040962,
+      "exit_code": 0
+    },
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "ema_div_09",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ema_div_09",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 39.906280076131225,
+      "exit_code": 0
+    },
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "plastic_lr2",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "plastic_lr2",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 39.91286085173488,
+      "exit_code": 0
+    },
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "plastic_lr4",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "plastic_lr4",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 40.00065609999001,
+      "exit_code": 0
+    },
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "global_lr2",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "global_lr2",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 39.50194848701358,
+      "exit_code": 0
+    },
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "linear_calibrated",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "linear_calibrated",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 40.00703972578049,
+      "exit_code": 0
+    },
+    {
+      "phase": "dev",
+      "seed": 1,
+      "variant": "relu_calibrated",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "relu_calibrated",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 41.04327769204974,
+      "exit_code": 0
+    },
+    {
+      "phase": "holdout",
+      "seed": 1,
+      "variant": "baseline",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "holdout",
+        "--seed",
+        "1",
+        "--variant",
+        "baseline",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 108.76262900792062,
+      "exit_code": 0
+    },
+    {
+      "phase": "holdout",
+      "seed": 1,
+      "variant": "plastic_lr4",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "holdout",
+        "--seed",
+        "1",
+        "--variant",
+        "plastic_lr4",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 110.02462526783347,
+      "exit_code": 0
+    },
+    {
+      "phase": "holdout",
+      "seed": 1,
+      "variant": "relu_calibrated",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "holdout",
+        "--seed",
+        "1",
+        "--variant",
+        "relu_calibrated",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 107.37631949409842,
+      "exit_code": 0
+    },
+    {
+      "phase": "holdout",
+      "seed": 2,
+      "variant": "baseline",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "holdout",
+        "--seed",
+        "2",
+        "--variant",
+        "baseline",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 111.03686798736453,
+      "exit_code": 0
+    },
+    {
+      "phase": "holdout",
+      "seed": 2,
+      "variant": "plastic_lr4",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "holdout",
+        "--seed",
+        "2",
+        "--variant",
+        "plastic_lr4",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 108.45859881862998,
+      "exit_code": 0
+    },
+    {
+      "phase": "holdout",
+      "seed": 2,
+      "variant": "relu_calibrated",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "holdout",
+        "--seed",
+        "2",
+        "--variant",
+        "relu_calibrated",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 111.53544876910746,
+      "exit_code": 0
+    },
+    {
+      "phase": "holdout",
+      "seed": 3,
+      "variant": "baseline",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "holdout",
+        "--seed",
+        "3",
+        "--variant",
+        "baseline",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 108.94270712137222,
+      "exit_code": 0
+    },
+    {
+      "phase": "holdout",
+      "seed": 3,
+      "variant": "plastic_lr4",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "holdout",
+        "--seed",
+        "3",
+        "--variant",
+        "plastic_lr4",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 108.98014915920794,
+      "exit_code": 0
+    },
+    {
+      "phase": "holdout",
+      "seed": 3,
+      "variant": "relu_calibrated",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "holdout",
+        "--seed",
+        "3",
+        "--variant",
+        "relu_calibrated",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "seconds": 109.79523132927716,
+      "exit_code": 0
+    }
+  ],
+  "seconds": 1470.9739683233202,
+  "selected": [
+    "plastic_lr4",
+    "relu_calibrated"
+  ],
+  "hashes_reverified": true,
+  "finished_utc": "2026-12-01T16:44:17.733163+00:00"
+}

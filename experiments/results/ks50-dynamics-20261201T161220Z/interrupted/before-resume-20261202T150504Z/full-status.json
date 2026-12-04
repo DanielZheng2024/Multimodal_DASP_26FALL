@@ -1,0 +1,47 @@
+{
+  "state": "paused",
+  "created_utc": "2026-12-01T16:38:41.603230+00:00",
+  "jobs": [
+    {
+      "variant": "baseline",
+      "run_dir": "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "full",
+        "--seed",
+        "1",
+        "--variant",
+        "baseline",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "complete",
+      "exit_code": 0,
+      "seconds": 132.81822736375034
+    },
+    {
+      "variant": "plastic_lr4",
+      "run_dir": "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "full",
+        "--seed",
+        "1",
+        "--variant",
+        "plastic_lr4",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z"
+      ],
+      "state": "interrupted_by_user"
+    }
+  ],
+  "rule": "Full seed-1 check only for fixed candidates whose three confirmation seeds all improve over original. A feature-cap candidate must also improve over plastic_lr4 on average. This is descriptive, not a new independent test.",
+  "paused_utc": "2026-12-01T16:51:29.451420+00:00",
+  "pause_reason": "User requested pause before server shutdown"
+}

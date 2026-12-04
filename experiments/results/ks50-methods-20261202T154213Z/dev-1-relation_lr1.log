@@ -1,0 +1,13 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-02 15:46:26,994 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-02 15:46:26,994 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-02 15:46:27,079 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "relation_lr1", "condition": "video_gaussian", "correct": 236, "n": 498, "seconds": 4.757551361806691}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "relation_lr1", "condition": "audio_gaussian", "correct": 375, "n": 498, "seconds": 3.370012463070452}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "relation_lr1", "condition": "video_glass", "correct": 320, "n": 498, "seconds": 3.2396197002381086}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "relation_lr1", "condition": "audio_traffic", "correct": 350, "n": 498, "seconds": 8.152051324956119}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "relation_lr1", "condition": "video_fog", "correct": 287, "n": 498, "seconds": 3.399581831879914}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "relation_lr1", "condition": "audio_rain", "correct": 370, "n": 498, "seconds": 8.136602204293013}
+RESULT {"suite": "original", "phase": "dev", "seed": 1, "variant": "relation_lr1", "condition": "clean", "correct": 408, "n": 498, "seconds": 3.2643349021673203}
+COMPLETE {"corrupt_mean": 0.6485943775100401, "clean": 0.8192771084337349, "seconds": 34.31975378841162, "peak_MiB": 3888.6025390625}

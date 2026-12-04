@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-01T16:31:09.101021+00:00",
+  "basis": "development-only plastic_lr4 gains with audio_rain regression; no new holdout scores inspected",
+  "candidates": [
+    0.06,
+    0.1,
+    0.14
+  ],
+  "base": "plastic learning rate x4, stable unchanged",
+  "method": "after each Adam proposal, clip only the damaged plastic parameter delta so relative token-feature change is at most cap; retain optimizer moments",
+  "selection": "one best development candidate, clean drop <=1pp, at least +0.1pp over plastic_lr4 and +0.2pp over original baseline; then seeds 1/2/3 without tuning",
+  "queue": "wait for parent fixed-grid experiment to finish before using GPU"
+}

@@ -1,0 +1,234 @@
+{
+  "baseline": {
+    "video_gaussian": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1055,
+        "equal@0.1": 1056,
+        "video_prior@0.1": 1056,
+        "redundancy@0.25": 1059,
+        "entropy@0.1": 1057,
+        "consistency@0.1": 1057
+      },
+      "seconds": 7.58,
+      "diagnostics": {
+        "batches": 31,
+        "updates_allowed": 31,
+        "audio_correct_joint_wrong": 59,
+        "video_correct_joint_wrong": 52,
+        "either_correct_joint_wrong": 111,
+        "correctly_routed_updates": 31
+      }
+    },
+    "audio_gaussian": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1477,
+        "equal@0.1": 1476,
+        "video_prior@0.1": 1474,
+        "redundancy@0.25": 1470,
+        "entropy@0.1": 1480,
+        "consistency@0.1": 1480
+      },
+      "seconds": 5.89,
+      "diagnostics": {
+        "batches": 31,
+        "updates_allowed": 31,
+        "audio_correct_joint_wrong": 37,
+        "video_correct_joint_wrong": 66,
+        "either_correct_joint_wrong": 100,
+        "correctly_routed_updates": 31
+      }
+    },
+    "video_glass": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1336,
+        "equal@0.1": 1334,
+        "video_prior@0.1": 1338,
+        "redundancy@0.25": 1340,
+        "entropy@0.1": 1334,
+        "consistency@0.1": 1334
+      },
+      "seconds": 6.32,
+      "diagnostics": {
+        "batches": 31,
+        "updates_allowed": 31,
+        "audio_correct_joint_wrong": 49,
+        "video_correct_joint_wrong": 67,
+        "either_correct_joint_wrong": 115,
+        "correctly_routed_updates": 31
+      }
+    },
+    "audio_traffic": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1395,
+        "equal@0.1": 1400,
+        "video_prior@0.1": 1400,
+        "redundancy@0.25": 1402,
+        "entropy@0.1": 1400,
+        "consistency@0.1": 1400
+      },
+      "seconds": 17.1,
+      "diagnostics": {
+        "batches": 31,
+        "updates_allowed": 31,
+        "audio_correct_joint_wrong": 23,
+        "video_correct_joint_wrong": 107,
+        "either_correct_joint_wrong": 130,
+        "correctly_routed_updates": 31
+      }
+    },
+    "video_fog": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1244,
+        "equal@0.1": 1246,
+        "video_prior@0.1": 1242,
+        "redundancy@0.25": 1225,
+        "entropy@0.1": 1236,
+        "consistency@0.1": 1236
+      },
+      "seconds": 6.23,
+      "diagnostics": {
+        "batches": 31,
+        "updates_allowed": 31,
+        "audio_correct_joint_wrong": 69,
+        "video_correct_joint_wrong": 76,
+        "either_correct_joint_wrong": 144,
+        "correctly_routed_updates": 31
+      }
+    },
+    "audio_rain": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1415,
+        "equal@0.1": 1413,
+        "video_prior@0.1": 1418,
+        "redundancy@0.25": 1406,
+        "entropy@0.1": 1419,
+        "consistency@0.1": 1419
+      },
+      "seconds": 17.58,
+      "diagnostics": {
+        "batches": 31,
+        "updates_allowed": 31,
+        "audio_correct_joint_wrong": 17,
+        "video_correct_joint_wrong": 67,
+        "either_correct_joint_wrong": 83,
+        "correctly_routed_updates": 31
+      }
+    },
+    "clean": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1620,
+        "equal@0.1": 1626,
+        "video_prior@0.1": 1623,
+        "redundancy@0.25": 1622,
+        "entropy@0.1": 1623,
+        "consistency@0.1": 1623
+      },
+      "seconds": 5.4,
+      "diagnostics": {
+        "batches": 31,
+        "updates_allowed": 0,
+        "audio_correct_joint_wrong": 38,
+        "video_correct_joint_wrong": 52,
+        "either_correct_joint_wrong": 88
+      }
+    }
+  },
+  "threshold": {
+    "video_gaussian": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1055
+      },
+      "seconds": 5.89,
+      "diagnostics": {}
+    },
+    "audio_gaussian": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1477
+      },
+      "seconds": 5.62,
+      "diagnostics": {}
+    },
+    "video_glass": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1336
+      },
+      "seconds": 5.96,
+      "diagnostics": {}
+    },
+    "audio_traffic": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1395
+      },
+      "seconds": 16.79,
+      "diagnostics": {}
+    },
+    "video_fog": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1245
+      },
+      "seconds": 5.97,
+      "diagnostics": {}
+    },
+    "audio_rain": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1416
+      },
+      "seconds": 17.21,
+      "diagnostics": {}
+    },
+    "clean": {
+      "n": 1968,
+      "correct": {
+        "dasp": 1621
+      },
+      "seconds": 5.57,
+      "diagnostics": {}
+    }
+  },
+  "selected_delta": 0.025,
+  "selected_fusions": [
+    [
+      "equal",
+      0.1
+    ],
+    [
+      "video_prior",
+      0.1
+    ],
+    [
+      "redundancy",
+      0.25
+    ],
+    [
+      "entropy",
+      0.1
+    ],
+    [
+      "consistency",
+      0.1
+    ]
+  ],
+  "phase": "holdout",
+  "seed": 1,
+  "inputs": {
+    "cfgs/ks50_c/dasp.yaml": "949090baa2b0024c313e50262faccb8d9f08511a38b713af46127d3d689bff80",
+    "datasets/ks50_list/test_list.json": "b26bbb481688075a292ec14385c9f19cb5de9695dda766fcc9c5cf64d864db4b",
+    "methods/dasp.py": "214336781bc19114260c44145edba88cfa5dc4748cfc4ee4efce292e48323024",
+    "experiments/ks50_single.py": "1ddbf45a5969b4d046e84df7d65b6963c6452c732a6b2173a90ba437fb87eb70"
+  },
+  "torch": "2.7.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 4090"
+}

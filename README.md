@@ -35,4 +35,4 @@ python experiments/baseline/verify_results.py
 
 新可移植入口已做静态及音频处理等价检查，尚未重新执行完整GPU评测；这里发布的是历史完成结果。数据集和模型权重不纳入Git，原仓库附带的噪声/图像素材保留。
 
-失败改动、学习率×4及其结果**只记录在`PROJECT_STATE.md`**，不包含对应实验实现；默认baseline学习率与算法保持原设置。
+本实验分支按用户2026-12-04的追加授权，收录Token可靠性选择代码、必要评测依赖及当前/历史结果，见[实验归档说明](docs/EXPERIMENTS.md)和[项目状态](PROJECT_STATE.md)。默认baseline学习率与算法保持原设置；实验分支未合并到`main`，失败结果也完整保留。

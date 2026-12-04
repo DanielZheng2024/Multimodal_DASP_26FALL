@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-12-02T15:43:57.061382+00:00",
+  "hashes": {
+    "methods/base.py": "5175ef230c1e9d8e09e6473f07c8edcf2e36a98c44a6772bc710f7dbdcc70dd5",
+    "datasets/AudiosetDataset.py": "0fd65ed52027e57ef8ee8123cad81b4e1fac5c14141c86f22cbd5eecca1d09db",
+    "datasets/data_loading.py": "5bfb0f0e27ab970e02833a35b0c5e7750a5ee944d249221231b5b3094bec1cac",
+    "datasets/corruption_datasets.py": "63eeb6ea1ef8e35d167b1c81017e98fb2fe7156074e6f3ed6a762a14d2a7c4b6",
+    "datasets/ks50_list/class_labels_indices.csv": "8c06f29978239fbc4939be030ade1e87ba1ff5bfe89bad7970397d17cc21b5fa",
+    "conf.py": "d4988472a077eeccdba3d7b665690189733c973a60057b6d8af79f188f3ccce2"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090, GPU-d54af87b-dd29-eb57-6cd7-553080a6acb4, 610.57.04",
+  "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]"
+}

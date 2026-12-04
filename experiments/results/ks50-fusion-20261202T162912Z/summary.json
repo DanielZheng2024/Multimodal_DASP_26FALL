@@ -1,0 +1,147 @@
+{
+  "development": {
+    "baseline": {
+      "corrupt_mean": 0.6482597054886211,
+      "clean": 0.8192771084337349,
+      "seconds": 33.51468797866255,
+      "peak_MiB": 3595.259765625
+    },
+    "control": {
+      "corrupt_mean": 0.6482597054886211,
+      "clean": 0.8192771084337349,
+      "seconds": 32.63366724550724,
+      "peak_MiB": 3823.27880859375
+    },
+    "plastic_lr4": {
+      "corrupt_mean": 0.6626506024096386,
+      "clean": 0.8192771084337349,
+      "seconds": 33.56971479393542,
+      "peak_MiB": 3823.27880859375
+    },
+    "source_plain": {
+      "corrupt_mean": 0.6091030789825971,
+      "clean": 0.8192771084337349,
+      "seconds": 31.85788324661553,
+      "peak_MiB": 4740.8642578125
+    },
+    "source_directed": {
+      "corrupt_mean": 0.6241633199464526,
+      "clean": 0.8192771084337349,
+      "seconds": 32.71857614442706,
+      "peak_MiB": 4743.8056640625
+    },
+    "directed_lr1": {
+      "corrupt_mean": 0.6435742971887549,
+      "clean": 0.8192771084337349,
+      "seconds": 33.87662605103105,
+      "peak_MiB": 3824.23974609375
+    },
+    "directed_lr4": {
+      "corrupt_mean": 0.6506024096385542,
+      "clean": 0.8192771084337349,
+      "seconds": 33.07142909336835,
+      "peak_MiB": 3824.23974609375
+    },
+    "soft_directed_lr4": {
+      "corrupt_mean": 0.6613119143239625,
+      "clean": 0.8192771084337349,
+      "seconds": 33.85358091071248,
+      "peak_MiB": 3824.23974609375
+    },
+    "bidirectional_lr4": {
+      "corrupt_mean": 0.6244979919678715,
+      "clean": 0.8192771084337349,
+      "seconds": 33.35365991666913,
+      "peak_MiB": 3824.23974609375
+    }
+  },
+  "development_condition_deltas": {
+    "source_directed": {
+      "video_gaussian": 0.20080321285140562,
+      "audio_gaussian": -0.40160642570281124,
+      "video_glass": 1.4056224899598393,
+      "audio_traffic": 3.0120481927710845,
+      "video_fog": 4.417670682730924,
+      "audio_rain": 0.40160642570281124,
+      "clean": 0.0
+    },
+    "directed_lr1": {
+      "video_gaussian": 0.20080321285140562,
+      "audio_gaussian": 0.20080321285140562,
+      "video_glass": -2.208835341365462,
+      "audio_traffic": 0.40160642570281124,
+      "video_fog": -1.2048192771084338,
+      "audio_rain": -0.20080321285140562,
+      "clean": 0.0
+    },
+    "directed_lr4": {
+      "video_gaussian": 0.0,
+      "audio_gaussian": -0.20080321285140562,
+      "video_glass": -3.0120481927710845,
+      "audio_traffic": 0.0,
+      "video_fog": -3.6144578313253013,
+      "audio_rain": -0.40160642570281124,
+      "clean": 0.0
+    },
+    "soft_directed_lr4": {
+      "video_gaussian": -0.20080321285140562,
+      "audio_gaussian": 0.0,
+      "video_glass": 0.40160642570281124,
+      "audio_traffic": 0.20080321285140562,
+      "video_fog": -1.0040160642570282,
+      "audio_rain": -0.20080321285140562,
+      "clean": 0.0
+    },
+    "bidirectional_lr4": {
+      "video_gaussian": 0.8032128514056225,
+      "audio_gaussian": -7.228915662650603,
+      "video_glass": -0.40160642570281124,
+      "audio_traffic": -7.228915662650603,
+      "video_fog": -0.6024096385542169,
+      "audio_rain": -8.23293172690763,
+      "clean": 0.0
+    }
+  },
+  "selected": [],
+  "confirmation": {},
+  "ablations": {},
+  "jobs": 9,
+  "condition_rows": 63,
+  "cached_reference_files": 0,
+  "seconds": 373.24837238993496,
+  "max_peak_MiB": 4743.8056640625,
+  "optimizer_steps": {
+    "original/dev/control": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/plastic_lr4": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/source_plain": {
+      "eligible": 0,
+      "stepped": 0
+    },
+    "original/dev/source_directed": {
+      "eligible": 0,
+      "stepped": 0
+    },
+    "original/dev/directed_lr1": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/directed_lr4": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/soft_directed_lr4": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/bidirectional_lr4": {
+      "eligible": 48,
+      "stepped": 48
+    }
+  }
+}

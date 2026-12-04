@@ -1,0 +1,70 @@
+/root/autodl-tmp/DASP/.venv/lib/python3.12/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
+  warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+/root/autodl-tmp/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+[26/11/30 15:01:40] [conf.py:  272]: PyTorch Version: torch=2.7.0+cu128, cuda=12.8, cudnn=90701
+[26/11/30 15:01:40] [conf.py:  273]: ABPEM:
+  LAMBDA_ATTN: 1.0
+  LAMBDA_BAL: 1.0
+  LAMBDA_ENT: 1.0
+  PRIME_ENT_K: 8
+CKPT_DIR: ./ckpt
+CORRUPTION:
+  DATASET: ks50
+  DOMAIN_SEQUENCE: [{}]
+  NUM_EX: -1
+  SEVERITY: [0]
+CUDNN:
+  BENCHMARK: True
+DASP:
+  DELTA: 0.05
+  LAMBDA_ENT: 0.5
+  LAMBDA_KL: 1.0
+DATA_DIR: ./data
+DETERMINISM: False
+EATA:
+  D_MARGIN: 0.05
+  FISHER_ALPHA: 2000.0
+  MARGIN_E0: 0.4
+GPU_ID: 0
+LOG_DEST: dasp_261130_150140.txt
+LOG_TIME: 261130_150140
+MIXED_PRECISION: True
+MODEL:
+  ADAPTATION: dasp
+  ARCH: cav-mae-ft
+  CKPT_PATH: ckpt/cav-mae-ft-ks50.pth
+  EPISODIC: False
+  RESET_AFTER_NUM_UPDATES: 0
+OPTIM:
+  BETA: 0.9
+  DAMPENING: 0.0
+  LR: 0.0001
+  METHOD: Adam
+  MOMENTUM: 0.9
+  NESTEROV: True
+  STEPS: 1
+  WD: 0.0
+PRINT_EVERY: -1
+RNG_SEED: 1
+SAR:
+  RESET_CONSTANT_EM: 0.2
+SAVE_DIR: logs/ks50-single-20261130T070138Z/details/dasp_ks50_261130_150140
+SETTING: reset_each_shift
+TEST:
+  BATCH_SIZE: 64
+  DEBUG: False
+  NUM_WORKERS: 4
+  WINDOW_LENGTH: 1
+TSA:
+  CONF_THRE: 0.95
+  GUMBEL_SOFTMAX_TAU: 0.001
+  LOSS_COEFF: 0.5
+[26/11/30 15:01:43] [model.py:   26]: load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+[26/11/30 15:01:43] [model.py:   27]: missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+[26/11/30 15:01:43] [base.py:  111]: #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+[26/11/30 15:01:43] [test_time.py:   39]: Successfully prepared test-time adaptation method: dasp
+[26/11/30 15:01:43] [test_time.py:   43]: Using ks50_c with the following domain sequence: [{}]
+[26/11/30 15:01:43] [test_time.py:   63]: resetting model
+[26/11/30 15:01:50] [test_time.py:   97]: ks50 accuracy % [{}-0][#samples=2466]: 82.24%
+[26/11/30 15:01:50] [test_time.py:  102]: mean accuracy: 82.24%
