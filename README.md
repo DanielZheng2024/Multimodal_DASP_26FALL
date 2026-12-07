@@ -1,38 +1,17 @@
-# Multimodal_DASP_26FALL
+# Multimodal_DASP_26FALL — Baseline复现
 
-DASP 多模态测试时适应复现项目。目前研究重点为 **Kinetics50 单模态受损**。
+当前分支：`exp_baseline_reproduction`。
 
-本仓库基于 [he4cs/DASP](https://github.com/he4cs/DASP) 的 `f43db39`，保留原作者提交历史。本次发布包括原版 Source/DASP baseline、运行与校验工具以及已完成实验的原始结果。
+Source/DASP算法和默认学习率、媒体检查、运行器与逐条件校验。
 
-- [项目状态、历史尝试与下一步](PROJECT_STATE.md)
-- [Baseline 环境、数据、运行命令和验证范围](docs/BASELINE.md)
-- [Baseline 逐条件结果](experiments/results/baseline-B-20261201T142133Z/results.csv)
+**最终结果：** KS50全量六单损67.356%，VGGSound全量47.390%。
+
+- [代码修改与最终结果](docs/BRANCH_RESULT.md)
+- [完整实验报告](docs/BASELINE.md)
+- [各个exp_分支](docs/BRANCHES.md)
+- [主线有效方案](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/main/docs/VALIDATED_RESULTS.md)
+- [项目状态及历史记录](PROJECT_STATE.md)
+- [Baseline环境与运行](docs/BASELINE.md)
 - [原作者文档与论文引用](docs/UPSTREAM_README.md)
 
-## 已完成的 baseline
-
-| 数据集 | Source 受损均值 % | DASP 受损均值 % | 增益（百分点） | 干净准确率 % |
-|---|---:|---:|---:|---:|
-| Kinetics50 | 60.96 | 67.36 | +6.39 | 82.24 |
-| VGGSound | 40.97 | 47.39 | +6.42 | 63.24 |
-
-协议：六种5级单模态损坏、每域重置、种子1；每条件分别2,466/14,046视频。干净准确率两种方法相同。以上不是论文全部损坏类型/强度的完整均值。
-
-## 使用
-
-按[复现说明](docs/BASELINE.md)准备环境、数据和权重后：
-
-```bash
-python experiments/baseline/run.py --datasets ks50
-python experiments/baseline/run.py --datasets ks50 vggsound
-```
-
-无需GPU即可复核历史归档：
-
-```bash
-python experiments/baseline/verify_results.py
-```
-
-新可移植入口已做静态及音频处理等价检查，尚未重新执行完整GPU评测；这里发布的是历史完成结果。数据集和模型权重不纳入Git，原仓库附带的噪声/图像素材保留。
-
-失败改动、学习率×4及其结果**只记录在`PROJECT_STATE.md`**，不包含对应实验实现；默认baseline学习率与算法保持原设置。
+基于 [he4cs/DASP](https://github.com/he4cs/DASP) 的 `f43db39`，保留原作者历史与默认baseline设置。结果来自已完成的GPU实验；本次发布校验源码、归档SHA与结果记录。新评测使用新的输出目录，媒体和检查点按原作者说明另行准备。

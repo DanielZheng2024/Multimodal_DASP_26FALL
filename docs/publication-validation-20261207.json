@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-07",
+  "complete": true,
+  "branch": "exp_baseline_reproduction",
+  "new_gpu_runs": 0,
+  "new_archive_files_verified": 0,
+  "new_archive_bytes_verified": 0,
+  "intentional_omissions": 0,
+  "active_python_files_parsed": 0,
+  "source_lf_hashes_match_completed_working_copy": true,
+  "historical_results_preserved": true,
+  "earlier_archive_manifest": "baseline original publication manifest"
+}
