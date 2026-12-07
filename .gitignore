@@ -38,3 +38,9 @@ __pycache__/
 /experiments/results/**/pid
 /experiments/results/**/*process*.json
 /experiments/results/**/launch-status.json
+
+# Published experiment archives (immutable files only).
+!/experiments/results/ks50-roadmap-20261206T092642Z/
+/experiments/results/**/*-pid
+/experiments/results/**/*.so
+/cache/

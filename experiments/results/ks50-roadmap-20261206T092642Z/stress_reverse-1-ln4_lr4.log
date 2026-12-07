@@ -1,0 +1,12 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-06 09:41:53,489 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 09:41:53,489 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 09:41:53,594 #Trainable/total parameters: 1,302,528/165,818,162, Ratio: 0.786% 
+RESULT {"phase": "stress_reverse", "variant": "ln4_lr4", "condition": "video_fog", "n": 498, "correct": 305, "seconds": 4.536194365937263, "peak_MiB": 3838.705078125}
+RESULT {"phase": "stress_reverse", "variant": "ln4_lr4", "condition": "video_glass", "n": 498, "correct": 324, "seconds": 3.3832521559670568, "peak_MiB": 3837.205078125}
+RESULT {"phase": "stress_reverse", "variant": "ln4_lr4", "condition": "video_gaussian", "n": 498, "correct": 243, "seconds": 3.665530012920499, "peak_MiB": 3837.205078125}
+RESULT {"phase": "stress_reverse", "variant": "ln4_lr4", "condition": "audio_rain", "n": 498, "correct": 362, "seconds": 8.19904987886548, "peak_MiB": 3615.3525390625}
+RESULT {"phase": "stress_reverse", "variant": "ln4_lr4", "condition": "audio_traffic", "n": 498, "correct": 349, "seconds": 7.906288545113057, "peak_MiB": 3615.3525390625}
+RESULT {"phase": "stress_reverse", "variant": "ln4_lr4", "condition": "audio_gaussian", "n": 498, "correct": 370, "seconds": 3.588513081893325, "peak_MiB": 3615.3525390625}
+COMPLETE {"video_mean": 0.5836680053547524, "video_early": 0.6124497991967871, "video_late": 0.5692771084337349, "audio_mean": 0.7235609103078984, "audio_early": 0.7269076305220884, "audio_late": 0.7218875502008032, "corrupt_mean": 0.6536144578313253, "corrupt_early": 0.6696787148594378, "corrupt_late": 0.6455823293172691, "clean": null, "seconds": 31.27882804069668, "peak_MiB": 3838.705078125, "optimizer_steps": 48}
