@@ -1,0 +1,514 @@
+{
+  "state": "failed",
+  "jobs": [
+    {
+      "label": "candidate-reranking",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/diagnose_candidate_sets.py",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 44.19434591103345
+    },
+    {
+      "label": "dev-1-baseline",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "baseline",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 42.7285878402181
+    },
+    {
+      "label": "dev-1-control",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "control",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 43.204456218052655
+    },
+    {
+      "label": "dev-1-plastic_lr4",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "plastic_lr4",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 44.448818595614284
+    },
+    {
+      "label": "dev-1-ln4_plain_lr1",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln4_plain_lr1",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 43.29256665986031
+    },
+    {
+      "label": "dev-1-ln4_p1_ext0",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln4_p1_ext0",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 44.08201719308272
+    },
+    {
+      "label": "dev-1-ln4_p1_ext1",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln4_p1_ext1",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 43.227390728890896
+    },
+    {
+      "label": "dev-1-ln4_p3_ext0",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln4_p3_ext0",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 42.15683858701959
+    },
+    {
+      "label": "dev-1-ln4_p3_ext1",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln4_p3_ext1",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 45.43251665495336
+    },
+    {
+      "label": "dev-1-ln8_p1_ext0",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln8_p1_ext0",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 44.95924796676263
+    },
+    {
+      "label": "dev-1-ln8_p1_ext1",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln8_p1_ext1",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 44.42424183525145
+    },
+    {
+      "label": "dev-1-ln8_p3_ext0",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln8_p3_ext0",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 44.18509819917381
+    },
+    {
+      "label": "dev-1-ln8_p3_ext1",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln8_p3_ext1",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 44.81760032614693
+    },
+    {
+      "label": "dev-1-ln11_p1_ext0",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln11_p1_ext0",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 46.66845507081598
+    },
+    {
+      "label": "dev-1-ln11_p1_ext1",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln11_p1_ext1",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 46.760282943956554
+    },
+    {
+      "label": "dev-1-ln11_p3_ext0",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln11_p3_ext0",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 48.37690892396495
+    },
+    {
+      "label": "dev-1-ln11_p3_ext1",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "ln11_p3_ext1",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 47.79648221703246
+    },
+    {
+      "label": "dev-1-external_p1",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "external_p1",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 45.203398457728326
+    },
+    {
+      "label": "dev-1-external_p3",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "external_p3",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 44.20709273824468
+    },
+    {
+      "label": "dev-1-set5",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "set5",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 43.8261932679452
+    },
+    {
+      "label": "dev-1-set5_soft",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "set5_soft",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 42.35670044599101
+    },
+    {
+      "label": "dev-1-nucleus90",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "nucleus90",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 43.53237663535401
+    },
+    {
+      "label": "dev-1-set5_cond",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "set5_cond",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 42.23843042925
+    },
+    {
+      "label": "dev-1-set5_soft_cond",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "set5_soft_cond",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 42.66052004834637
+    },
+    {
+      "label": "dev-1-random5",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "random5",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 72.64594349497929
+    },
+    {
+      "label": "dev-1-repeat_current",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "repeat_current",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 47.05699133174494
+    },
+    {
+      "label": "dev-1-replay_history",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_next.py",
+        "--phase",
+        "dev",
+        "--seed",
+        "1",
+        "--variant",
+        "replay_history",
+        "--run-dir",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-roadmap-next-20261206T110541Z"
+      ],
+      "exit_code": 0,
+      "seconds": 47.96615498466417
+    }
+  ],
+  "started_utc": "2026-12-06T11:12:36.990221+00:00",
+  "error": "Traceback (most recent call last):\n  File \"/workspace/DASP-roadmap-20261206/experiments/run_ks50_next.py\", line 78, in main\n    assert all(row['original_predictions']==development['plastic_lr4']['rows'][key]['predictions'] for key,row in rerank['rows'].items())\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "seconds": 1232.596932404209
+}

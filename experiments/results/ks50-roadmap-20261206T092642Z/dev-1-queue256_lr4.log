@@ -1,0 +1,13 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-06 09:35:39,725 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 09:35:39,725 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 09:35:39,823 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+RESULT {"phase": "dev", "variant": "queue256_lr4", "condition": "video_gaussian", "n": 498, "correct": 233, "seconds": 4.431004709098488, "peak_MiB": 3595.20361328125}
+RESULT {"phase": "dev", "variant": "queue256_lr4", "condition": "audio_gaussian", "n": 498, "correct": 375, "seconds": 3.2459482960402966, "peak_MiB": 3194.5888671875}
+RESULT {"phase": "dev", "variant": "queue256_lr4", "condition": "video_glass", "n": 498, "correct": 317, "seconds": 3.3390361382625997, "peak_MiB": 3592.95361328125}
+RESULT {"phase": "dev", "variant": "queue256_lr4", "condition": "audio_traffic", "n": 498, "correct": 351, "seconds": 7.502346051391214, "peak_MiB": 3194.5888671875}
+RESULT {"phase": "dev", "variant": "queue256_lr4", "condition": "video_fog", "n": 498, "correct": 294, "seconds": 3.458554449956864, "peak_MiB": 3592.95361328125}
+RESULT {"phase": "dev", "variant": "queue256_lr4", "condition": "audio_rain", "n": 498, "correct": 354, "seconds": 7.715988020878285, "peak_MiB": 3194.5888671875}
+RESULT {"phase": "dev", "variant": "queue256_lr4", "condition": "clean", "n": 498, "correct": 408, "seconds": 3.266093156300485, "peak_MiB": 2485.73193359375}
+COMPLETE {"video_mean": 0.5649263721552878, "video_early": 0.5649263721552878, "video_late": null, "audio_mean": 0.7228915662650602, "audio_early": 0.7228915662650602, "audio_late": null, "corrupt_mean": 0.643908969210174, "corrupt_early": 0.643908969210174, "corrupt_late": null, "clean": 0.8192771084337349, "seconds": 32.95897082192823, "peak_MiB": 3595.20361328125, "optimizer_steps": 48}
