@@ -1,6 +1,6 @@
 # Kinetics50 experiment archive
 
-本实验分支由用户于2026-12-04授权建立：`codex/token-reliability-results-20261204`。它收录当前Token可靠性实验、必要的历史评测辅助代码，以及此前的结果记录。默认DASP算法与学习率保持不变，分支未合并到`main`。
+本实验分支由用户于2026-12-04授权建立：`exp_token_reliability`。它收录当前Token可靠性实验、必要的历史评测辅助代码，以及此前的结果记录。默认DASP算法与学习率保持不变，分支未合并到`main`。
 
 最新结论和限制见[PROJECT_STATE.md](../PROJECT_STATE.md)。本轮没有确认Token方法相对原版DASP和Plastic LR ×4两个对照的可靠整体优势。
 
