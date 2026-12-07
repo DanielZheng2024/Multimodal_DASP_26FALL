@@ -1,0 +1,11 @@
+{
+  "verified_utc": "2026-12-06T09:45:44.366410+00:00",
+  "formal_jobs": 17,
+  "conditions": 111,
+  "scored_instances": 55278,
+  "protocol_hashes_match": true,
+  "historical_prediction_parity": true,
+  "smoke_passed": true,
+  "supplement_prediction_parity": true,
+  "selection": []
+}

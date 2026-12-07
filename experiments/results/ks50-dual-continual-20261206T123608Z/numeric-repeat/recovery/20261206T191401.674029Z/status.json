@@ -1,0 +1,5 @@
+{
+  "state": "failed",
+  "jobs": [],
+  "error": "Traceback (most recent call last):\n  File \"/workspace/DASP-roadmap-20261206/experiments/run_phase3_numeric_repeat.py\", line 52, in main\n    raise RuntimeError('Parent run needs recovery')\nRuntimeError: Parent run needs recovery\n"
+}

@@ -1,0 +1,27 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-06 16:56:05,214 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 16:56:05,214 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 16:56:05,306 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+RESULT {"condition": "video_jpeg_compression", "correct": 344, "n": 498, "seconds": 4.25403387285769, "peak_MiB": 3728.27392578125}
+RESULT {"condition": "video_pixelate", "correct": 348, "n": 498, "seconds": 3.2120552682317793, "peak_MiB": 3726.02392578125}
+RESULT {"condition": "audio_wind", "correct": 356, "n": 498, "seconds": 10.094543984159827, "peak_MiB": 3332.1650390625}
+RESULT {"condition": "video_elastic_transform", "correct": 350, "n": 498, "seconds": 3.318441160954535, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "video_contrast", "correct": 269, "n": 498, "seconds": 3.2647303217090666, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "audio_thunder", "correct": 375, "n": 498, "seconds": 8.481084027793258, "peak_MiB": 3332.1650390625}
+RESULT {"condition": "video_brightness", "correct": 341, "n": 498, "seconds": 3.2484049019403756, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "video_fog", "correct": 308, "n": 498, "seconds": 3.3100699661299586, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "audio_rain", "correct": 349, "n": 498, "seconds": 7.831523549277335, "peak_MiB": 3332.1650390625}
+RESULT {"condition": "video_frost", "correct": 316, "n": 498, "seconds": 3.1378660132177174, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "video_snow", "correct": 307, "n": 498, "seconds": 3.1552600227296352, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "video_zoom_blur", "correct": 309, "n": 498, "seconds": 3.2978125694207847, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "audio_crowd", "correct": 357, "n": 498, "seconds": 7.186152885202318, "peak_MiB": 3332.1650390625}
+RESULT {"condition": "video_motion_blur", "correct": 353, "n": 498, "seconds": 3.236948956735432, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "video_glass_blur", "correct": 337, "n": 498, "seconds": 3.3659017169848084, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "audio_traffic", "correct": 355, "n": 498, "seconds": 7.375314636155963, "peak_MiB": 3332.1650390625}
+RESULT {"condition": "video_defocus_blur", "correct": 347, "n": 498, "seconds": 3.372166527900845, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "video_impulse_noise", "correct": 246, "n": 498, "seconds": 3.237372478004545, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "audio_gaussian_noise", "correct": 368, "n": 498, "seconds": 3.3110334891825914, "peak_MiB": 3332.1650390625}
+RESULT {"condition": "video_shot_noise", "correct": 267, "n": 498, "seconds": 3.324078667908907, "peak_MiB": 3731.14892578125}
+RESULT {"condition": "video_gaussian_noise", "correct": 265, "n": 498, "seconds": 3.295068012084812, "peak_MiB": 3731.14892578125}
+COMPLETE {"dual_mean": null, "audio_mean": 0.7228915662650603, "video_mean": 0.6301204819277108, "single_mean": 0.6566265060240966, "corrupt_mean": 0.6566265060240966, "clean": null, "early": 0.5970982142857143, "late": 0.6772200772200773, "stream_late": 0.6549196787148595, "seconds": 94.30986302858219, "peak_MiB": 3731.14892578125, "optimizer_steps": 168, "reset_events": 0}

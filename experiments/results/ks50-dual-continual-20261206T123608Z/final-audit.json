@@ -1,0 +1,332 @@
+{
+  "complete": true,
+  "verified_utc": "2026-12-06T19:34:01.639579+00:00",
+  "input_hashes": {
+    "experiments/phase3_data.py": true,
+    "experiments/calibrate_phase3.py": true,
+    "experiments/dasp_phase3.py": true,
+    "experiments/evaluate_phase3.py": true,
+    "experiments/smoke_phase3.py": true,
+    "experiments/run_phase3.py": true,
+    "experiments/summarize_phase3.py": true,
+    "experiments/PHASE3_PLAN.md": true,
+    "experiments/DASP_ROADMAP_PHASE3_20261206.md": true,
+    "experiments/dasp_next.py": true,
+    "experiments/dasp_roadmap.py": true,
+    "experiments/ks50_adaptation.py": true,
+    "experiments/ks50_single.py": true,
+    "methods/dasp.py": true,
+    "methods/base.py": true,
+    "methods/pta.py": true,
+    "methods/source.py": true,
+    "models/cav_mae.py": true,
+    "models/model.py": true,
+    "conf.py": true,
+    "cfgs/ks50_c/dasp.yaml": true,
+    "cfgs/ks50_c/pta.yaml": true,
+    "cfgs/vggsound_c/dasp.yaml": true,
+    "cfgs/vggsound_c/pta.yaml": true,
+    "datasets/data_loading.py": true,
+    "datasets/corruption_datasets.py": true,
+    "datasets/AudiosetDataset.py": true,
+    "datasets/ks50_list/test_list.json": true,
+    "datasets/vggsound_list/test_list.json": true,
+    "ckpt/cav-mae-ft-ks50.pth": true,
+    "ckpt/cav-mae-ft-vgg.pth": true,
+    "preprocess/make_corruptions_image.py": true,
+    "preprocess/make_corruptions_audio.py": true,
+    "/workspace/DASP/prep/fast_glass.py": true,
+    "/workspace/DASP/prep/glass_kernel.c": true,
+    "/workspace/DASP/prep/glass_kernel.so": true,
+    "/workspace/DASP-roadmap-20261206/preprocess/noisy_audios/crowd.wav": true,
+    "/workspace/DASP-roadmap-20261206/preprocess/noisy_audios/rain.wav": true,
+    "/workspace/DASP-roadmap-20261206/preprocess/noisy_audios/thunder.wav": true,
+    "/workspace/DASP-roadmap-20261206/preprocess/noisy_audios/traffic.wav": true,
+    "/workspace/DASP-roadmap-20261206/preprocess/noisy_audios/wind.wav": true,
+    "/workspace/DASP-roadmap-20261206/preprocess/frost_images/1.png": true,
+    "/workspace/DASP-roadmap-20261206/preprocess/frost_images/2.png": true,
+    "/workspace/DASP-roadmap-20261206/preprocess/frost_images/3.jpg": true,
+    "/workspace/DASP-roadmap-20261206/preprocess/frost_images/4.jpg": true,
+    "/workspace/DASP-roadmap-20261206/preprocess/frost_images/5.jpg": true
+  },
+  "formal_jobs": 54,
+  "jobs_by_phase": {
+    "ks50/dual_dev": 9,
+    "ks50/continual_forward": 6,
+    "ks50/continual_reverse": 6,
+    "ks50/closure_dev": 5,
+    "ks50/closure_stress_forward": 3,
+    "ks50/closure_stress_reverse": 3,
+    "ks50/closure_confirm": 9,
+    "vggsound/vgg_transfer": 5,
+    "vggsound/vgg_confirm": 5,
+    "vggsound/continual_forward": 3
+  },
+  "conditions": 699,
+  "scored_instances": 605286,
+  "batches": 9717,
+  "optimizer_steps": 8018,
+  "skipped_planned_updates": 0,
+  "calibrations": 40,
+  "max_relative_calibration_error": 0.04787132378751835,
+  "plastic_resets": 156,
+  "peak_allocated_MiB": 14856.67041015625,
+  "historical_predictions": 6972,
+  "historical_mismatches": 0,
+  "observer_mismatches": {
+    "continual_forward": 0,
+    "continual_reverse": 2
+  },
+  "generated_images": 23298,
+  "generated_image_bytes": 294129811,
+  "failed_jobs": [],
+  "controller_seconds": 3392.8915858850814,
+  "audit_script_sha256": "3c1b5451c58a0cda7987c7c1141833d55c2bf81b703bf63f3c4d486e0a29986c",
+  "additional_pair_audit": {
+    "formal_jobs": 5,
+    "conditions": 65,
+    "scored_instances": 127920
+  },
+  "total_formal_jobs": 69,
+  "total_conditions": 860,
+  "total_scored_instances": 822216,
+  "additional_pair_seconds": 1469.3013313300908,
+  "recoveries": [
+    {
+      "record": "recovery/20261206T164507.439350Z/recovery.json",
+      "preserved_files": 23,
+      "prior_completed_job_seconds": 1437.7055695122108,
+      "interrupted_jobs": [
+        "ks50-continual_reverse-1-baseline"
+      ],
+      "partial_parity": {
+        "ks50-continual_reverse-1-baseline.partial.json/video_jpeg_compression": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_pixelate": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/audio_wind": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_elastic_transform": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_contrast": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/audio_thunder": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_brightness": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_fog": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/audio_rain": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_frost": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_snow": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_zoom_blur": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/audio_crowd": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_motion_blur": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_glass_blur": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/audio_traffic": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_defocus_blur": {
+          "n": 498,
+          "mismatches": 0
+        },
+        "ks50-continual_reverse-1-baseline.partial.json/video_impulse_noise": {
+          "n": 498,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "record": "recovery/20261206T175258.478512Z/recovery.json",
+      "preserved_files": 56,
+      "prior_completed_job_seconds": 4859.727710798848,
+      "interrupted_jobs": [
+        "vggsound-vgg_transfer-1-baseline"
+      ],
+      "partial_parity": {
+        "vggsound-vgg_transfer-1-baseline.partial.json/clean": {
+          "n": 1236,
+          "mismatches": 0
+        },
+        "vggsound-vgg_transfer-1-baseline.partial.json/video_gaussian_noise": {
+          "n": 1236,
+          "mismatches": 0
+        },
+        "vggsound-vgg_transfer-1-baseline.partial.json/video_glass_blur": {
+          "n": 1236,
+          "mismatches": 0
+        },
+        "vggsound-vgg_transfer-1-baseline.partial.json/video_fog": {
+          "n": 1236,
+          "mismatches": 0
+        }
+      }
+    },
+    {
+      "record": "pair-audit/recovery/20261206T184932.365055Z/recovery.json",
+      "preserved_files": 2,
+      "prior_completed_job_seconds": 0,
+      "interrupted_jobs": [],
+      "partial_parity": {}
+    },
+    {
+      "record": "numeric-repeat/recovery/20261206T191401.674029Z/recovery.json",
+      "preserved_files": 2,
+      "prior_completed_job_seconds": 0,
+      "interrupted_jobs": [],
+      "partial_parity": {}
+    },
+    {
+      "record": "modality-control/recovery/20261206T191729.016093Z/recovery.json",
+      "preserved_files": 3,
+      "prior_completed_job_seconds": 0,
+      "interrupted_jobs": [],
+      "partial_parity": {}
+    },
+    {
+      "record": "vgg-ln-transfer/recovery/20261206T192449.452206Z/recovery.json",
+      "preserved_files": 1,
+      "prior_completed_job_seconds": 0,
+      "interrupted_jobs": [],
+      "partial_parity": {}
+    }
+  ],
+  "vgg_numeric_policy": {
+    "dataset": "vggsound",
+    "autocast": "original fp16",
+    "grad_scaler_initial_scale": 4096,
+    "growth_factor": 2.0,
+    "backoff_factor": 0.5,
+    "growth_interval": 2000,
+    "reason": "Default 65536 overflows on the first VGGSound audio-Gaussian batch; retain all planned updates."
+  },
+  "completed_main_job_seconds": 8251.297172382474,
+  "controller_seconds_scope": "Elapsed time of the resumed main controller",
+  "numeric_repeat": {
+    "formal_jobs": 2,
+    "conditions": 42,
+    "scored_instances": 20916,
+    "comparisons": {
+      "original/plastic_lr4 -> repeat/plastic_lr4": {
+        "scored_instances": 10458,
+        "prediction_changes": 2,
+        "net_correct_right_minus_left": -1,
+        "gain_pp": -0.009562057754828839,
+        "changed_conditions": {
+          "video_glass_blur": {
+            "prediction_changes": 1,
+            "net_correct_right_minus_left": 0
+          },
+          "audio_gaussian_noise": {
+            "prediction_changes": 1,
+            "net_correct_right_minus_left": -1
+          }
+        }
+      },
+      "original/shift_observer_lr4 -> repeat/shift_observer_lr4": {
+        "scored_instances": 10458,
+        "prediction_changes": 2,
+        "net_correct_right_minus_left": -1,
+        "gain_pp": -0.009562057754828839,
+        "changed_conditions": {
+          "video_motion_blur": {
+            "prediction_changes": 1,
+            "net_correct_right_minus_left": 0
+          },
+          "audio_gaussian_noise": {
+            "prediction_changes": 1,
+            "net_correct_right_minus_left": -1
+          }
+        }
+      },
+      "original/plastic_lr4 -> original/shift_observer_lr4": {
+        "scored_instances": 10458,
+        "prediction_changes": 2,
+        "net_correct_right_minus_left": -1,
+        "gain_pp": -0.009562057754828839,
+        "changed_conditions": {
+          "video_zoom_blur": {
+            "prediction_changes": 1,
+            "net_correct_right_minus_left": -1
+          },
+          "video_motion_blur": {
+            "prediction_changes": 1,
+            "net_correct_right_minus_left": 0
+          }
+        }
+      },
+      "repeat/plastic_lr4 -> repeat/shift_observer_lr4": {
+        "scored_instances": 10458,
+        "prediction_changes": 2,
+        "net_correct_right_minus_left": -1,
+        "gain_pp": -0.009562057754828839,
+        "changed_conditions": {
+          "video_zoom_blur": {
+            "prediction_changes": 1,
+            "net_correct_right_minus_left": -1
+          },
+          "video_glass_blur": {
+            "prediction_changes": 1,
+            "net_correct_right_minus_left": 0
+          }
+        }
+      }
+    }
+  },
+  "numeric_repeat_seconds": 207.33276770822704,
+  "matched_modality_control": {
+    "formal_jobs": 6,
+    "conditions": 40,
+    "scored_instances": 50790,
+    "skipped": false
+  },
+  "matched_modality_seconds": 440.42350459471345,
+  "additional_vgg_ln_transfer": {
+    "formal_jobs": 2,
+    "conditions": 14,
+    "scored_instances": 17304,
+    "skipped": false
+  },
+  "additional_vgg_ln_seconds": 155.01850529015064,
+  "total_batches": 13151,
+  "total_optimizer_steps": 10769,
+  "total_calibrations": 46
+}

@@ -1,0 +1,135 @@
+{
+  "complete": true,
+  "formal_jobs": 2,
+  "conditions": 42,
+  "scored_instances": 20916,
+  "comparisons": {
+    "original/plastic_lr4 -> repeat/plastic_lr4": {
+      "scored_instances": 10458,
+      "prediction_changes": 2,
+      "net_correct_right_minus_left": -1,
+      "gain_pp": -0.009562057754828839,
+      "changed_conditions": {
+        "video_glass_blur": {
+          "prediction_changes": 1,
+          "net_correct_right_minus_left": 0
+        },
+        "audio_gaussian_noise": {
+          "prediction_changes": 1,
+          "net_correct_right_minus_left": -1
+        }
+      }
+    },
+    "original/shift_observer_lr4 -> repeat/shift_observer_lr4": {
+      "scored_instances": 10458,
+      "prediction_changes": 2,
+      "net_correct_right_minus_left": -1,
+      "gain_pp": -0.009562057754828839,
+      "changed_conditions": {
+        "video_motion_blur": {
+          "prediction_changes": 1,
+          "net_correct_right_minus_left": 0
+        },
+        "audio_gaussian_noise": {
+          "prediction_changes": 1,
+          "net_correct_right_minus_left": -1
+        }
+      }
+    },
+    "original/plastic_lr4 -> original/shift_observer_lr4": {
+      "scored_instances": 10458,
+      "prediction_changes": 2,
+      "net_correct_right_minus_left": -1,
+      "gain_pp": -0.009562057754828839,
+      "changed_conditions": {
+        "video_zoom_blur": {
+          "prediction_changes": 1,
+          "net_correct_right_minus_left": -1
+        },
+        "video_motion_blur": {
+          "prediction_changes": 1,
+          "net_correct_right_minus_left": 0
+        }
+      }
+    },
+    "repeat/plastic_lr4 -> repeat/shift_observer_lr4": {
+      "scored_instances": 10458,
+      "prediction_changes": 2,
+      "net_correct_right_minus_left": -1,
+      "gain_pp": -0.009562057754828839,
+      "changed_conditions": {
+        "video_zoom_blur": {
+          "prediction_changes": 1,
+          "net_correct_right_minus_left": -1
+        },
+        "video_glass_blur": {
+          "prediction_changes": 1,
+          "net_correct_right_minus_left": 0
+        }
+      }
+    }
+  },
+  "selection_unchanged": true,
+  "results": {
+    "original/plastic_lr4": {
+      "dual_mean": null,
+      "audio_mean": 0.7228915662650603,
+      "video_mean": 0.6302543507362784,
+      "single_mean": 0.6567221266016449,
+      "corrupt_mean": 0.6567221266016449,
+      "clean": null,
+      "early": 0.5974702380952381,
+      "late": 0.6772200772200773,
+      "stream_late": 0.6550200803212851,
+      "seconds": 93.14830656163394,
+      "peak_MiB": 3731.14892578125,
+      "optimizer_steps": 168,
+      "reset_events": 0
+    },
+    "original/shift_observer_lr4": {
+      "dual_mean": null,
+      "audio_mean": 0.7228915662650603,
+      "video_mean": 0.6301204819277108,
+      "single_mean": 0.6566265060240966,
+      "corrupt_mean": 0.6566265060240966,
+      "clean": null,
+      "early": 0.5970982142857143,
+      "late": 0.6772200772200773,
+      "stream_late": 0.6549196787148595,
+      "seconds": 94.30986302858219,
+      "peak_MiB": 3731.14892578125,
+      "optimizer_steps": 168,
+      "reset_events": 0
+    },
+    "repeat/plastic_lr4": {
+      "dual_mean": null,
+      "audio_mean": 0.7225568942436413,
+      "video_mean": 0.6302543507362784,
+      "single_mean": 0.6566265060240966,
+      "corrupt_mean": 0.6566265060240966,
+      "clean": null,
+      "early": 0.5974702380952381,
+      "late": 0.6770913770913771,
+      "stream_late": 0.6549196787148595,
+      "seconds": 95.07268543541431,
+      "peak_MiB": 3731.14892578125,
+      "optimizer_steps": 168,
+      "reset_events": 0
+    },
+    "repeat/shift_observer_lr4": {
+      "dual_mean": null,
+      "audio_mean": 0.7225568942436413,
+      "video_mean": 0.6301204819277108,
+      "single_mean": 0.6565308854465483,
+      "corrupt_mean": 0.6565308854465483,
+      "clean": null,
+      "early": 0.5970982142857143,
+      "late": 0.6770913770913771,
+      "stream_late": 0.6548192771084337,
+      "seconds": 95.6744766109623,
+      "peak_MiB": 3731.14892578125,
+      "optimizer_steps": 168,
+      "reset_events": 0
+    }
+  }
+}

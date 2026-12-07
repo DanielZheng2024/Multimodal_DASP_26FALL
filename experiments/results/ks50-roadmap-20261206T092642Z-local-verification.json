@@ -1,0 +1,9 @@
+{
+  "verified_utc": "2026-12-06T09:47:54.437149+00:00",
+  "run_id": "ks50-roadmap-20261206T092642Z",
+  "manifest_sha256": "8878e8d2e8d794979cbfbcbe95e5963fc927d3875064cd5b78df14775540a559",
+  "files_verified": 69,
+  "all_file_hashes_match": true,
+  "local_code_matches_remote_snapshot": true,
+  "extra_or_missing_files": false
+}

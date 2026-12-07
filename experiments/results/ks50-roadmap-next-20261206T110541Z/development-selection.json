@@ -1,0 +1,45 @@
+{
+  "winners": {
+    "ln": "ln4_p3_ext1",
+    "sets": "nucleus90",
+    "replay": "replay_history"
+  },
+  "decisions": {
+    "ln4_p3_ext1": {
+      "family": "ln",
+      "control": "external_p3",
+      "gains": {
+        "corrupt": -0.007362784471218298,
+        "audio": 0.004685408299865967,
+        "video": -0.019410977242302563,
+        "baseline": 0.00669344042838016,
+        "matched_control": 0.005689424364123119
+      },
+      "development_eligible": false
+    },
+    "nucleus90": {
+      "family": "sets",
+      "control": "random5",
+      "gains": {
+        "corrupt": -0.0013386880856760541,
+        "audio": -0.0013386880856760541,
+        "video": -0.0013386880856760541,
+        "baseline": 0.012717536813922403,
+        "matched_control": 0.0016733601070950677
+      },
+      "development_eligible": false
+    },
+    "replay_history": {
+      "family": "replay",
+      "control": "repeat_current",
+      "gains": {
+        "corrupt": -0.000669344042837916,
+        "audio": -0.007362784471218298,
+        "video": 0.006024096385542244,
+        "baseline": 0.013386880856760541,
+        "matched_control": 0.008032128514056325
+      },
+      "development_eligible": false
+    }
+  }
+}

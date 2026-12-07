@@ -1,0 +1,58 @@
+{
+  "baseline/video_gaussian": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "baseline/audio_gaussian": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "baseline/video_glass": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "baseline/audio_traffic": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "baseline/video_fog": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "baseline/audio_rain": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "baseline/clean": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "plastic_lr4/video_gaussian": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "plastic_lr4/audio_gaussian": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "plastic_lr4/video_glass": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "plastic_lr4/audio_traffic": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "plastic_lr4/video_fog": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "plastic_lr4/audio_rain": {
+    "n": 498,
+    "mismatches": 0
+  },
+  "plastic_lr4/clean": {
+    "n": 498,
+    "mismatches": 0
+  }
+}

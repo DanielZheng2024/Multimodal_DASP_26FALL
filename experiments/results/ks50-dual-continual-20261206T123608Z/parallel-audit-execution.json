@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "finished_utc": "2026-12-06T19:34:01.834884+00:00",
+  "seconds": 10.469514223746955,
+  "hash_workers": 8,
+  "script_sha256": "3c1b5451c58a0cda7987c7c1141833d55c2bf81b703bf63f3c4d486e0a29986c",
+  "log": "postrun-20261206T193351Z-parallel-audit.log",
+  "reason": "Bounded parallel hashing replaces the interrupted serial audit; all validation rules preserved."
+}

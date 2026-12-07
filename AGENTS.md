@@ -1,8 +1,8 @@
 # Repository working notes
 
-- Read `PROJECT_STATE.md` before continuing project work. Update its date, completed work, evidence, limitations, and next steps when a task changes project state.
-- This publication contains the original Source/DASP baseline and its reproduction records. Preserve default algorithm settings and learning rates.
-- Per the user's instruction, unsuccessful method variants and learning-rate experiments belong in `PROJECT_STATE.md` only. Do not commit their implementations unless the user changes that scope.
-- On 2026-12-04 the user authorized an experimental branch containing the current Token Reliability implementation, its necessary evaluation helpers, and current/historical results. This branch-specific authorization supersedes the preceding publication restriction for those files; it does not change default baseline settings or authorize merging into `main`.
-- Keep historical baseline result files immutable. New evaluations use a new run directory; distinguish archived measurements from newly verified executions.
-- Do not commit datasets, model checkpoints, credentials, or local runtime state. Preserve upstream attribution and history.
+- Read `PROJECT_STATE.md` before continuing; update the current status, evidence and next steps when project state changes.
+- On 2026-12-07 the user authorized publishing the effective dual/LN recipes to `main`, all attempted directions to experimental branches, and renaming experimental branches `exp_<content>`. This supersedes the older baseline-only and Token-only publication restrictions.
+- Publish only to remote `project` (`DanielZheng2024/Multimodal_DASP_26FALL`). Preserve upstream `he4cs/DASP` attribution, history and original baseline defaults.
+- `main` exposes the validated recipes and their matched controls. Experimental branches retain complete attempts, failures, protocols and measured outcomes. See `docs/BRANCHES.md`.
+- Keep historical results immutable. New runs use new directories. Publication manifests list original file hashes and intentional omissions; distinguish measured GPU results from publication-time checks.
+- Keep datasets, model checkpoints, credentials, compiled local helpers and process handles out of Git.

@@ -1,0 +1,678 @@
+{
+  "complete": true,
+  "records": [
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "gaussian_noise"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "shot_noise"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "audio": "gaussian_noise"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "impulse_noise"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "defocus_blur"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "audio": "traffic"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "glass_blur"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "motion_blur"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "audio": "crowd"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "zoom_blur"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "snow"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "frost"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "audio": "rain"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "fog"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "brightness"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "audio": "thunder"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "contrast"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "elastic_transform"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "audio": "wind"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "pixelate"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "condition": {
+        "video": "jpeg_compression"
+      },
+      "video_id": "itW36HxG_xs",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "gaussian_noise"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "shot_noise"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "audio": "gaussian_noise"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "impulse_noise"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "defocus_blur"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "audio": "traffic"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "glass_blur"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "motion_blur"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "audio": "crowd"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "zoom_blur"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "snow"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "frost"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "audio": "rain"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "fog"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "brightness"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "audio": "thunder"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "contrast"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "elastic_transform"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "audio": "wind"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "pixelate"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "condition": {
+        "video": "jpeg_compression"
+      },
+      "video_id": "9WWZUjBE5HA_79",
+      "audio_shape": [
+        1024,
+        128
+      ],
+      "video_shape": [
+        3,
+        224,
+        224
+      ]
+    }
+  ],
+  "helper_sha256": "521a84a238c05739b301a1e388e35f531e78f9f1eeb8b449f5580f974afae4bc"
+}

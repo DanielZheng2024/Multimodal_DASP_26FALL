@@ -1,0 +1,106 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-06 11:08:50,076 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:08:50,076 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:08:50,190 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "baseline", "passed": true}
+2026-12-06 11:08:54,803 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:08:54,803 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:08:54,820 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "control", "passed": true}
+2026-12-06 11:08:58,109 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:08:58,109 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:08:58,133 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "plastic_lr4", "passed": true}
+2026-12-06 11:09:01,394 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:09:01,394 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:09:01,418 #Trainable/total parameters: 1,302,528/165,818,162, Ratio: 0.786% 
+SMOKE {"variant": "ln4_plain_lr1", "passed": true}
+2026-12-06 11:09:05,234 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:09:05,234 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:09:05,260 #Trainable/total parameters: 122,880/165,818,162, Ratio: 0.074% 
+SMOKE {"variant": "ln4_p1_ext0", "passed": true}
+2026-12-06 11:09:10,293 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:09:10,293 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:09:10,317 #Trainable/total parameters: 1,302,528/165,818,162, Ratio: 0.786% 
+SMOKE {"variant": "ln4_p1_ext1", "passed": true}
+2026-12-06 11:09:15,338 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:09:15,338 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:09:15,362 #Trainable/total parameters: 122,880/165,818,162, Ratio: 0.074% 
+SMOKE {"variant": "ln4_p3_ext0", "passed": true}
+2026-12-06 11:09:20,374 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:09:20,374 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:09:20,398 #Trainable/total parameters: 1,302,528/165,818,162, Ratio: 0.786% 
+SMOKE {"variant": "ln4_p3_ext1", "passed": true}
+2026-12-06 11:09:25,457 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:09:25,457 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:09:25,482 #Trainable/total parameters: 147,456/165,818,162, Ratio: 0.089% 
+SMOKE {"variant": "ln8_p1_ext0", "passed": true}
+2026-12-06 11:09:31,610 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:09:31,610 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:09:31,639 #Trainable/total parameters: 1,327,104/165,818,162, Ratio: 0.800% 
+SMOKE {"variant": "ln8_p1_ext1", "passed": true}
+2026-12-06 11:09:37,723 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:09:37,723 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:09:37,748 #Trainable/total parameters: 147,456/165,818,162, Ratio: 0.089% 
+SMOKE {"variant": "ln8_p3_ext0", "passed": true}
+2026-12-06 11:09:43,605 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:09:43,605 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:09:43,630 #Trainable/total parameters: 1,327,104/165,818,162, Ratio: 0.800% 
+SMOKE {"variant": "ln8_p3_ext1", "passed": true}
+2026-12-06 11:09:49,391 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:09:49,391 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:09:49,415 #Trainable/total parameters: 165,888/165,818,162, Ratio: 0.100% 
+SMOKE {"variant": "ln11_p1_ext0", "passed": true}
+2026-12-06 11:09:55,443 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:09:55,444 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:09:55,469 #Trainable/total parameters: 1,345,536/165,818,162, Ratio: 0.811% 
+SMOKE {"variant": "ln11_p1_ext1", "passed": true}
+2026-12-06 11:10:01,500 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:01,500 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:01,526 #Trainable/total parameters: 165,888/165,818,162, Ratio: 0.100% 
+SMOKE {"variant": "ln11_p3_ext0", "passed": true}
+2026-12-06 11:10:08,232 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:08,232 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:08,256 #Trainable/total parameters: 1,345,536/165,818,162, Ratio: 0.811% 
+SMOKE {"variant": "ln11_p3_ext1", "passed": true}
+2026-12-06 11:10:14,923 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:14,923 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:14,946 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "external_p1", "passed": true}
+2026-12-06 11:10:18,777 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:18,777 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:18,800 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "external_p3", "passed": true}
+2026-12-06 11:10:22,745 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:22,745 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:22,770 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "set5", "passed": true}
+2026-12-06 11:10:26,362 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:26,362 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:26,410 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "set5_soft", "passed": true}
+2026-12-06 11:10:29,724 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:29,724 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:29,769 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "nucleus90", "passed": true}
+2026-12-06 11:10:33,120 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:33,121 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:33,170 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "set5_cond", "passed": true}
+2026-12-06 11:10:36,534 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:36,534 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:36,585 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "set5_soft_cond", "passed": true}
+2026-12-06 11:10:39,994 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:39,994 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:40,042 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "random5", "passed": true}
+2026-12-06 11:10:43,381 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:43,381 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:43,431 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "repeat_current", "passed": true}
+2026-12-06 11:10:49,027 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 11:10:49,027 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 11:10:49,080 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE {"variant": "replay_history", "passed": true}

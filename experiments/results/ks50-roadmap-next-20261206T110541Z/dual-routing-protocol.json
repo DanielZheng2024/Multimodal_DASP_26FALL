@@ -1,0 +1,64 @@
+{
+  "script_sha256": "4cacb3a0b236554eb6d070e8204d048df20438bccda2a885d146a938c9c2825d",
+  "conditions": {
+    "clean": {},
+    "video_gaussian": {
+      "video": "gaussian_noise"
+    },
+    "audio_gaussian": {
+      "audio": "gaussian_noise"
+    },
+    "video_glass": {
+      "video": "glass_blur"
+    },
+    "audio_traffic": {
+      "audio": "traffic"
+    },
+    "video_fog": {
+      "video": "fog"
+    },
+    "audio_rain": {
+      "audio": "rain"
+    },
+    "dual_gaussian_noise_gaussian_noise": {
+      "audio": "gaussian_noise",
+      "video": "gaussian_noise"
+    },
+    "dual_gaussian_noise_glass_blur": {
+      "audio": "gaussian_noise",
+      "video": "glass_blur"
+    },
+    "dual_gaussian_noise_fog": {
+      "audio": "gaussian_noise",
+      "video": "fog"
+    },
+    "dual_traffic_gaussian_noise": {
+      "audio": "traffic",
+      "video": "gaussian_noise"
+    },
+    "dual_traffic_glass_blur": {
+      "audio": "traffic",
+      "video": "glass_blur"
+    },
+    "dual_traffic_fog": {
+      "audio": "traffic",
+      "video": "fog"
+    },
+    "dual_rain_gaussian_noise": {
+      "audio": "rain",
+      "video": "gaussian_noise"
+    },
+    "dual_rain_glass_blur": {
+      "audio": "rain",
+      "video": "glass_blur"
+    },
+    "dual_rain_fog": {
+      "audio": "rain",
+      "video": "fog"
+    }
+  },
+  "split": "dev",
+  "batch_size": 64,
+  "model_updates": 0,
+  "threshold_rule": "Per-modality maximum clean-development redundancy + 0.005; descriptive calibration on the same development set."
+}

@@ -1,0 +1,17 @@
+{
+  "selected": null,
+  "deltas": {
+    "continual_forward": {
+      "corrupt": 0.007649646203862992,
+      "audio": -0.0026773761713519972,
+      "video": 0.01178045515394921,
+      "periodic": -0.0024861350162556084
+    },
+    "continual_reverse": {
+      "corrupt": 0.008510231401797408,
+      "audio": 0.0,
+      "video": 0.011914323962516793,
+      "periodic": -0.004111684834576468
+    }
+  }
+}
