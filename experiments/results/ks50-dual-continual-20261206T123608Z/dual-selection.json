@@ -1,0 +1,56 @@
+{
+  "selected": null,
+  "decisions": {
+    "quadrant_kl_lr1": {
+      "eligible": false,
+      "gains": {
+        "single": 0.0,
+        "audio": 0.0,
+        "video": 0.0,
+        "dual_vs_best_reference": -0.028112449799196804
+      },
+      "single_reference": "baseline"
+    },
+    "quadrant_nokl_lr1": {
+      "eligible": false,
+      "gains": {
+        "single": 0.0,
+        "audio": 0.0,
+        "video": 0.0,
+        "dual_vs_best_reference": -0.028112449799196804
+      },
+      "single_reference": "baseline"
+    },
+    "dual_lr1": {
+      "eligible": false,
+      "gains": {
+        "single": 0.0,
+        "audio": 0.0,
+        "video": 0.0,
+        "dual_vs_best_reference": -0.00669344042838016
+      },
+      "single_reference": "baseline"
+    },
+    "dual_lr4": {
+      "eligible": false,
+      "gains": {
+        "single": 0.00033467202141901353,
+        "audio": 0.0006693440428380271,
+        "video": 0.0,
+        "dual_vs_best_reference": -0.002008032128514081
+      },
+      "single_reference": "plastic_lr4"
+    },
+    "dual_soft_lr4": {
+      "eligible": false,
+      "gains": {
+        "single": 0.00033467202141901353,
+        "audio": 0.0006693440428380271,
+        "video": 0.0,
+        "dual_vs_best_reference": -0.0046854082998661895
+      },
+      "single_reference": "plastic_lr4"
+    }
+  },
+  "frozen_utc": "2026-12-06T13:00:11.344827+00:00"
+}

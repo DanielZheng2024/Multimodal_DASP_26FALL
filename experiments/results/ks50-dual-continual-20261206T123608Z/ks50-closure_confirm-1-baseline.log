@@ -1,0 +1,13 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-06 17:08:15,293 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 17:08:15,293 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 17:08:15,381 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+RESULT {"condition": "video_gaussian_noise", "correct": 1055, "n": 1968, "seconds": 162.49359358334914, "peak_MiB": 3595.259765625}
+RESULT {"condition": "video_glass_blur", "correct": 1335, "n": 1968, "seconds": 10.16648149304092, "peak_MiB": 3596.583984375}
+RESULT {"condition": "video_fog", "correct": 1245, "n": 1968, "seconds": 40.10393791599199, "peak_MiB": 3596.583984375}
+RESULT {"condition": "audio_gaussian_noise", "correct": 1477, "n": 1968, "seconds": 161.6377467806451, "peak_MiB": 3178.3359375}
+RESULT {"condition": "audio_traffic", "correct": 1395, "n": 1968, "seconds": 268.1471121297218, "peak_MiB": 3178.3359375}
+RESULT {"condition": "audio_rain", "correct": 1416, "n": 1968, "seconds": 117.18918044026941, "peak_MiB": 3178.3359375}
+RESULT {"condition": "clean", "correct": 1620, "n": 1968, "seconds": 9.683563760016114, "peak_MiB": 2486.3056640625}
+COMPLETE {"dual_mean": null, "audio_mean": 0.7262872628726287, "video_mean": 0.6156842818428184, "single_mean": 0.6709857723577236, "corrupt_mean": 0.6709857723577236, "clean": 0.823170731707317, "early": 0.62109375, "late": 0.6744565217391304, "stream_late": 0.6826923076923077, "seconds": 769.4216161030345, "peak_MiB": 3596.583984375, "optimizer_steps": 186, "reset_events": 0}

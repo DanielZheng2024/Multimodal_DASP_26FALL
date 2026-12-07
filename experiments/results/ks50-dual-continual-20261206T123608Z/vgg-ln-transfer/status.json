@@ -1,0 +1,36 @@
+{
+  "state": "complete",
+  "jobs": [
+    {
+      "label": "vggsound-closure_confirm-1-plastic_modality_lr",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/phase3_amp_entry.py",
+        "experiments/evaluate_phase3_vgg_ln.py",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-dual-continual-20261206T123608Z/vgg-ln-transfer",
+        "plastic_modality_lr"
+      ],
+      "exit_code": 0,
+      "seconds": 77.48824051534757
+    },
+    {
+      "label": "vggsound-closure_confirm-1-ln4_p3_modality_lr",
+      "state": "complete",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/phase3_amp_entry.py",
+        "experiments/evaluate_phase3_vgg_ln.py",
+        "/workspace/DASP-roadmap-20261206/logs/ks50-dual-continual-20261206T123608Z/vgg-ln-transfer",
+        "ln4_p3_modality_lr"
+      ],
+      "exit_code": 0,
+      "seconds": 77.40057640522718
+    }
+  ],
+  "recovery_directory": "recovery/20261206T192449.452206Z",
+  "seconds": 155.01850529015064,
+  "finished_utc": "2026-12-06T19:27:24.505027+00:00"
+}

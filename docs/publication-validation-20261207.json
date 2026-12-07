@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-07",
+  "complete": true,
+  "scope": "offline publication checks; no new GPU evaluations",
+  "archive_files": 183,
+  "archive_bytes": 44334987,
+  "frozen_runtime_files": 41,
+  "complete_evaluation_files_in_main": 52,
+  "scored_instances_in_main": 597936,
+  "batches_in_main": 9539,
+  "optimizer_steps_in_main": 7493,
+  "raw_counts_match_predictions_and_summaries": true,
+  "historical_archive_sha_match": true,
+  "runtime_matches_frozen_source_lf_only": true,
+  "existing_output_directory_protected": true,
+  "dry_run_matrices": [
+    {
+      "dataset": "ks50",
+      "recipe": "dual",
+      "jobs": 5,
+      "seeds": [
+        1
+      ]
+    },
+    {
+      "dataset": "ks50",
+      "recipe": "ln",
+      "jobs": 15,
+      "seeds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "recipe": "dual",
+      "jobs": 5,
+      "seeds": [
+        1
+      ]
+    },
+    {
+      "dataset": "vggsound",
+      "recipe": "ln",
+      "jobs": 5,
+      "seeds": [
+        1
+      ]
+    }
+  ],
+  "key_results_percent": {
+    "ks50_dual": {
+      "source": 23.280826558265584,
+      "baseline": 32.02066395663957,
+      "plastic_lr4": 33.12161246612466,
+      "pta": 29.894986449864504,
+      "dual_lr4": 36.13651761517615,
+      "gain_over_lr4_pp": 3.0149051490514935
+    },
+    "vggsound_dual": {
+      "source": 7.632146709816613,
+      "baseline": 13.619201725997844,
+      "plastic_lr4": 14.823804386911183,
+      "pta": 11.875224739302409,
+      "dual_lr4": 16.217188061848255,
+      "gain_over_lr4_pp": 1.3933836749370716
+    },
+    "ks50_ln": {
+      "baseline": {
+        "seeds": [
+          67.09857723577237,
+          67.28489159891599,
+          67.20867208672087
+        ],
+        "mean": 67.19738030713641
+      },
+      "plastic_lr4": {
+        "seeds": [
+          67.4288617886179,
+          68.0809620596206,
+          67.73373983739837
+        ],
+        "mean": 67.74785456187895
+      },
+      "plastic_modality_lr": {
+        "seeds": [
+          67.62364498644986,
+          68.0640243902439,
+          67.85230352303523
+        ],
+        "mean": 67.846657633243
+      },
+      "ln4_p3_modality_lr": {
+        "seeds": [
+          68.00474254742547,
+          68.57215447154472,
+          68.21646341463415
+        ],
+        "mean": 68.26445347786812
+      }
+    }
+  }
+}

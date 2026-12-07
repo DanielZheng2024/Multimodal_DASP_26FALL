@@ -1,38 +1,40 @@
 # Multimodal_DASP_26FALL
 
-DASP 多模态测试时适应复现项目。目前研究重点为 **Kinetics50 单模态受损**。
+DASP多模态测试时适应复现与改进。主线收录 **双模态受损的双侧适应（LR×4）** 和 **KS50单损的校准LayerNorm（音频LR1、视觉LR4）**。
 
-本仓库基于 [he4cs/DASP](https://github.com/he4cs/DASP) 的 `f43db39`，保留原作者提交历史。本次发布包括原版 Source/DASP baseline、运行与校验工具以及已完成实验的原始结果。
+| 有效方案与评测范围 | 原版DASP % | Plastic LR×4 % | 发布方案 % |
+| --- | ---: | ---: | ---: |
+| 双侧，KS50六个非对角双损，1,968视频/条件 | 32.021 | 33.122 | **36.137** |
+| 双侧，VGGSound九组双损，1,236视频/条件 | 13.619 | 14.824 | **16.217** |
+| 校准LN，KS50六单损，1,968视频/条件、三种子平均 | 67.197 | 67.748 | **68.264** |
 
-- [项目状态、历史尝试与下一步](PROJECT_STATE.md)
-- [Baseline 环境、数据、运行命令和验证范围](docs/BASELINE.md)
-- [Baseline 逐条件结果](experiments/results/baseline-B-20261201T142133Z/results.csv)
-- [原作者文档与论文引用](docs/UPSTREAM_README.md)
+LN相同模态学习率的无LN对照为67.847%，LN额外增益+0.418pp。VGG LN整体增益区间跨0；KS50三组双损开发原晋级门槛未通过，六组补充与VGG固定确认取得上述增益。协议、区间、负收益条件和适用范围见[有效方案与最终结果](docs/VALIDATED_RESULTS.md)。
 
-## 已完成的 baseline
+- [代码修改、学习率、运行命令与结果证据](docs/VALIDATED_RESULTS.md)
+- [各个exp_分支与所有尝试](docs/BRANCHES.md)
+- [项目状态](PROJECT_STATE.md)
+- [原版Baseline复现](docs/BASELINE.md)
+- [原作者说明与论文引用](docs/UPSTREAM_README.md)
 
-| 数据集 | Source 受损均值 % | DASP 受损均值 % | 增益（百分点） | 干净准确率 % |
-|---|---:|---:|---:|---:|
-| Kinetics50 | 60.96 | 67.36 | +6.39 | 82.24 |
-| VGGSound | 40.97 | 47.39 | +6.42 | 63.24 |
+## 运行
 
-协议：六种5级单模态损坏、每域重置、种子1；每条件分别2,466/14,046视频。干净准确率两种方法相同。以上不是论文全部损坏类型/强度的完整均值。
-
-## 使用
-
-按[复现说明](docs/BASELINE.md)准备环境、数据和权重后：
+按[环境与输入说明](docs/VALIDATED_RESULTS.md#运行)准备数据、检查点和依赖后：
 
 ```bash
-python experiments/baseline/run.py --datasets ks50
-python experiments/baseline/run.py --datasets ks50 vggsound
+python experiments/run_validated.py --recipe dual --dataset ks50 --dry-run
+python experiments/run_validated.py --recipe dual --dataset ks50 --run-dir logs/validated-dual-ks50
+python experiments/run_validated.py --recipe ln --dataset ks50 --run-dir logs/validated-ln-ks50
 ```
 
-无需GPU即可复核历史归档：
+只复核发布结果与源码，无需GPU：
 
 ```bash
+python experiments/verify_publication.py
 python experiments/baseline/verify_results.py
 ```
 
-新可移植入口已做静态及音频处理等价检查，尚未重新执行完整GPU评测；这里发布的是历史完成结果。数据集和模型权重不纳入Git，原仓库附带的噪声/图像素材保留。
+## 原版复现与来源
 
-失败改动、学习率×4及其结果**只记录在`PROJECT_STATE.md`**，不包含对应实验实现；默认baseline学习率与算法保持原设置。
+全量六类单损、seed1、每条件重置：KS50 Source60.962% → DASP67.356%；VGGSound40.967% → 47.390%。该全量baseline与上表确认子集分别报告。
+
+本仓库基于 [he4cs/DASP](https://github.com/he4cs/DASP) 的 `f43db39`，保留原作者提交历史、算法默认配置与引用。结果为已完成GPU实验，发布文件保留原字节；新公共调度入口做了离线检查。数据与模型权重按原作者说明另行准备。

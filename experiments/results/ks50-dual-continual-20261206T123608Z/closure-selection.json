@@ -1,0 +1,12 @@
+{
+  "winner": "ln4_p3_modality_lr",
+  "selected": "ln4_p3_modality_lr",
+  "development_eligible": true,
+  "development_gains": {
+    "single": 0.004350736278447065,
+    "audio": 0.004685408299865967,
+    "video": 0.004016064257028162
+  },
+  "closure_stress_forward": 0.0025100401606426015,
+  "closure_stress_reverse": 0.0015060240963854499
+}

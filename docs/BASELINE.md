@@ -1,6 +1,6 @@
 # Baseline 复现与结果
 
-此仓库基于 [he4cs/DASP](https://github.com/he4cs/DASP) 的 `f43db39`，保留原始算法及默认学习率。论文和引用见[原作者说明](UPSTREAM_README.md)。项目状态与未发布的尝试见[PROJECT_STATE.md](../PROJECT_STATE.md)。
+此仓库基于 [he4cs/DASP](https://github.com/he4cs/DASP) 的 `f43db39`，保留原始算法及默认学习率。论文和引用见[原作者说明](UPSTREAM_README.md)。项目状态与各实验分支的尝试见[PROJECT_STATE.md](../PROJECT_STATE.md)。
 
 ## 已完成结果
 

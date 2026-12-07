@@ -26,3 +26,8 @@ __pycache__/
 /image.png
 /experiments/results/*
 !/experiments/results/baseline-B-20261201T142133Z/
+
+# Curated evidence for the published recipes.
+!/experiments/results/ks50-dual-continual-20261206T123608Z/
+/cache/
+/experiments/support/*.so

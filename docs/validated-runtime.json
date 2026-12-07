@@ -1,0 +1,210 @@
+{
+  "description": "Runtime source matches frozen GPU-run files (LF normalization only); input fingerprints are exact.",
+  "files": {
+    "conf.py": {
+      "sha256": "2f47657d9101e455502744c2caed955130d931f5a96b7234e81b30943e9d6fd6",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/conf.py"
+    },
+    "datasets/AudiosetDataset.py": {
+      "sha256": "855730aa9b65102ab43daf80829328441b78c7fbb29ff74dc773c83148f72777",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/datasets/AudiosetDataset.py"
+    },
+    "datasets/corruption_datasets.py": {
+      "sha256": "5d17d834f4e362aa31d1f0399d5f3e1fdbcaa05b931b1f9e5aacaa9eac5c3ea4",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/datasets/corruption_datasets.py"
+    },
+    "datasets/data_loading.py": {
+      "sha256": "25cacd1e34105a3e588aff5ff13a79601ae5eff57d44562505d77f8e8603caee",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/datasets/data_loading.py"
+    },
+    "experiments/dasp_next.py": {
+      "sha256": "dd38b7f2c1bd9d31a852382a016b59129df7c8229a78a637751b4f6b0ec7a940",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/experiments/dasp_next.py"
+    },
+    "experiments/dasp_phase3.py": {
+      "sha256": "a35134bde9e198550edfd4f30f039edb3f4ec27199839534e06814d05bbf1332",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/experiments/dasp_phase3.py"
+    },
+    "experiments/dasp_roadmap.py": {
+      "sha256": "c789fbc2db85ed7b9403d021ce58addcd382e9c777e2fa3bc7e174daa4cdc047",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/experiments/dasp_roadmap.py"
+    },
+    "experiments/evaluate_phase3.py": {
+      "sha256": "8df14c76ca05837e2f43c5fd5e997a3cb223c9ab1c00ff386d9ac1973e205836",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/experiments/evaluate_phase3.py"
+    },
+    "experiments/ks50_adaptation.py": {
+      "sha256": "510dad9d92f12b64a3ddc160714d364cb02a9c0f91448266d9e2d422a91ed80e",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/experiments/ks50_adaptation.py"
+    },
+    "experiments/ks50_single.py": {
+      "sha256": "1ddbf45a5969b4d046e84df7d65b6963c6452c732a6b2173a90ba437fb87eb70",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/experiments/ks50_single.py"
+    },
+    "experiments/phase3_data.py": {
+      "sha256": "521a84a238c05739b301a1e388e35f531e78f9f1eeb8b449f5580f974afae4bc",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/experiments/phase3_data.py"
+    },
+    "methods/base.py": {
+      "sha256": "1b2018d465848f597ef275181415763ee2d9b638c26c4c92f32116d40170f7be",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/methods/base.py"
+    },
+    "methods/dasp.py": {
+      "sha256": "6753c08089b7f76be7ac76297bd0fd66053fa2b878542c7b041498b52aef57be",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/methods/dasp.py"
+    },
+    "methods/pta.py": {
+      "sha256": "94614fe915e213b9bef4815fa22db5d5c2136cc56338ab0946fa9e65e04c7e71",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/methods/pta.py"
+    },
+    "methods/source.py": {
+      "sha256": "dcc528c0eb343a49674929778ec964533edb48e612e89f1dc2f60d516deb997a",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/methods/source.py"
+    },
+    "models/cav_mae.py": {
+      "sha256": "930d3a34181367f7648ba7ba470eb0a0623bbceb99e898ed528eb85a566e8f6e",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/models/cav_mae.py"
+    },
+    "models/model.py": {
+      "sha256": "367cd0aefb63131deff7874d68c4453cd1af60e0fa11cdb1e61a6f426b1a0ae8",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/models/model.py"
+    },
+    "preprocess/make_corruptions_audio.py": {
+      "sha256": "40b75d27a90257e5a855a8b1034578458918045a36c778fe1e847627f5946432",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/preprocess/make_corruptions_audio.py"
+    },
+    "preprocess/make_corruptions_image.py": {
+      "sha256": "ba7bfc835aab7131432eb01a206f45041d6cf21b72c9f21e1192065c0a6e3735",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/preprocess/make_corruptions_image.py"
+    },
+    "cfgs/ks50_c/dasp.yaml": {
+      "sha256": "eaaee6be1ea6bf932475dfed00093a57b9506395058c9e4b2b569524eb884d47",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/cfgs/ks50_c/dasp.yaml"
+    },
+    "cfgs/ks50_c/pta.yaml": {
+      "sha256": "87ff7052b31d941ac62941083ad8461a78db6ec26bc38178f8ceab3bed80561c",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/cfgs/ks50_c/pta.yaml"
+    },
+    "cfgs/vggsound_c/dasp.yaml": {
+      "sha256": "830cbe731b628d60d392d6024ee58c476c8bc659cb164606da616e680ab683ef",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/cfgs/vggsound_c/dasp.yaml"
+    },
+    "cfgs/vggsound_c/pta.yaml": {
+      "sha256": "f342017e152da043f6c9b417b6f300deca0ae1a68d5f766ea0ee4f6607c22603",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/cfgs/vggsound_c/pta.yaml"
+    },
+    "datasets/ks50_list/test_list.json": {
+      "sha256": "0e6e92d8722c6c871acdbab1d76fb8ee4d425651b35462f0f1bc0b1163ee875e",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/datasets/ks50_list/test_list.json"
+    },
+    "datasets/vggsound_list/test_list.json": {
+      "sha256": "3b56702c82697c3ab6aec63180994062e95169eaaf0da39b597b8d49ccca33d0",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/frozen-inputs/datasets/vggsound_list/test_list.json"
+    },
+    "experiments/phase3_amp_entry.py": {
+      "sha256": "7f83d634089f82ffcb386369a4b3f70fe9b34934c6f8e18499037f07fc89137e",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/finalization/phase3_amp_entry.py"
+    },
+    "experiments/support/fast_glass.py": {
+      "sha256": "c0cce265a5d8f08fd01ca29ddeebb495fdb2619c7a20b970e3a76040c3c3938d",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/auxiliary/fast_glass.py"
+    },
+    "experiments/support/glass_kernel.c": {
+      "sha256": "ad639b791b438c95a50421e03ad6ff650d6730fa4659500ecd765f6e38c7c52e",
+      "normalize_lf": true,
+      "reference": "experiments/results/ks50-dual-continual-20261206T123608Z/code/auxiliary/glass_kernel.c"
+    },
+    "preprocess/noisy_audios/crowd.wav": {
+      "sha256": "c930f3ac9dfdb9b79b679534ce05d6ffad3986fe1ed521740a972b492dd10ea3",
+      "normalize_lf": false,
+      "reference": "protocol.json auxiliary_hashes"
+    },
+    "preprocess/noisy_audios/rain.wav": {
+      "sha256": "5ec07562c87a3e24a2dcdf054ee326dd3ddcb87e1b76e9ad7f37b3c9ae22df72",
+      "normalize_lf": false,
+      "reference": "protocol.json auxiliary_hashes"
+    },
+    "preprocess/noisy_audios/thunder.wav": {
+      "sha256": "f5c11ff6c5bf4b17d971cc76498ebe4429c74f844cdbec844442c2f0dc32db48",
+      "normalize_lf": false,
+      "reference": "protocol.json auxiliary_hashes"
+    },
+    "preprocess/noisy_audios/traffic.wav": {
+      "sha256": "e5417b97e818cb1fed328d62d3d72095d57a4c896124dc4e90e4c86df1c0e85d",
+      "normalize_lf": false,
+      "reference": "protocol.json auxiliary_hashes"
+    },
+    "preprocess/noisy_audios/wind.wav": {
+      "sha256": "a67bd0d10d50a99c90b9e0fecbf4c9dfcfc2346bc1e465919370ac7f2459b987",
+      "normalize_lf": false,
+      "reference": "protocol.json auxiliary_hashes"
+    },
+    "preprocess/frost_images/1.png": {
+      "sha256": "ff9f907860bd7a835d459e32f9d588062b7f61ee267343cc7222b56753a14755",
+      "normalize_lf": false,
+      "reference": "protocol.json auxiliary_hashes"
+    },
+    "preprocess/frost_images/2.png": {
+      "sha256": "fe211a89b336999c207a852ce05818d4545d0b57c5beadd824b4cc9d9a9b6137",
+      "normalize_lf": false,
+      "reference": "protocol.json auxiliary_hashes"
+    },
+    "preprocess/frost_images/3.jpg": {
+      "sha256": "3f8b91ca1a9fa7167b09e773da53f5ae60d0a1fd88f02a783f6e328a72887f6e",
+      "normalize_lf": false,
+      "reference": "protocol.json auxiliary_hashes"
+    },
+    "preprocess/frost_images/4.jpg": {
+      "sha256": "5fc6a19df4a429ba68abdcc8f8a4278d4c9f81c9ccafd2c92ab0c8cf8992ebd2",
+      "normalize_lf": false,
+      "reference": "protocol.json auxiliary_hashes"
+    },
+    "preprocess/frost_images/5.jpg": {
+      "sha256": "1f92b2f48408748085b68dd81d816ef239f42cef3029c25d041fcb6760fb4f25",
+      "normalize_lf": false,
+      "reference": "protocol.json auxiliary_hashes"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/protocol.json": {
+      "sha256": "1c618360cf1236c48de0b0975e905ccb10b6517e965cc1bee984cd675bb7e87a",
+      "normalize_lf": false,
+      "reference": "sealed original artifact"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/thresholds-ks50.json": {
+      "sha256": "e3cc0587de3c78df09e274638889160424eb11c037b55b4f0a51ec0718389613",
+      "normalize_lf": false,
+      "reference": "sealed original artifact"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/thresholds-vggsound.json": {
+      "sha256": "6d795ec6c196452112c7731ee9cd7a4520e4ea1dd7f4bd7ee5046f4728e88274",
+      "normalize_lf": false,
+      "reference": "sealed original artifact"
+    }
+  }
+}
