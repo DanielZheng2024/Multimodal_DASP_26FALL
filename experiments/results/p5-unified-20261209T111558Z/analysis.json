@@ -1,0 +1,2064 @@
+{
+  "complete": true,
+  "summaries": [
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "source",
+      "dual_mean": 0.24207942882641678,
+      "audio_mean": 0.7074966532797857,
+      "video_mean": 0.5107095046854083,
+      "single_mean": 0.6091030789825971,
+      "corrupt_mean": 0.3888888888888889,
+      "clean": 0.8192771084337349,
+      "early": 0.34270833333333334,
+      "late": 0.40486486486486484,
+      "stream_late": null,
+      "seconds": 87.96528191817924,
+      "peak_MiB": 2462.59912109375,
+      "optimizer_steps": 0,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "baseline",
+      "dual_mean": 0.29473449352967424,
+      "audio_mean": 0.7329317269076304,
+      "video_mean": 0.5635876840696118,
+      "single_mean": 0.6482597054886211,
+      "corrupt_mean": 0.436144578313253,
+      "clean": 0.8192771084337349,
+      "early": 0.3541666666666667,
+      "late": 0.4645045045045045,
+      "stream_late": null,
+      "seconds": 90.83754939353094,
+      "peak_MiB": 3593.583984375,
+      "optimizer_steps": 115,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "plastic_lr4",
+      "dual_mean": 0.32574743418116914,
+      "audio_mean": 0.7302543507362785,
+      "video_mean": 0.5950468540829986,
+      "single_mean": 0.6626506024096386,
+      "corrupt_mean": 0.4605087014725568,
+      "clean": 0.8192771084337349,
+      "early": 0.36666666666666664,
+      "late": 0.492972972972973,
+      "stream_late": null,
+      "seconds": 90.05149309616536,
+      "peak_MiB": 3726.07470703125,
+      "optimizer_steps": 115,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "pta",
+      "dual_mean": 0.2626059794734494,
+      "audio_mean": 0.7088353413654619,
+      "video_mean": 0.533467202141901,
+      "single_mean": 0.6211512717536815,
+      "corrupt_mean": 0.4060240963855422,
+      "clean": 0.8232931726907631,
+      "early": 0.34427083333333336,
+      "late": 0.4273873873873874,
+      "stream_late": null,
+      "seconds": 199.32560460548848,
+      "peak_MiB": 13918.271484375,
+      "optimizer_steps": 128,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "dual_lr4",
+      "dual_mean": 0.33556448014279344,
+      "audio_mean": 0.7295850066934405,
+      "video_mean": 0.5950468540829986,
+      "single_mean": 0.6623159303882196,
+      "corrupt_mean": 0.4662650602409639,
+      "clean": 0.8192771084337349,
+      "early": 0.3734375,
+      "late": 0.4983783783783784,
+      "stream_late": null,
+      "seconds": 92.25664242031053,
+      "peak_MiB": 3726.1474609375,
+      "optimizer_steps": 120,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "ln4_p3_modality_lr",
+      "dual_mean": 0.3099062918340027,
+      "audio_mean": 0.7342704149933065,
+      "video_mean": 0.5990629183400268,
+      "single_mean": 0.6666666666666666,
+      "corrupt_mean": 0.4526104417670683,
+      "clean": 0.8192771084337349,
+      "early": 0.359375,
+      "late": 0.48486486486486485,
+      "stream_late": null,
+      "seconds": 97.6744565134868,
+      "peak_MiB": 3972.21142578125,
+      "optimizer_steps": 115,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "fallback_lr4",
+      "dual_mean": 0.33556448014279344,
+      "audio_mean": 0.7302543507362785,
+      "video_mean": 0.5950468540829986,
+      "single_mean": 0.6626506024096386,
+      "corrupt_mean": 0.46639892904953145,
+      "clean": 0.8192771084337349,
+      "early": 0.3734375,
+      "late": 0.4985585585585586,
+      "stream_late": null,
+      "seconds": 91.7560244644992,
+      "peak_MiB": 3727.1474609375,
+      "optimizer_steps": 120,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "fallback_soft_legacy_lr4",
+      "dual_mean": 0.33177153056671127,
+      "audio_mean": 0.7295850066934405,
+      "video_mean": 0.5943775100401606,
+      "single_mean": 0.6619812583668006,
+      "corrupt_mean": 0.4638554216867471,
+      "clean": 0.8192771084337349,
+      "early": 0.37135416666666665,
+      "late": 0.49585585585585584,
+      "stream_late": null,
+      "seconds": 95.09885614691302,
+      "peak_MiB": 3727.1474609375,
+      "optimizer_steps": 120,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "fallback_soft_entropy_lr4",
+      "dual_mean": 0.3342257920571174,
+      "audio_mean": 0.7295850066934405,
+      "video_mean": 0.5950468540829986,
+      "single_mean": 0.6623159303882196,
+      "corrupt_mean": 0.4654618473895582,
+      "clean": 0.8192771084337349,
+      "early": 0.37447916666666664,
+      "late": 0.4969369369369369,
+      "stream_late": null,
+      "seconds": 92.08282420225441,
+      "peak_MiB": 3727.1474609375,
+      "optimizer_steps": 120,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "fallback_modality_lr",
+      "dual_mean": 0.3353413654618474,
+      "audio_mean": 0.7329317269076304,
+      "video_mean": 0.5950468540829986,
+      "single_mean": 0.6639892904953145,
+      "corrupt_mean": 0.4668005354752343,
+      "clean": 0.8192771084337349,
+      "early": 0.3651041666666667,
+      "late": 0.501981981981982,
+      "stream_late": null,
+      "seconds": 91.8613361674361,
+      "peak_MiB": 3727.1474609375,
+      "optimizer_steps": 120,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "plus",
+      "dual_mean": 0.34538152610441775,
+      "audio_mean": 0.7342704149933065,
+      "video_mean": 0.5990629183400268,
+      "single_mean": 0.6666666666666666,
+      "corrupt_mean": 0.47389558232931733,
+      "clean": 0.8192771084337349,
+      "early": 0.3692708333333333,
+      "late": 0.5100900900900901,
+      "stream_late": null,
+      "seconds": 96.61425454868004,
+      "peak_MiB": 3971.9599609375,
+      "optimizer_steps": 120,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_dev",
+      "variant": "plus_entropy",
+      "dual_mean": 0.3438197233377956,
+      "audio_mean": 0.7342704149933065,
+      "video_mean": 0.5990629183400268,
+      "single_mean": 0.6666666666666666,
+      "corrupt_mean": 0.47295850066934414,
+      "clean": 0.8192771084337349,
+      "early": 0.3703125,
+      "late": 0.5084684684684685,
+      "stream_late": null,
+      "seconds": 97.0768158538267,
+      "peak_MiB": 3971.9599609375,
+      "optimizer_steps": 120,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_confirm",
+      "variant": "source",
+      "dual_mean": 0.23373983739837398,
+      "audio_mean": 0.6969850948509485,
+      "video_mean": 0.5225271002710027,
+      "single_mean": 0.6097560975609756,
+      "corrupt_mean": 0.3841463414634146,
+      "clean": 0.823170731707317,
+      "early": 0.384375,
+      "late": 0.3841304347826087,
+      "stream_late": 0.38672161172161174,
+      "seconds": 400.80319823371246,
+      "peak_MiB": 2462.59912109375,
+      "optimizer_steps": 0,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_confirm",
+      "variant": "baseline",
+      "dual_mean": 0.33152664859981934,
+      "audio_mean": 0.7264566395663957,
+      "video_mean": 0.6156842818428184,
+      "single_mean": 0.6710704607046071,
+      "corrupt_mean": 0.4673441734417344,
+      "clean": 0.823170731707317,
+      "early": 0.39791666666666664,
+      "late": 0.4721739130434783,
+      "stream_late": 0.48383699633699634,
+      "seconds": 303.4392633093521,
+      "peak_MiB": 3593.634765625,
+      "optimizer_steps": 440,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_confirm",
+      "variant": "plastic_lr4",
+      "dual_mean": 0.3445121951219512,
+      "audio_mean": 0.7223915989159891,
+      "video_mean": 0.6261856368563685,
+      "single_mean": 0.6742886178861789,
+      "corrupt_mean": 0.4764227642276423,
+      "clean": 0.823170731707317,
+      "early": 0.4244791666666667,
+      "late": 0.480036231884058,
+      "stream_late": 0.483470695970696,
+      "seconds": 312.42493134504184,
+      "peak_MiB": 3726.52392578125,
+      "optimizer_steps": 440,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_confirm",
+      "variant": "pta",
+      "dual_mean": 0.3002484191508582,
+      "audio_mean": 0.7017276422764228,
+      "video_mean": 0.5828252032520326,
+      "single_mean": 0.6422764227642276,
+      "corrupt_mean": 0.4370596205962059,
+      "clean": 0.823170731707317,
+      "early": 0.3848958333333333,
+      "late": 0.44068840579710145,
+      "stream_late": 0.45283882783882784,
+      "seconds": 653.5619393419474,
+      "peak_MiB": 13918.271484375,
+      "optimizer_steps": 496,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_confirm",
+      "variant": "dual_lr4",
+      "dual_mean": 0.36320009033423667,
+      "audio_mean": 0.7223915989159891,
+      "video_mean": 0.6261856368563685,
+      "single_mean": 0.6742886178861789,
+      "corrupt_mean": 0.48763550135501355,
+      "clean": 0.823170731707317,
+      "early": 0.4328125,
+      "late": 0.49144927536231886,
+      "stream_late": 0.4950091575091575,
+      "seconds": 312.29888840252534,
+      "peak_MiB": 3727.5224609375,
+      "optimizer_steps": 465,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_confirm",
+      "variant": "ln4_p3_modality_lr",
+      "dual_mean": 0.3435523938572719,
+      "audio_mean": 0.725609756097561,
+      "video_mean": 0.6341463414634146,
+      "single_mean": 0.6798780487804877,
+      "corrupt_mean": 0.47808265582655823,
+      "clean": 0.823170731707317,
+      "early": 0.41510416666666666,
+      "late": 0.48246376811594205,
+      "stream_late": 0.48965201465201463,
+      "seconds": 320.33360516279936,
+      "peak_MiB": 3971.83642578125,
+      "optimizer_steps": 440,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_confirm",
+      "variant": "fallback_lr4",
+      "dual_mean": 0.363087172538392,
+      "audio_mean": 0.7222222222222222,
+      "video_mean": 0.6261856368563685,
+      "single_mean": 0.6742039295392953,
+      "corrupt_mean": 0.48753387533875336,
+      "clean": 0.823170731707317,
+      "early": 0.4328125,
+      "late": 0.49134057971014494,
+      "stream_late": 0.49491758241758244,
+      "seconds": 308.60428738128394,
+      "peak_MiB": 3728.2724609375,
+      "optimizer_steps": 465,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_confirm",
+      "variant": "fallback_modality_lr",
+      "dual_mean": 0.37076558265582654,
+      "audio_mean": 0.7264566395663957,
+      "video_mean": 0.6261856368563685,
+      "single_mean": 0.6763211382113821,
+      "corrupt_mean": 0.4929878048780488,
+      "clean": 0.823170731707317,
+      "early": 0.4234375,
+      "late": 0.49782608695652175,
+      "stream_late": 0.503021978021978,
+      "seconds": 310.0721461568028,
+      "peak_MiB": 3728.2724609375,
+      "optimizer_steps": 465,
+      "reset_events": 0
+    },
+    {
+      "dataset": "ks50",
+      "phase": "p5_confirm",
+      "variant": "plus",
+      "dual_mean": 0.38934056007226736,
+      "audio_mean": 0.725609756097561,
+      "video_mean": 0.6344850948509485,
+      "single_mean": 0.6800474254742547,
+      "corrupt_mean": 0.5056233062330623,
+      "clean": 0.823170731707317,
+      "early": 0.4317708333333333,
+      "late": 0.5107608695652174,
+      "stream_late": 0.5182234432234433,
+      "seconds": 331.7150255125016,
+      "peak_MiB": 3970.6591796875,
+      "optimizer_steps": 465,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "source",
+      "dual_mean": 0.07308522114347357,
+      "audio_mean": 0.2605177993527508,
+      "video_mean": 0.540183387270766,
+      "single_mean": 0.40035059331175843,
+      "corrupt_mean": 0.20399137001078751,
+      "clean": 0.616504854368932,
+      "early": 0.23125,
+      "late": 0.20084235860409147,
+      "stream_late": 0.21316758747697975,
+      "seconds": 217.2920155953616,
+      "peak_MiB": 2464.150390625,
+      "optimizer_steps": 0,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "baseline",
+      "dual_mean": 0.12531463502337287,
+      "audio_mean": 0.33791801510248115,
+      "video_mean": 0.54638619201726,
+      "single_mean": 0.44215210355987056,
+      "corrupt_mean": 0.25204962243797197,
+      "clean": 0.616504854368932,
+      "early": 0.23958333333333334,
+      "late": 0.25348977135980744,
+      "stream_late": 0.27209944751381215,
+      "seconds": 210.8935097269714,
+      "peak_MiB": 3596.54833984375,
+      "optimizer_steps": 274,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "plastic_lr4",
+      "dual_mean": 0.1371808701905789,
+      "audio_mean": 0.3481661272923409,
+      "video_mean": 0.5393743257820928,
+      "single_mean": 0.4437702265372169,
+      "corrupt_mean": 0.25981661272923406,
+      "clean": 0.616504854368932,
+      "early": 0.24947916666666667,
+      "late": 0.26101083032490974,
+      "stream_late": 0.28011049723756903,
+      "seconds": 212.31234945869073,
+      "peak_MiB": 3730.0009765625,
+      "optimizer_steps": 274,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "pta",
+      "dual_mean": 0.11129090255303847,
+      "audio_mean": 0.3047464940668824,
+      "video_mean": 0.5399137001078749,
+      "single_mean": 0.4223300970873786,
+      "corrupt_mean": 0.23570658036677453,
+      "clean": 0.6124595469255664,
+      "early": 0.23333333333333334,
+      "late": 0.23598074608904934,
+      "stream_late": 0.25828729281767954,
+      "seconds": 433.221966562327,
+      "peak_MiB": 14856.67041015625,
+      "optimizer_steps": 314,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "dual_lr4",
+      "dual_mean": 0.15165408126573174,
+      "audio_mean": 0.3481661272923409,
+      "video_mean": 0.5391046386192018,
+      "single_mean": 0.4436353829557714,
+      "corrupt_mean": 0.2684466019417476,
+      "clean": 0.616504854368932,
+      "early": 0.2552083333333333,
+      "late": 0.2699759326113117,
+      "stream_late": 0.2883977900552486,
+      "seconds": 210.8084503854625,
+      "peak_MiB": 3729.99951171875,
+      "optimizer_steps": 281,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "ln4_p3_modality_lr",
+      "dual_mean": 0.1326860841423948,
+      "audio_mean": 0.3438511326860842,
+      "video_mean": 0.5396440129449839,
+      "single_mean": 0.441747572815534,
+      "corrupt_mean": 0.25631067961165044,
+      "clean": 0.616504854368932,
+      "early": 0.24114583333333334,
+      "late": 0.2580625752105897,
+      "stream_late": 0.27661141804788214,
+      "seconds": 215.4377220813185,
+      "peak_MiB": 3975.3134765625,
+      "optimizer_steps": 274,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "fallback_lr4",
+      "dual_mean": 0.15165408126573174,
+      "audio_mean": 0.348435814455232,
+      "video_mean": 0.5393743257820928,
+      "single_mean": 0.4439050701186624,
+      "corrupt_mean": 0.268554476806904,
+      "clean": 0.616504854368932,
+      "early": 0.2552083333333333,
+      "late": 0.2700962695547533,
+      "stream_late": 0.2883057090239411,
+      "seconds": 214.2303797970526,
+      "peak_MiB": 3730.17529296875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "fallback_soft_legacy_lr4",
+      "dual_mean": 0.15183387270765913,
+      "audio_mean": 0.348435814455232,
+      "video_mean": 0.5391046386192018,
+      "single_mean": 0.4437702265372169,
+      "corrupt_mean": 0.2686084142394822,
+      "clean": 0.616504854368932,
+      "early": 0.2557291666666667,
+      "late": 0.2700962695547533,
+      "stream_late": 0.28812154696132597,
+      "seconds": 210.6802927441895,
+      "peak_MiB": 3729.87451171875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "fallback_soft_entropy_lr4",
+      "dual_mean": 0.15210355987055016,
+      "audio_mean": 0.3481661272923409,
+      "video_mean": 0.5393743257820928,
+      "single_mean": 0.4437702265372169,
+      "corrupt_mean": 0.26877022653721677,
+      "clean": 0.616504854368932,
+      "early": 0.2552083333333333,
+      "late": 0.27033694344163656,
+      "stream_late": 0.28848987108655616,
+      "seconds": 212.67800800595433,
+      "peak_MiB": 3730.17529296875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "fallback_modality_lr",
+      "dual_mean": 0.14347357065803668,
+      "audio_mean": 0.33791801510248115,
+      "video_mean": 0.54638619201726,
+      "single_mean": 0.44215210355987056,
+      "corrupt_mean": 0.26294498381877024,
+      "clean": 0.616504854368932,
+      "early": 0.24322916666666666,
+      "late": 0.265222623345367,
+      "stream_late": 0.2841620626151013,
+      "seconds": 209.09904794534668,
+      "peak_MiB": 3729.87451171875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "plus",
+      "dual_mean": 0.15129449838187703,
+      "audio_mean": 0.3438511326860842,
+      "video_mean": 0.5428802588996764,
+      "single_mean": 0.4433656957928802,
+      "corrupt_mean": 0.2681229773462783,
+      "clean": 0.616504854368932,
+      "early": 0.24427083333333333,
+      "late": 0.27087845968712393,
+      "stream_late": 0.29097605893186,
+      "seconds": 215.70900590065867,
+      "peak_MiB": 3975.06201171875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_dev",
+      "variant": "plus_entropy",
+      "dual_mean": 0.15174397698669542,
+      "audio_mean": 0.3438511326860842,
+      "video_mean": 0.5428802588996764,
+      "single_mean": 0.4433656957928802,
+      "corrupt_mean": 0.2683926645091693,
+      "clean": 0.616504854368932,
+      "early": 0.2453125,
+      "late": 0.2710589651022864,
+      "stream_late": 0.2905156537753223,
+      "seconds": 214.43796744616702,
+      "peak_MiB": 3975.06201171875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_confirm",
+      "variant": "source",
+      "dual_mean": 0.07632146709816613,
+      "audio_mean": 0.26672060409924486,
+      "video_mean": 0.5617583603020496,
+      "single_mean": 0.4142394822006472,
+      "corrupt_mean": 0.2114886731391586,
+      "clean": 0.6407766990291263,
+      "early": 0.215625,
+      "late": 0.21101083032490975,
+      "stream_late": 0.212707182320442,
+      "seconds": 209.4000144135207,
+      "peak_MiB": 2464.150390625,
+      "optimizer_steps": 0,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_confirm",
+      "variant": "baseline",
+      "dual_mean": 0.13619201725997845,
+      "audio_mean": 0.3492448759439051,
+      "video_mean": 0.5714670981661273,
+      "single_mean": 0.4603559870550162,
+      "corrupt_mean": 0.26585760517799356,
+      "clean": 0.6407766990291263,
+      "early": 0.22708333333333333,
+      "late": 0.27033694344163656,
+      "stream_late": 0.27863720073664827,
+      "seconds": 210.7270419006236,
+      "peak_MiB": 3596.54833984375,
+      "optimizer_steps": 275,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_confirm",
+      "variant": "plastic_lr4",
+      "dual_mean": 0.14823804386911185,
+      "audio_mean": 0.3478964401294498,
+      "video_mean": 0.5655339805825242,
+      "single_mean": 0.45671521035598706,
+      "corrupt_mean": 0.27162891046386195,
+      "clean": 0.6407766990291263,
+      "early": 0.24166666666666667,
+      "late": 0.27509025270758125,
+      "stream_late": 0.28121546961325966,
+      "seconds": 210.01641184510663,
+      "peak_MiB": 3730.5009765625,
+      "optimizer_steps": 275,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_confirm",
+      "variant": "pta",
+      "dual_mean": 0.11875224739302409,
+      "audio_mean": 0.3193096008629989,
+      "video_mean": 0.5604099244875944,
+      "single_mean": 0.43985976267529675,
+      "corrupt_mean": 0.24719525350593313,
+      "clean": 0.639967637540453,
+      "early": 0.21875,
+      "late": 0.25048134777376657,
+      "stream_late": 0.26012891344383055,
+      "seconds": 433.16991241369396,
+      "peak_MiB": 14855.88134765625,
+      "optimizer_steps": 317,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_confirm",
+      "variant": "dual_lr4",
+      "dual_mean": 0.16217188061848256,
+      "audio_mean": 0.3478964401294498,
+      "video_mean": 0.5655339805825242,
+      "single_mean": 0.45671521035598706,
+      "corrupt_mean": 0.2799892125134844,
+      "clean": 0.6407766990291263,
+      "early": 0.24895833333333334,
+      "late": 0.2835740072202166,
+      "stream_late": 0.29134438305709026,
+      "seconds": 208.923386849463,
+      "peak_MiB": 3729.99951171875,
+      "optimizer_steps": 282,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_confirm",
+      "variant": "ln4_p3_modality_lr",
+      "dual_mean": 0.14563106796116504,
+      "audio_mean": 0.35571736785329017,
+      "video_mean": 0.5612189859762675,
+      "single_mean": 0.45846817691477887,
+      "corrupt_mean": 0.2707659115426106,
+      "clean": 0.6407766990291263,
+      "early": 0.23229166666666667,
+      "late": 0.27521058965102285,
+      "stream_late": 0.2824125230202578,
+      "seconds": 211.60357480729,
+      "peak_MiB": 3975.3134765625,
+      "optimizer_steps": 275,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_confirm",
+      "variant": "fallback_lr4",
+      "dual_mean": 0.16199208917655522,
+      "audio_mean": 0.3478964401294498,
+      "video_mean": 0.5652642934196332,
+      "single_mean": 0.45658036677454156,
+      "corrupt_mean": 0.27982740021574976,
+      "clean": 0.6407766990291263,
+      "early": 0.24895833333333334,
+      "late": 0.2833935018050541,
+      "stream_late": 0.2912523020257827,
+      "seconds": 210.491975907702,
+      "peak_MiB": 3730.17529296875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_confirm",
+      "variant": "fallback_modality_lr",
+      "dual_mean": 0.15255303847536858,
+      "audio_mean": 0.3492448759439051,
+      "video_mean": 0.5714670981661273,
+      "single_mean": 0.4603559870550162,
+      "corrupt_mean": 0.2756742179072277,
+      "clean": 0.6407766990291263,
+      "early": 0.23020833333333332,
+      "late": 0.2809265944645006,
+      "stream_late": 0.28812154696132597,
+      "seconds": 209.0981852710247,
+      "peak_MiB": 3730.17529296875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    },
+    {
+      "dataset": "vggsound",
+      "phase": "p5_confirm",
+      "variant": "plus",
+      "dual_mean": 0.16387989931679253,
+      "audio_mean": 0.35571736785329017,
+      "video_mean": 0.5690399137001079,
+      "single_mean": 0.462378640776699,
+      "corrupt_mean": 0.2832793959007551,
+      "clean": 0.6407766990291263,
+      "early": 0.2375,
+      "late": 0.28856799037304454,
+      "stream_late": 0.29705340699815835,
+      "seconds": 215.25117794703692,
+      "peak_MiB": 3975.06201171875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    }
+  ],
+  "comparisons": {
+    "ks50/p5_dev/plus-vs-baseline": {
+      "dual": {
+        "difference_pp": 5.064703257474341,
+        "ci95_pp": [
+          3.5029004908522974,
+          6.559571619812584
+        ],
+        "videos": 498,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 1.8406961178045516,
+        "ci95_pp": [
+          1.0374832663989288,
+          2.6773761713520745
+        ],
+        "videos": 498,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.13386880856760375,
+        "ci95_pp": [
+          -0.2008032128514056,
+          0.46854082998661306
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 3.547523427041499,
+        "ci95_pp": [
+          1.9410977242302543,
+          5.2208835341365445
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_dev/plus-vs-plastic_lr4": {
+      "dual": {
+        "difference_pp": 1.963409192324855,
+        "ci95_pp": [
+          0.9370816599732262,
+          2.9228023203926816
+        ],
+        "videos": 498,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.4016064257028112,
+        "ci95_pp": [
+          -0.2008032128514056,
+          1.0040160642570282
+        ],
+        "videos": 498,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.40160642570281113,
+        "ci95_pp": [
+          -0.6693440428380186,
+          1.4725568942436413
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.4016064257028112,
+        "ci95_pp": [
+          -0.2008032128514056,
+          1.0040160642570282
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_dev/plus-vs-dual_lr4": {
+      "dual": {
+        "difference_pp": 0.9817045961624273,
+        "ci95_pp": [
+          0.24542614904060686,
+          1.717983043284248
+        ],
+        "videos": 498,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.4350736278447122,
+        "ci95_pp": [
+          -0.16733601070950468,
+          1.0374832663989288
+        ],
+        "videos": 498,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.46854082998661306,
+        "ci95_pp": [
+          -0.6024096385542169,
+          1.539491298527443
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.4016064257028112,
+        "ci95_pp": [
+          -0.2008032128514056,
+          1.0040160642570282
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_dev/plus-vs-fallback_modality_lr": {
+      "dual": {
+        "difference_pp": 1.0040160642570282,
+        "ci95_pp": [
+          0.4908522980812137,
+          1.494868362338242
+        ],
+        "videos": 498,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.2677376171352075,
+        "ci95_pp": [
+          -0.033467202141900944,
+          0.5689424364123159
+        ],
+        "videos": 498,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.13386880856760375,
+        "ci95_pp": [
+          -0.2008032128514056,
+          0.46854082998661306
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.4016064257028112,
+        "ci95_pp": [
+          -0.2008032128514056,
+          1.0040160642570282
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_dev/plus-vs-ln4_p3_modality_lr": {
+      "dual": {
+        "difference_pp": 3.5475234270415,
+        "ci95_pp": [
+          2.3873270861222666,
+          4.707719767960731
+        ],
+        "videos": 498,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 498,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_dev/fallback_lr4-vs-dual_lr4": {
+      "dual": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 498,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.03346720214190094,
+        "ci95_pp": [
+          0.0,
+          0.1004016064257028
+        ],
+        "videos": 498,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.06693440428380187,
+        "ci95_pp": [
+          0.0,
+          0.2008032128514056
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_dev/fallback_soft_entropy_lr4-vs-fallback_soft_legacy_lr4": {
+      "dual": {
+        "difference_pp": 0.24542614904060678,
+        "ci95_pp": [
+          -0.5131637661758145,
+          1.0263275323516288
+        ],
+        "videos": 498,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.03346720214190094,
+        "ci95_pp": [
+          0.0,
+          0.1004016064257028
+        ],
+        "videos": 498,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.06693440428380187,
+        "ci95_pp": [
+          0.0,
+          0.2008032128514056
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_dev/plus_entropy-vs-plus": {
+      "dual": {
+        "difference_pp": -0.1561802766622044,
+        "ci95_pp": [
+          -0.6693440428380187,
+          0.37985274431056754
+        ],
+        "videos": 498,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 498,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 498,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_confirm/plus-vs-baseline": {
+      "dual": {
+        "difference_pp": 5.781391147244806,
+        "ci95_pp": [
+          4.985320686540199,
+          6.628274616079495
+        ],
+        "videos": 1968,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.8976964769647695,
+        "ci95_pp": [
+          0.4403794037940379,
+          1.3634823848238482
+        ],
+        "videos": 1968,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": -0.08468834688346885,
+        "ci95_pp": [
+          -0.45731707317073167,
+          0.3048780487804878
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 1.8800813008130084,
+        "ci95_pp": [
+          1.0501355013550133,
+          2.726964769647696
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_confirm/plus-vs-plastic_lr4": {
+      "dual": {
+        "difference_pp": 4.482836495031616,
+        "ci95_pp": [
+          3.8334180216802163,
+          5.154838527551941
+        ],
+        "videos": 1968,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.575880758807588,
+        "ci95_pp": [
+          0.1524390243902439,
+          0.9993224932249322
+        ],
+        "videos": 1968,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.3218157181571816,
+        "ci95_pp": [
+          -0.3895663956639565,
+          0.9997459349593434
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.8299457994579946,
+        "ci95_pp": [
+          0.3726287262872629,
+          1.287262872628726
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_confirm/plus-vs-dual_lr4": {
+      "dual": {
+        "difference_pp": 2.614046973803071,
+        "ci95_pp": [
+          2.0831921860885276,
+          3.172990063233966
+        ],
+        "videos": 1968,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.575880758807588,
+        "ci95_pp": [
+          0.1524390243902439,
+          0.9993224932249322
+        ],
+        "videos": 1968,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.3218157181571816,
+        "ci95_pp": [
+          -0.3895663956639565,
+          0.9997459349593434
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.8299457994579946,
+        "ci95_pp": [
+          0.3726287262872629,
+          1.287262872628726
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_confirm/plus-vs-fallback_modality_lr": {
+      "dual": {
+        "difference_pp": 1.8574977416440832,
+        "ci95_pp": [
+          1.4339148599819331,
+          2.2978771454381213
+        ],
+        "videos": 1968,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.37262872628726285,
+        "ci95_pp": [
+          0.08468834688346881,
+          0.660569105691057
+        ],
+        "videos": 1968,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": -0.08468834688346885,
+        "ci95_pp": [
+          -0.45731707317073167,
+          0.3048780487804878
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.8299457994579946,
+        "ci95_pp": [
+          0.3726287262872629,
+          1.287262872628726
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_confirm/plus-vs-ln4_p3_modality_lr": {
+      "dual": {
+        "difference_pp": 4.5788166214995485,
+        "ci95_pp": [
+          3.8955228093947603,
+          5.2789069557362245
+        ],
+        "videos": 1968,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.016937669376693765,
+        "ci95_pp": [
+          -0.016937669376693765,
+          0.05081300813008131
+        ],
+        "videos": 1968,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          -0.05081300813008131,
+          0.05081300813008131
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.03387533875338753,
+        "ci95_pp": [
+          0.0,
+          0.08468834688346882
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "ks50/p5_confirm/fallback_lr4-vs-dual_lr4": {
+      "dual": {
+        "difference_pp": -0.011291779584462511,
+        "ci95_pp": [
+          -0.02822944896115628,
+          0.0
+        ],
+        "videos": 1968,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": -0.008468834688346883,
+        "ci95_pp": [
+          -0.025406504065040653,
+          0.0
+        ],
+        "videos": 1968,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": -0.016937669376693765,
+        "ci95_pp": [
+          -0.05081300813008131,
+          0.0
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 1968,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_dev/plus-vs-baseline": {
+      "dual": {
+        "difference_pp": 2.597986335850414,
+        "ci95_pp": [
+          2.0583872707659117,
+          3.1553398058252426
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.1213592233009709,
+        "ci95_pp": [
+          -0.256202804746494,
+          0.49892125134843573
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.593311758360302,
+        "ci95_pp": [
+          -1.796477386124849e-17,
+          1.186623516720604
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": -0.3505933117583603,
+        "ci95_pp": [
+          -0.7827669902912618,
+          0.0809061488673139
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_dev/plus-vs-plastic_lr4": {
+      "dual": {
+        "difference_pp": 1.4113628191298093,
+        "ci95_pp": [
+          0.9079467817331894,
+          1.9147788565264292
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": -0.04045307443365699,
+        "ci95_pp": [
+          -0.633764832793959,
+          0.552858683926645
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": -0.4314994606256742,
+        "ci95_pp": [
+          -1.4023732470334411,
+          0.5393743257820928
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.3505933117583603,
+        "ci95_pp": [
+          -0.26968716289104644,
+          0.9978425026968715
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_dev/plus-vs-dual_lr4": {
+      "dual": {
+        "difference_pp": -0.03595828838547283,
+        "ci95_pp": [
+          -0.584322186263934,
+          0.5034160373966199
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": -0.026968716289104685,
+        "ci95_pp": [
+          -0.6067961165048543,
+          0.5528586839266451
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": -0.4314994606256742,
+        "ci95_pp": [
+          -1.4023732470334411,
+          0.5393743257820928
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.3775620280474649,
+        "ci95_pp": [
+          -0.24271844660194172,
+          0.9978425026968715
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_dev/plus-vs-fallback_modality_lr": {
+      "dual": {
+        "difference_pp": 0.7820927723840345,
+        "ci95_pp": [
+          0.35958288385472853,
+          1.2048274002157466
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.1213592233009709,
+        "ci95_pp": [
+          -0.256202804746494,
+          0.49892125134843573
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.593311758360302,
+        "ci95_pp": [
+          -1.796477386124849e-17,
+          1.186623516720604
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": -0.3505933117583603,
+        "ci95_pp": [
+          -0.7827669902912618,
+          0.0809061488673139
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_dev/plus-vs-ln4_p3_modality_lr": {
+      "dual": {
+        "difference_pp": 1.8608414239482203,
+        "ci95_pp": [
+          1.4473211075152819,
+          2.2833513124775258
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.16181229773462785,
+        "ci95_pp": [
+          -0.16181229773462785,
+          0.49892125134843573
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.3236245954692557,
+        "ci95_pp": [
+          -0.3236245954692557,
+          0.9978425026968715
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_dev/fallback_lr4-vs-dual_lr4": {
+      "dual": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.02696871628910463,
+        "ci95_pp": [
+          -0.17529665587918017,
+          0.24271844660194172
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.026968716289104636,
+        "ci95_pp": [
+          0.0,
+          0.08090614886731393
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.026968716289104654,
+        "ci95_pp": [
+          -0.3775620280474649,
+          0.4314994606256743
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_dev/fallback_soft_entropy_lr4-vs-fallback_soft_legacy_lr4": {
+      "dual": {
+        "difference_pp": 0.026968716289104643,
+        "ci95_pp": [
+          -0.22473930240920534,
+          0.26991190219345235
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          -0.04045307443365696,
+          0.04045307443365696
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": -0.026968716289104636,
+        "ci95_pp": [
+          -0.08090614886731393,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.026968716289104636,
+        "ci95_pp": [
+          0.0,
+          0.08090614886731393
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_dev/plus_entropy-vs-plus": {
+      "dual": {
+        "difference_pp": 0.044947860481841045,
+        "ci95_pp": [
+          -0.17080186983099602,
+          0.24271844660194172
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_confirm/plus-vs-baseline": {
+      "dual": {
+        "difference_pp": 2.7687882056814095,
+        "ci95_pp": [
+          2.2473930240920534,
+          3.3081625314635024
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.20226537216828477,
+        "ci95_pp": [
+          -0.17529665587918017,
+          0.593311758360302
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.6472491909385114,
+        "ci95_pp": [
+          0.05393743257820931,
+          1.2405609492988132
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": -0.24271844660194172,
+        "ci95_pp": [
+          -0.7281553398058253,
+          0.2696871628910464
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_confirm/plus-vs-plastic_lr4": {
+      "dual": {
+        "difference_pp": 1.564185544768069,
+        "ci95_pp": [
+          1.0427903631787128,
+          2.0945702984537937
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.5663430420711975,
+        "ci95_pp": [
+          -0.013484358144552308,
+          1.1731391585760518
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.7820927723840345,
+        "ci95_pp": [
+          -0.10787486515641861,
+          1.6990291262135921
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.3505933117583603,
+        "ci95_pp": [
+          -0.3236245954692556,
+          1.0248112189859762
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_confirm/plus-vs-dual_lr4": {
+      "dual": {
+        "difference_pp": 0.17080186983099607,
+        "ci95_pp": [
+          -0.4047554836389787,
+          0.7733279395900724
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.5663430420711975,
+        "ci95_pp": [
+          -1.8301613371146782e-17,
+          1.1596548004314995
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.7820927723840345,
+        "ci95_pp": [
+          -0.10787486515641861,
+          1.6990291262135921
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.3505933117583603,
+        "ci95_pp": [
+          -0.2696871628910464,
+          0.9439050701186625
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_confirm/plus-vs-fallback_modality_lr": {
+      "dual": {
+        "difference_pp": 1.132686084142395,
+        "ci95_pp": [
+          0.7281553398058253,
+          1.5282272563825963
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.20226537216828477,
+        "ci95_pp": [
+          -0.17529665587918017,
+          0.593311758360302
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.6472491909385114,
+        "ci95_pp": [
+          0.05393743257820931,
+          1.2405609492988132
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": -0.24271844660194172,
+        "ci95_pp": [
+          -0.7281553398058253,
+          0.2696871628910464
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_confirm/plus-vs-ln4_p3_modality_lr": {
+      "dual": {
+        "difference_pp": 1.8248831355627473,
+        "ci95_pp": [
+          1.393383674937073,
+          2.274361740381158
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.39104638619201726,
+        "ci95_pp": [
+          0.05393743257820926,
+          0.7416396979503775
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": 0.7820927723840345,
+        "ci95_pp": [
+          0.10787486515641852,
+          1.483279395900755
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "vggsound/p5_confirm/fallback_lr4-vs-dual_lr4": {
+      "dual": {
+        "difference_pp": -0.017979144192736426,
+        "ci95_pp": [
+          -0.044947860481841066,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": -0.013484358144552308,
+        "ci95_pp": [
+          -0.2292340884573894,
+          0.20226537216828477
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "audio": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "video": {
+        "difference_pp": -0.026968716289104615,
+        "ci95_pp": [
+          -0.4584681769147788,
+          0.40453074433656955
+        ],
+        "videos": 1236,
+        "conditions": 3,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    }
+  },
+  "audit": {
+    "evaluations": 42,
+    "conditions": 672,
+    "instances": 794304,
+    "batches": 12720,
+    "optimizer_steps": 10530,
+    "calibrations": 203,
+    "max_calibration_relative_error": 0.04987373049147381,
+    "peak_MiB": 14856.67041015625,
+    "input_hashes_verified": 57,
+    "all_clean_predictions_equal_source_except_pta": true,
+    "analysis_script_sha256": "4a481b37f4dc5d0b8f2de4b0eff1bb74f780c19153f6b6b78860e60dc8d29c29"
+  }
+}

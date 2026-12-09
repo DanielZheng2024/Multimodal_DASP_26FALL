@@ -1,6 +1,14 @@
-# 双损、连续流与LN收官
+# 双损、校准LN与状态感知步长
 
-分支：`exp_dual_continual`。发布日期：2026-12-07。
+分支：`exp_dual_continual`。更新：2026-12-10。
+
+新增P5共47项、752条件、893,184实例。KS50统一方案双损38.934%，比旧双侧高2.614pp，95%区间[2.083,3.173]；匹配学习率后的LN贡献为+1.857pp。VGG按实际批大小修复阈值后双损16.748%，比旧双侧+0.530pp但区间跨0；软熵和固定音频LR4因开发门槛失败停止。完整正负结果见[P5报告](../experiments/P5_FINDINGS_20261209.md)。
+
+状态感知步长的两个数据集预检已通过，六项开发矩阵正在运行；只有过固定门槛才继续三种子和severity3/4扩展，尚无效果结论。见[协议](../experiments/STATE_PLAN_20261210.md)及[运行说明](../experiments/RUN_STATE.md)。本轮代码和结果留在实验分支，main当前配置不变。
+
+用户roadmap原文及旧快照保留本地，已停止跟踪并加入gitignore。原始封存清单仍记录完整本地归档；发布省略项见[发布清单](publication-20261210-p5.json)。历史提交未改写。
+
+## 已发布的第三轮记录（2026-12-07）
 
 代码修改：四状态阈值和双侧适应；单侧KL消融；因果检测/周期软重置；LN与末端模态学习率；VGG固定迁移；断点恢复、AMP修订、逐批更新和SHA审计。
 
@@ -22,4 +30,4 @@
 - [audit_phase3.py](../experiments/audit_phase3.py)
 - [archive_phase3.py](../experiments/archive_phase3.py)
 
-冻结roadmap保留用户原文与SHA；其中的原工作区链接见[历史链接映射](HISTORICAL_LINKS.md)。
+冻结roadmap原文当前仅保留本地，历史清单中的SHA不变；原工作区链接见[历史链接映射](HISTORICAL_LINKS.md)。

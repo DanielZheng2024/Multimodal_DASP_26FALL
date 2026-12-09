@@ -1,0 +1,448 @@
+{
+  "complete": true,
+  "snapshots_compared": 62,
+  "identical": 33,
+  "line_endings_only": 29,
+  "historical_attempt_files_not_compared_to_current": [
+    "code/smoke_plus-attempt1.py",
+    "vgg-a4v1/registration-attempt1/P5_VGG_LR_SUPPLEMENT.md",
+    "vgg-a4v1/registration-attempt1/run_plus_vgg_lr.py"
+  ],
+  "records": [
+    {
+      "snapshot": "code/analyze_plus.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\analyze_plus.py",
+      "state": "identical",
+      "snapshot_sha256": "4a481b37f4dc5d0b8f2de4b0eff1bb74f780c19153f6b6b78860e60dc8d29c29",
+      "local_sha256": "4a481b37f4dc5d0b8f2de4b0eff1bb74f780c19153f6b6b78860e60dc8d29c29"
+    },
+    {
+      "snapshot": "code/archive_plus.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\archive_plus.py",
+      "state": "identical",
+      "snapshot_sha256": "a8a5fbf6027c7119915c9a771935ae2a40d26e1a501034cec0fab72cd19ea014",
+      "local_sha256": "a8a5fbf6027c7119915c9a771935ae2a40d26e1a501034cec0fab72cd19ea014"
+    },
+    {
+      "snapshot": "code/audit_plus_completion.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\audit_plus_completion.py",
+      "state": "identical",
+      "snapshot_sha256": "915ea3f12c0cf7f917693d9aef5f6496f26f9d7db4162877a46a8ed94c58e2b4",
+      "local_sha256": "915ea3f12c0cf7f917693d9aef5f6496f26f9d7db4162877a46a8ed94c58e2b4"
+    },
+    {
+      "snapshot": "code/dasp_plus.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\dasp_plus.py",
+      "state": "identical",
+      "snapshot_sha256": "1498d7a7909e86be5173a6928734167fd7333b30a39c4f94c867197549a1a344",
+      "local_sha256": "1498d7a7909e86be5173a6928734167fd7333b30a39c4f94c867197549a1a344"
+    },
+    {
+      "snapshot": "code/diagnose_p5_parity.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP\\.omx\\tmp\\diagnose_p5_parity.py",
+      "state": "identical",
+      "snapshot_sha256": "018e0dbfadb20eff0df621689d7e7e82cd6265c269548502e40c510bf275b576",
+      "local_sha256": "018e0dbfadb20eff0df621689d7e7e82cd6265c269548502e40c510bf275b576"
+    },
+    {
+      "snapshot": "code/diagnose_plus_thresholds.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\diagnose_plus_thresholds.py",
+      "state": "identical",
+      "snapshot_sha256": "6b4ea53e6d3ace24c7275d2ef9e226415a6013eb880a80bb8dd441fa09ec102d",
+      "local_sha256": "6b4ea53e6d3ace24c7275d2ef9e226415a6013eb880a80bb8dd441fa09ec102d"
+    },
+    {
+      "snapshot": "code/evaluate_plus.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\evaluate_plus.py",
+      "state": "identical",
+      "snapshot_sha256": "71df2e960401a221c9398f49b1a29548b91dd14639ccd0ddd1cdaf9c6d3da6e4",
+      "local_sha256": "71df2e960401a221c9398f49b1a29548b91dd14639ccd0ddd1cdaf9c6d3da6e4"
+    },
+    {
+      "snapshot": "code/P5_PLAN_20261209.md",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\P5_PLAN_20261209.md",
+      "state": "identical",
+      "snapshot_sha256": "98f81e46a661d4f6afb2a96942d0704b5437cde6e294c531a7a9e23207000c61",
+      "local_sha256": "98f81e46a661d4f6afb2a96942d0704b5437cde6e294c531a7a9e23207000c61"
+    },
+    {
+      "snapshot": "code/RUN_PLUS.md",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\RUN_PLUS.md",
+      "state": "identical",
+      "snapshot_sha256": "3974d88b04deea25fdc585ab8bbe2caf2dafb52352415054f6277101982eb556",
+      "local_sha256": "3974d88b04deea25fdc585ab8bbe2caf2dafb52352415054f6277101982eb556"
+    },
+    {
+      "snapshot": "code/smoke_plus.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\smoke_plus.py",
+      "state": "identical",
+      "snapshot_sha256": "14d4e10b1efb8da35b71adf9e61dcb95880d1d455beb84d89298eedada7fbc9c",
+      "local_sha256": "14d4e10b1efb8da35b71adf9e61dcb95880d1d455beb84d89298eedada7fbc9c"
+    },
+    {
+      "snapshot": "code/tree/cfgs/ks50_c/dasp.yaml",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\cfgs\\ks50_c\\dasp.yaml",
+      "state": "line_endings_only",
+      "snapshot_sha256": "949090baa2b0024c313e50262faccb8d9f08511a38b713af46127d3d689bff80",
+      "local_sha256": "eaaee6be1ea6bf932475dfed00093a57b9506395058c9e4b2b569524eb884d47"
+    },
+    {
+      "snapshot": "code/tree/cfgs/ks50_c/pta.yaml",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\cfgs\\ks50_c\\pta.yaml",
+      "state": "line_endings_only",
+      "snapshot_sha256": "05f8223e790b92eb0da4b48017991096200ec6de09f2e4e257a6320eea882e92",
+      "local_sha256": "87ff7052b31d941ac62941083ad8461a78db6ec26bc38178f8ceab3bed80561c"
+    },
+    {
+      "snapshot": "code/tree/cfgs/vggsound_c/dasp.yaml",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\cfgs\\vggsound_c\\dasp.yaml",
+      "state": "line_endings_only",
+      "snapshot_sha256": "651ffc648b3f58b8c984792b5b5de6a87355c7ee4f8cc99916339bc43f91ee0d",
+      "local_sha256": "830cbe731b628d60d392d6024ee58c476c8bc659cb164606da616e680ab683ef"
+    },
+    {
+      "snapshot": "code/tree/cfgs/vggsound_c/pta.yaml",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\cfgs\\vggsound_c\\pta.yaml",
+      "state": "identical",
+      "snapshot_sha256": "8d90689a7280ab0d6eec9a581fb16ef87632ea7d369baba7b095624a06a42bae",
+      "local_sha256": "8d90689a7280ab0d6eec9a581fb16ef87632ea7d369baba7b095624a06a42bae"
+    },
+    {
+      "snapshot": "code/tree/conf.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\conf.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "d4988472a077eeccdba3d7b665690189733c973a60057b6d8af79f188f3ccce2",
+      "local_sha256": "2f47657d9101e455502744c2caed955130d931f5a96b7234e81b30943e9d6fd6"
+    },
+    {
+      "snapshot": "code/tree/datasets/AudiosetDataset.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\datasets\\AudiosetDataset.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "0fd65ed52027e57ef8ee8123cad81b4e1fac5c14141c86f22cbd5eecca1d09db",
+      "local_sha256": "855730aa9b65102ab43daf80829328441b78c7fbb29ff74dc773c83148f72777"
+    },
+    {
+      "snapshot": "code/tree/datasets/corruption_datasets.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\datasets\\corruption_datasets.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "63eeb6ea1ef8e35d167b1c81017e98fb2fe7156074e6f3ed6a762a14d2a7c4b6",
+      "local_sha256": "5d17d834f4e362aa31d1f0399d5f3e1fdbcaa05b931b1f9e5aacaa9eac5c3ea4"
+    },
+    {
+      "snapshot": "code/tree/datasets/data_loading.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\datasets\\data_loading.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "5bfb0f0e27ab970e02833a35b0c5e7750a5ee944d249221231b5b3094bec1cac",
+      "local_sha256": "25cacd1e34105a3e588aff5ff13a79601ae5eff57d44562505d77f8e8603caee"
+    },
+    {
+      "snapshot": "code/tree/datasets/ks50_list/class_labels_indices.csv",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\datasets\\ks50_list\\class_labels_indices.csv",
+      "state": "identical",
+      "snapshot_sha256": "8c06f29978239fbc4939be030ade1e87ba1ff5bfe89bad7970397d17cc21b5fa",
+      "local_sha256": "8c06f29978239fbc4939be030ade1e87ba1ff5bfe89bad7970397d17cc21b5fa"
+    },
+    {
+      "snapshot": "code/tree/datasets/vggsound_list/class_labels_indices.csv",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\datasets\\vggsound_list\\class_labels_indices.csv",
+      "state": "line_endings_only",
+      "snapshot_sha256": "676fce3e98ba7902aa5a76d6fc8f986a240217de53f4403446fa061dd6e3d870",
+      "local_sha256": "32e2e3c995c9476be4fa230b204a34065f6b6e33b90ad521f66c6c01b784c238"
+    },
+    {
+      "snapshot": "code/tree/experiments/dasp_next.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\dasp_next.py",
+      "state": "identical",
+      "snapshot_sha256": "dd38b7f2c1bd9d31a852382a016b59129df7c8229a78a637751b4f6b0ec7a940",
+      "local_sha256": "dd38b7f2c1bd9d31a852382a016b59129df7c8229a78a637751b4f6b0ec7a940"
+    },
+    {
+      "snapshot": "code/tree/experiments/dasp_phase3.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\dasp_phase3.py",
+      "state": "identical",
+      "snapshot_sha256": "a35134bde9e198550edfd4f30f039edb3f4ec27199839534e06814d05bbf1332",
+      "local_sha256": "a35134bde9e198550edfd4f30f039edb3f4ec27199839534e06814d05bbf1332"
+    },
+    {
+      "snapshot": "code/tree/experiments/dasp_plus.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\dasp_plus.py",
+      "state": "identical",
+      "snapshot_sha256": "1498d7a7909e86be5173a6928734167fd7333b30a39c4f94c867197549a1a344",
+      "local_sha256": "1498d7a7909e86be5173a6928734167fd7333b30a39c4f94c867197549a1a344"
+    },
+    {
+      "snapshot": "code/tree/experiments/dasp_roadmap.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\dasp_roadmap.py",
+      "state": "identical",
+      "snapshot_sha256": "c789fbc2db85ed7b9403d021ce58addcd382e9c777e2fa3bc7e174daa4cdc047",
+      "local_sha256": "c789fbc2db85ed7b9403d021ce58addcd382e9c777e2fa3bc7e174daa4cdc047"
+    },
+    {
+      "snapshot": "code/tree/experiments/evaluate_phase3.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\evaluate_phase3.py",
+      "state": "identical",
+      "snapshot_sha256": "8df14c76ca05837e2f43c5fd5e997a3cb223c9ab1c00ff386d9ac1973e205836",
+      "local_sha256": "8df14c76ca05837e2f43c5fd5e997a3cb223c9ab1c00ff386d9ac1973e205836"
+    },
+    {
+      "snapshot": "code/tree/experiments/evaluate_plus.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\evaluate_plus.py",
+      "state": "identical",
+      "snapshot_sha256": "71df2e960401a221c9398f49b1a29548b91dd14639ccd0ddd1cdaf9c6d3da6e4",
+      "local_sha256": "71df2e960401a221c9398f49b1a29548b91dd14639ccd0ddd1cdaf9c6d3da6e4"
+    },
+    {
+      "snapshot": "code/tree/experiments/ks50_adaptation.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\ks50_adaptation.py",
+      "state": "identical",
+      "snapshot_sha256": "510dad9d92f12b64a3ddc160714d364cb02a9c0f91448266d9e2d422a91ed80e",
+      "local_sha256": "510dad9d92f12b64a3ddc160714d364cb02a9c0f91448266d9e2d422a91ed80e"
+    },
+    {
+      "snapshot": "code/tree/experiments/ks50_single.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\ks50_single.py",
+      "state": "identical",
+      "snapshot_sha256": "1ddbf45a5969b4d046e84df7d65b6963c6452c732a6b2173a90ba437fb87eb70",
+      "local_sha256": "1ddbf45a5969b4d046e84df7d65b6963c6452c732a6b2173a90ba437fb87eb70"
+    },
+    {
+      "snapshot": "code/tree/experiments/P5_PLAN_20261209.md",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\P5_PLAN_20261209.md",
+      "state": "identical",
+      "snapshot_sha256": "98f81e46a661d4f6afb2a96942d0704b5437cde6e294c531a7a9e23207000c61",
+      "local_sha256": "98f81e46a661d4f6afb2a96942d0704b5437cde6e294c531a7a9e23207000c61"
+    },
+    {
+      "snapshot": "code/tree/experiments/phase3_data.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\phase3_data.py",
+      "state": "identical",
+      "snapshot_sha256": "521a84a238c05739b301a1e388e35f531e78f9f1eeb8b449f5580f974afae4bc",
+      "local_sha256": "521a84a238c05739b301a1e388e35f531e78f9f1eeb8b449f5580f974afae4bc"
+    },
+    {
+      "snapshot": "code/tree/experiments/run_plus.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\run_plus.py",
+      "state": "identical",
+      "snapshot_sha256": "9bca4105edce8fce16f5c2eb8a67a9268c4dce8d6ef63ddcc450677dcea55168",
+      "local_sha256": "9bca4105edce8fce16f5c2eb8a67a9268c4dce8d6ef63ddcc450677dcea55168"
+    },
+    {
+      "snapshot": "code/tree/experiments/smoke_plus.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\smoke_plus.py",
+      "state": "identical",
+      "snapshot_sha256": "14d4e10b1efb8da35b71adf9e61dcb95880d1d455beb84d89298eedada7fbc9c",
+      "local_sha256": "14d4e10b1efb8da35b71adf9e61dcb95880d1d455beb84d89298eedada7fbc9c"
+    },
+    {
+      "snapshot": "code/tree/methods/__init__.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\methods\\__init__.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "80470ecece08aec1e7a03a4a6eb8e50504c7dbf7a6e3281219d4655b2e381f9e",
+      "local_sha256": "b4a38a28a06dd1565f809cab6bea03364421447dce9393231412ae7c4ffe98c4"
+    },
+    {
+      "snapshot": "code/tree/methods/abpem.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\methods\\abpem.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "ee89fc062ded8ffe2e0acdc59ca9a94dd0e02492c75bcaea0c13fb8bb1a049ae",
+      "local_sha256": "fc7c34a27c334eb09b07316b6fba189aeba18c19d353172a5d6fb874642a98cf"
+    },
+    {
+      "snapshot": "code/tree/methods/base.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\methods\\base.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "5175ef230c1e9d8e09e6473f07c8edcf2e36a98c44a6772bc710f7dbdcc70dd5",
+      "local_sha256": "1b2018d465848f597ef275181415763ee2d9b638c26c4c92f32116d40170f7be"
+    },
+    {
+      "snapshot": "code/tree/methods/dasp.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\methods\\dasp.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "214336781bc19114260c44145edba88cfa5dc4748cfc4ee4efce292e48323024",
+      "local_sha256": "6753c08089b7f76be7ac76297bd0fd66053fa2b878542c7b041498b52aef57be"
+    },
+    {
+      "snapshot": "code/tree/methods/eata.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\methods\\eata.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "f61bda84da2ba31793247b9774a9e11e6e73be5957c850c28bc8c9d8b7ddf924",
+      "local_sha256": "68aaa2dc6ee4806aefdfb750fe9e7a04d96cba4ee2cda7395ffa8ec4382ae298"
+    },
+    {
+      "snapshot": "code/tree/methods/pta.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\methods\\pta.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "f90e2f5031168bb6144f81f00cfe58a81d6ff1809b83771c18af97c3e377e28c",
+      "local_sha256": "94614fe915e213b9bef4815fa22db5d5c2136cc56338ab0946fa9e65e04c7e71"
+    },
+    {
+      "snapshot": "code/tree/methods/read.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\methods\\read.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "0e9542bf0a63710a1b446f3342693878d8f4e76bdfa7673f4cd9f2b5de9237e3",
+      "local_sha256": "73f2faec0f381def4355b15174c1dd9a2c7c1591be469813a4ad319eff33a8ec"
+    },
+    {
+      "snapshot": "code/tree/methods/sar.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\methods\\sar.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "3eda9335660c57a417bf1f0aa074aaed98afd8d96d60ca1da9a981c6e97f2c21",
+      "local_sha256": "3b4adbfc6aab1a299372ad2e4c72c592b183f9a9c6c647f5301f526bdf5cc9c6"
+    },
+    {
+      "snapshot": "code/tree/methods/source.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\methods\\source.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "ac0b2a3dd632bb7f974d7300e8b1467598a135cddf6f2a43afdfb736b69d086f",
+      "local_sha256": "dcc528c0eb343a49674929778ec964533edb48e612e89f1dc2f60d516deb997a"
+    },
+    {
+      "snapshot": "code/tree/methods/tent.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\methods\\tent.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "5df8efc9c476cadbca3d237953b632d062a8962fbed08ee131b56b44d7fda1ee",
+      "local_sha256": "8b41a1ba84829a84f65018a8e948ce8bf7bde787ca01a2f4ceeaafe4dc427f54"
+    },
+    {
+      "snapshot": "code/tree/methods/tsa.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\methods\\tsa.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "f74207e3b1069bf27681fcfe221817343b9fc73603c75ccff592d8b45d9eeb89",
+      "local_sha256": "7dfa0c384aa7be20edc394f4206ea8144b5216f780d7664caa81022af001a065"
+    },
+    {
+      "snapshot": "code/tree/models/__init__.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\models\\__init__.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "a7faa894cca8343bb4ffd435b17087f6355eeebe755425e05c284cb7e598f5b1",
+      "local_sha256": "a3662f40cf2148e88a239f3efb696458096db29a4ad791687d831887f1679211"
+    },
+    {
+      "snapshot": "code/tree/models/cav_mae.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\models\\cav_mae.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "3e98270ce4d7f0eda33d4250bc6d05e8988cd151bf07ecb79fe63276c7e872be",
+      "local_sha256": "930d3a34181367f7648ba7ba470eb0a0623bbceb99e898ed528eb85a566e8f6e"
+    },
+    {
+      "snapshot": "code/tree/models/model.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\models\\model.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "d8fe6e0ae6aa67144da1e3f911287fccc708f1ee34df01241a22c6ee6df163d2",
+      "local_sha256": "367cd0aefb63131deff7874d68c4453cd1af60e0fa11cdb1e61a6f426b1a0ae8"
+    },
+    {
+      "snapshot": "code/tree/models/pos_embed.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\models\\pos_embed.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "da301a46a8c243edd5a7a8c5973dd223a088b06272359029dfbfcd70fd6d0b58",
+      "local_sha256": "e62e73a364ded451f369059bf38dc8b5b4a6569e8964cae1905b109213ebba70"
+    },
+    {
+      "snapshot": "code/tree/preprocess/make_corruptions_audio.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\preprocess\\make_corruptions_audio.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "3e68a640320bf411e997c97422430cd4f25d8d6aab0ccae0784be222114df2a5",
+      "local_sha256": "40b75d27a90257e5a855a8b1034578458918045a36c778fe1e847627f5946432"
+    },
+    {
+      "snapshot": "code/tree/preprocess/make_corruptions_image.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\preprocess\\make_corruptions_image.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "f78ae62dda8e15ee2ec2b420552ca7908d6a6824c9e2275ef9d23e69cadbe9b6",
+      "local_sha256": "ba7bfc835aab7131432eb01a206f45041d6cf21b72c9f21e1192065c0a6e3735"
+    },
+    {
+      "snapshot": "code/tree/utils/eval_utils.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\utils\\eval_utils.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "dfc182cb879f21da7221f31de7e0188208625c23d4d5a7ff0e65757fe4d71108",
+      "local_sha256": "d8fb0f8d832d2207ad27ed12321c136d011d2de6828cfed61055dc986b5a4555"
+    },
+    {
+      "snapshot": "code/tree/utils/losses.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\utils\\losses.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "3bffcbedbc4fbc4921e13d43820fa8ae34730cda05e6cc56214700752c6a82b4",
+      "local_sha256": "5b6551338f6eaa685e74e8ac22adfec668044a39ff4b28c848d5f2ff02b7eb21"
+    },
+    {
+      "snapshot": "code/tree/utils/misc.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\utils\\misc.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "4743a86902eda8e6b87b356ad676448c3fe3979d2ab8bc88a3c0f26d310af2ef",
+      "local_sha256": "b1da621a2338f7236b842f8aac7ea1d881c703073974722344b7d81d9e5ae2d4"
+    },
+    {
+      "snapshot": "code/tree/utils/registry.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\utils\\registry.py",
+      "state": "line_endings_only",
+      "snapshot_sha256": "9b02a05bcec0c7cf8e2235637d5ae464e8cf36e7d5dc259b09f644e13560a16c",
+      "local_sha256": "fa6a76fb8e4ee02c8772f6f70526c725fc183020d300224f95ca6b833b9681f1"
+    },
+    {
+      "snapshot": "vgg-a4v1/code/analyze_plus_vgg_lr.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\analyze_plus_vgg_lr.py",
+      "state": "identical",
+      "snapshot_sha256": "849ba3c4648f6fadd4290422c61cec73af5a10d91a3dd17dffd518621f1e9ff4",
+      "local_sha256": "849ba3c4648f6fadd4290422c61cec73af5a10d91a3dd17dffd518621f1e9ff4"
+    },
+    {
+      "snapshot": "vgg-a4v1/code/evaluate_plus_vgg_lr.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\evaluate_plus_vgg_lr.py",
+      "state": "identical",
+      "snapshot_sha256": "293734c247e32c803d6d67c790cb65935e92b91f38888963b83276aab5797c7d",
+      "local_sha256": "293734c247e32c803d6d67c790cb65935e92b91f38888963b83276aab5797c7d"
+    },
+    {
+      "snapshot": "vgg-a4v1/code/P5_VGG_LR_SUPPLEMENT.md",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\P5_VGG_LR_SUPPLEMENT.md",
+      "state": "identical",
+      "snapshot_sha256": "9a9309f932c197ea6e306aa5877446da37d25b6b0a369126e3c60620cf17f1b9",
+      "local_sha256": "9a9309f932c197ea6e306aa5877446da37d25b6b0a369126e3c60620cf17f1b9"
+    },
+    {
+      "snapshot": "vgg-a4v1/code/run_plus_vgg_lr.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\run_plus_vgg_lr.py",
+      "state": "identical",
+      "snapshot_sha256": "ff08bff183ccb4b6fc156aad8d90778fe6bc298111aea2c1fddeaaee30efd3c1",
+      "local_sha256": "ff08bff183ccb4b6fc156aad8d90778fe6bc298111aea2c1fddeaaee30efd3c1"
+    },
+    {
+      "snapshot": "vgg-size-threshold/code/analyze_plus_size.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\analyze_plus_size.py",
+      "state": "identical",
+      "snapshot_sha256": "b83493bcde6ef694a300170a1dc2424b9b6374037b1ee393e9707054bb2c069c",
+      "local_sha256": "b83493bcde6ef694a300170a1dc2424b9b6374037b1ee393e9707054bb2c069c"
+    },
+    {
+      "snapshot": "vgg-size-threshold/code/diagnose_plus_thresholds.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\diagnose_plus_thresholds.py",
+      "state": "identical",
+      "snapshot_sha256": "6b4ea53e6d3ace24c7275d2ef9e226415a6013eb880a80bb8dd441fa09ec102d",
+      "local_sha256": "6b4ea53e6d3ace24c7275d2ef9e226415a6013eb880a80bb8dd441fa09ec102d"
+    },
+    {
+      "snapshot": "vgg-size-threshold/code/evaluate_plus_size.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\evaluate_plus_size.py",
+      "state": "identical",
+      "snapshot_sha256": "44c344746dc01892e7644352484a3008e0b6f006e9129332446d961afefea74e",
+      "local_sha256": "44c344746dc01892e7644352484a3008e0b6f006e9129332446d961afefea74e"
+    },
+    {
+      "snapshot": "vgg-size-threshold/code/P5_SIZE_THRESHOLD_SUPPLEMENT.md",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\P5_SIZE_THRESHOLD_SUPPLEMENT.md",
+      "state": "identical",
+      "snapshot_sha256": "f21a22e1b9bd4d9610412a7a24f64e553ce3c46ecf2c1d1cf6b582cd243e013f",
+      "local_sha256": "f21a22e1b9bd4d9610412a7a24f64e553ce3c46ecf2c1d1cf6b582cd243e013f"
+    },
+    {
+      "snapshot": "vgg-size-threshold/code/run_plus_size.py",
+      "local": "D:\\PKU\\PKU Matters\\26Fall\\Multimodal Learning\\FinalProj\\DASP-roadmap-20261206\\experiments\\run_plus_size.py",
+      "state": "identical",
+      "snapshot_sha256": "107dcaa2eb1e9f3acebd8d269a71fcf219eb32843d71762c39120d7e6618ba8e",
+      "local_sha256": "107dcaa2eb1e9f3acebd8d269a71fcf219eb32843d71762c39120d7e6618ba8e"
+    }
+  ],
+  "mismatches": []
+}

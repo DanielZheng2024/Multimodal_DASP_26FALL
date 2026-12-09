@@ -1,0 +1,551 @@
+{
+  "complete": true,
+  "audit": {
+    "evaluations": 3,
+    "conditions": 48,
+    "instances": 59328,
+    "batches": 960,
+    "optimizer_steps": 900,
+    "calibrations": 48,
+    "actual_batch_size_thresholds_verified": true,
+    "matched_inputs_and_clean_parity": true
+  },
+  "summaries": [
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "dual_mean": 0.1509349154980223,
+      "audio_mean": 0.348435814455232,
+      "video_mean": 0.5391046386192018,
+      "single_mean": 0.4437702265372169,
+      "corrupt_mean": 0.2680690399137001,
+      "clean": 0.616504854368932,
+      "early": 0.25677083333333334,
+      "late": 0.26937424789410347,
+      "stream_late": 0.2863720073664825,
+      "seconds": 209.9669585940428,
+      "peak_MiB": 3729.87451171875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "dual_mean": 0.1555195972671701,
+      "audio_mean": 0.3438511326860842,
+      "video_mean": 0.5428802588996764,
+      "single_mean": 0.4433656957928802,
+      "corrupt_mean": 0.27065803667745414,
+      "clean": 0.616504854368932,
+      "early": 0.2453125,
+      "late": 0.2735860409145608,
+      "stream_late": 0.2941068139963168,
+      "seconds": 214.87631556531414,
+      "peak_MiB": 3975.06201171875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "dual_mean": 0.16747572815533981,
+      "audio_mean": 0.35571736785329017,
+      "video_mean": 0.5690399137001079,
+      "single_mean": 0.462378640776699,
+      "corrupt_mean": 0.28543689320388343,
+      "clean": 0.6407766990291263,
+      "early": 0.23854166666666668,
+      "late": 0.2908543922984356,
+      "stream_late": 0.2998158379373849,
+      "seconds": 216.04840689897537,
+      "peak_MiB": 3975.81201171875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    }
+  ],
+  "comparisons": {
+    "p5_dev/size_lr4-vs-fallback_lr4": {
+      "dual": {
+        "difference_pp": -0.07191657677094572,
+        "ci95_pp": [
+          -0.2876663070837828,
+          0.15282272563825958
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": -0.013484358144552318,
+        "ci95_pp": [
+          -0.04045307443365696,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "p5_dev/size_plus-vs-plus": {
+      "dual": {
+        "difference_pp": 0.42250988852930593,
+        "ci95_pp": [
+          0.1977705861201007,
+          0.6562387630348795
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "p5_confirm/size_plus-vs-plus": {
+      "dual": {
+        "difference_pp": 0.35958288385472853,
+        "ci95_pp": [
+          0.1438331535418914,
+          0.5843221862639337
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    }
+  },
+  "routing": [
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "clean",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "video_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "video_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "video_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": -0.08090614886731391
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "audio_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "audio_traffic",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "audio_rain",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "dual_gaussian_noise_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "dual_gaussian_noise_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "dual_gaussian_noise_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "dual_traffic_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "dual_traffic_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": -0.32362459546925565
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "dual_traffic_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "dual_rain_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "dual_rain_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": -0.32362459546925565
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_lr4",
+      "condition": "dual_rain_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "clean",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "video_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "video_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "video_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "audio_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "audio_traffic",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "audio_rain",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "dual_gaussian_noise_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "dual_gaussian_noise_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "dual_gaussian_noise_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "dual_traffic_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "dual_traffic_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 2.1844660194174756
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "dual_traffic_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": -0.16181229773462782
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "dual_rain_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "dual_rain_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 1.779935275080906
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "size_plus",
+      "condition": "dual_rain_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "clean",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "video_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "video_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "video_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "audio_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "audio_traffic",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "audio_rain",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "dual_gaussian_noise_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": -0.08090614886731391
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "dual_gaussian_noise_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "dual_gaussian_noise_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "dual_traffic_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "dual_traffic_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 1.5372168284789645
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "dual_traffic_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "dual_rain_gaussian_noise",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 0.0
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "dual_rain_glass_blur",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": 1.86084142394822
+    },
+    {
+      "phase": "p5_confirm",
+      "variant": "size_plus",
+      "condition": "dual_rain_fog",
+      "batches": 20,
+      "correct_quadrants": 20,
+      "accuracy_change_pp": -0.08090614886731391
+    }
+  ],
+  "selection": {
+    "selected": "size_plus",
+    "decisions": {
+      "size_lr4": {
+        "eligible": false,
+        "gains": {
+          "dual": -0.0007191657677094454,
+          "audio": 0.0,
+          "video": -0.0002696871628909969
+        },
+        "clean_parity": true
+      },
+      "size_plus": {
+        "eligible": true,
+        "gains": {
+          "dual": 0.0042250988852930715,
+          "audio": 0.0,
+          "video": 0.0
+        },
+        "clean_parity": true
+      }
+    }
+  },
+  "development_informed": true,
+  "analysis_sha256": "b83493bcde6ef694a300170a1dc2424b9b6374037b1ee393e9707054bb2c069c"
+}

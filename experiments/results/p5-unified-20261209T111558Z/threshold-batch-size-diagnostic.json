@@ -1,0 +1,533 @@
+{
+  "exploratory": true,
+  "scored_accuracy_rerun": false,
+  "rule": "Same clean-only max(maximum+0.05, mean+6*std), fitted on full-size batches; partial batches keep original thresholds.",
+  "limitation": "Post-hoc development routing diagnostic. It does not measure adaptation accuracy or validate a new method.",
+  "datasets": {
+    "ks50": {
+      "calibration": {
+        "64": {
+          "batches": 8,
+          "full_batches": 7,
+          "partial_batches": [
+            {
+              "n": 50,
+              "audio": 0.22230148315429688,
+              "video": 0.21982288360595703
+            }
+          ],
+          "original": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "full_only": {
+            "audio": 0.331506866823424,
+            "video": 0.35622383646203765
+          },
+          "max_clean_batch_sizes": {
+            "audio": 64,
+            "video": 64
+          }
+        },
+        "32": {
+          "batches": 16,
+          "full_batches": 15,
+          "partial_batches": [
+            {
+              "n": 18,
+              "audio": 0.2978176474571228,
+              "video": 0.29242420196533203
+            }
+          ],
+          "original": {
+            "audio": 0.41039744484921936,
+            "video": 0.37211974103140666
+          },
+          "full_only": {
+            "audio": 0.4072052251745758,
+            "video": 0.3652698280457121
+          },
+          "max_clean_batch_sizes": {
+            "audio": 32,
+            "video": 32
+          }
+        }
+      },
+      "development_routing": [
+        {
+          "condition": "clean",
+          "truth": "clean",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "clean": 8
+          },
+          "size_matched_states": {
+            "clean": 8
+          }
+        },
+        {
+          "condition": "video_gaussian_noise",
+          "truth": "video",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "video": 8
+          },
+          "size_matched_states": {
+            "video": 8
+          }
+        },
+        {
+          "condition": "video_glass_blur",
+          "truth": "video",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "video": 8
+          },
+          "size_matched_states": {
+            "video": 8
+          }
+        },
+        {
+          "condition": "video_fog",
+          "truth": "video",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "video": 8
+          },
+          "size_matched_states": {
+            "video": 8
+          }
+        },
+        {
+          "condition": "audio_gaussian_noise",
+          "truth": "audio",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "audio": 8
+          },
+          "size_matched_states": {
+            "audio": 8
+          }
+        },
+        {
+          "condition": "audio_traffic",
+          "truth": "audio",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "audio": 8
+          },
+          "size_matched_states": {
+            "audio": 8
+          }
+        },
+        {
+          "condition": "audio_rain",
+          "truth": "audio",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "audio": 8
+          },
+          "size_matched_states": {
+            "audio": 8
+          }
+        },
+        {
+          "condition": "dual_gaussian_noise_gaussian_noise",
+          "truth": "both",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "both": 8
+          },
+          "size_matched_states": {
+            "both": 8
+          }
+        },
+        {
+          "condition": "dual_gaussian_noise_glass_blur",
+          "truth": "both",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "both": 8
+          },
+          "size_matched_states": {
+            "both": 8
+          }
+        },
+        {
+          "condition": "dual_gaussian_noise_fog",
+          "truth": "both",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "both": 8
+          },
+          "size_matched_states": {
+            "both": 8
+          }
+        },
+        {
+          "condition": "dual_traffic_gaussian_noise",
+          "truth": "both",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "both": 8
+          },
+          "size_matched_states": {
+            "both": 8
+          }
+        },
+        {
+          "condition": "dual_traffic_glass_blur",
+          "truth": "both",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "both": 8
+          },
+          "size_matched_states": {
+            "both": 8
+          }
+        },
+        {
+          "condition": "dual_traffic_fog",
+          "truth": "both",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "both": 8
+          },
+          "size_matched_states": {
+            "both": 8
+          }
+        },
+        {
+          "condition": "dual_rain_gaussian_noise",
+          "truth": "both",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "both": 8
+          },
+          "size_matched_states": {
+            "both": 8
+          }
+        },
+        {
+          "condition": "dual_rain_glass_blur",
+          "truth": "both",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "both": 8
+          },
+          "size_matched_states": {
+            "both": 8
+          }
+        },
+        {
+          "condition": "dual_rain_fog",
+          "truth": "both",
+          "batches": 8,
+          "original_quadrant_correct": 8,
+          "size_matched_quadrant_correct": 8,
+          "original_states": {
+            "both": 8
+          },
+          "size_matched_states": {
+            "both": 8
+          }
+        }
+      ],
+      "observation_sha256": "d754c506ecf56ae54daca5a24ff3f507f65c09e6edb59605f0169e04dca92199"
+    },
+    "vggsound": {
+      "calibration": {
+        "64": {
+          "batches": 20,
+          "full_batches": 19,
+          "partial_batches": [
+            {
+              "n": 20,
+              "audio": 0.24694162607192993,
+              "video": 0.25899577140808105
+            }
+          ],
+          "original": {
+            "audio": 0.2969416260719299,
+            "video": 0.30899577140808104
+          },
+          "full_only": {
+            "audio": 0.2147007018327713,
+            "video": 0.24494374096393584
+          },
+          "max_clean_batch_sizes": {
+            "audio": 20,
+            "video": 20
+          }
+        },
+        "32": {
+          "batches": 39,
+          "full_batches": 38,
+          "partial_batches": [
+            {
+              "n": 20,
+              "audio": 0.24694162607192993,
+              "video": 0.25899577140808105
+            }
+          ],
+          "original": {
+            "audio": 0.2969416260719299,
+            "video": 0.30899577140808104
+          },
+          "full_only": {
+            "audio": 0.2682583063840866,
+            "video": 0.28291683197021483
+          },
+          "max_clean_batch_sizes": {
+            "audio": 20,
+            "video": 20
+          }
+        }
+      },
+      "development_routing": [
+        {
+          "condition": "clean",
+          "truth": "clean",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "clean": 20
+          },
+          "size_matched_states": {
+            "clean": 20
+          }
+        },
+        {
+          "condition": "video_gaussian_noise",
+          "truth": "video",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "video": 20
+          },
+          "size_matched_states": {
+            "video": 20
+          }
+        },
+        {
+          "condition": "video_glass_blur",
+          "truth": "video",
+          "batches": 20,
+          "original_quadrant_correct": 1,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "clean": 19,
+            "video": 1
+          },
+          "size_matched_states": {
+            "video": 20
+          }
+        },
+        {
+          "condition": "video_fog",
+          "truth": "video",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "video": 20
+          },
+          "size_matched_states": {
+            "video": 20
+          }
+        },
+        {
+          "condition": "audio_gaussian_noise",
+          "truth": "audio",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "audio": 20
+          },
+          "size_matched_states": {
+            "audio": 20
+          }
+        },
+        {
+          "condition": "audio_traffic",
+          "truth": "audio",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "audio": 20
+          },
+          "size_matched_states": {
+            "audio": 20
+          }
+        },
+        {
+          "condition": "audio_rain",
+          "truth": "audio",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "audio": 20
+          },
+          "size_matched_states": {
+            "audio": 20
+          }
+        },
+        {
+          "condition": "dual_gaussian_noise_gaussian_noise",
+          "truth": "both",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "both": 20
+          },
+          "size_matched_states": {
+            "both": 20
+          }
+        },
+        {
+          "condition": "dual_gaussian_noise_glass_blur",
+          "truth": "both",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "both": 20
+          },
+          "size_matched_states": {
+            "both": 20
+          }
+        },
+        {
+          "condition": "dual_gaussian_noise_fog",
+          "truth": "both",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "both": 20
+          },
+          "size_matched_states": {
+            "both": 20
+          }
+        },
+        {
+          "condition": "dual_traffic_gaussian_noise",
+          "truth": "both",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "both": 20
+          },
+          "size_matched_states": {
+            "both": 20
+          }
+        },
+        {
+          "condition": "dual_traffic_glass_blur",
+          "truth": "both",
+          "batches": 20,
+          "original_quadrant_correct": 1,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "audio": 19,
+            "both": 1
+          },
+          "size_matched_states": {
+            "both": 20
+          }
+        },
+        {
+          "condition": "dual_traffic_fog",
+          "truth": "both",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "both": 20
+          },
+          "size_matched_states": {
+            "both": 20
+          }
+        },
+        {
+          "condition": "dual_rain_gaussian_noise",
+          "truth": "both",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "both": 20
+          },
+          "size_matched_states": {
+            "both": 20
+          }
+        },
+        {
+          "condition": "dual_rain_glass_blur",
+          "truth": "both",
+          "batches": 20,
+          "original_quadrant_correct": 1,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "audio": 19,
+            "both": 1
+          },
+          "size_matched_states": {
+            "both": 20
+          }
+        },
+        {
+          "condition": "dual_rain_fog",
+          "truth": "both",
+          "batches": 20,
+          "original_quadrant_correct": 20,
+          "size_matched_quadrant_correct": 20,
+          "original_states": {
+            "both": 20
+          },
+          "size_matched_states": {
+            "both": 20
+          }
+        }
+      ],
+      "observation_sha256": "9d7ede60cd7e07ba3eba7d8db600d435da6ad839c91a9435c0bf3fcbc6cec670"
+    }
+  }
+}

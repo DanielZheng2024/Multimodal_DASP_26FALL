@@ -1,0 +1,71 @@
+"""Seal audited state-LR results locally; raw roadmap copies are not for Git."""
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+import importlib.metadata
+import json
+from pathlib import Path
+import platform
+import shutil
+import subprocess
+import sys
+import tarfile
+
+import phase3_data as data
+
+
+def main(run):
+    analysis = json.loads((run / 'analysis.json').read_text())
+    assert analysis['complete'] and analysis['audit']['development_decision_recomputed']
+    assert not (run / 'artifact-manifest.json').exists()
+    assert not list(run.rglob('*.partial.json'))
+    gpu_processes = subprocess.check_output(
+        ['nvidia-smi', '--query-compute-apps=pid,process_name,used_memory', '--format=csv,noheader'], text=True)
+    assert not gpu_processes.strip(), 'Wait until evaluation has exited before sealing'
+    versions = {}
+    for name in ('torch', 'torchvision', 'torchaudio', 'numpy', 'scipy', 'pillow', 'timm', 'soundfile', 'yacs'):
+        try:
+            versions[name] = importlib.metadata.version(name)
+        except importlib.metadata.PackageNotFoundError:
+            versions[name] = None
+    data.write_json(run / 'environment.json', {'python': sys.version, 'platform': platform.platform(),
+        'versions': versions, 'gpu': subprocess.check_output(['nvidia-smi'], text=True), 'gpu_processes': gpu_processes})
+    for name in ('analyze_state.py', 'archive_state.py', 'RUN_STATE.md', 'analyze_plus.py'):
+        shutil.copy2(data.ROOT / 'experiments' / name, run / 'code' / name)
+    previous = data.ROOT / 'logs/p5-unified-20261209T111558Z/generated-media-manifest.json'
+    old = {r['path']: r for r in json.loads(previous.read_text())}
+    media = sorted((data.ROOT / 'cache/phase3-media').rglob('*.jpg'))
+    def record(path):
+        return {'path': path.relative_to(data.ROOT).as_posix(), 'size': path.stat().st_size, 'sha256': data.digest(path)}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        media_rows = list(pool.map(record, media))
+    current = {r['path']: r for r in media_rows}
+    for path, info in old.items():
+        assert current[path] == info, path
+    data.write_json(run / 'generated-media-manifest.json', media_rows)
+    data.write_json(run / 'media-regression-audit.json', {'complete': True,
+        'previous_manifest_sha256': data.digest(previous), 'prior_generated_images_unchanged': len(old),
+        'current_generated_images': len(current), 'new_generated_images': len(current)-len(old)})
+    def excluded(path):
+        return path.name == 'pid' or path.name.endswith('-pid') or path.suffix in ('.so', '.pth', '.pyc')
+    files = sorted(p for p in run.rglob('*') if p.is_file() and not excluded(p))
+    rows = [{'path': p.relative_to(run).as_posix(), 'size': p.stat().st_size, 'sha256': data.digest(p)} for p in files]
+    data.write_json(run / 'artifact-manifest.json', {'complete': True, 'run_id': run.name,
+        'sealed_utc': datetime.now(timezone.utc).isoformat(), 'matrix_complete': analysis['audit']['matrix_complete'],
+        'files': rows, 'omissions': 'Process handles, compiled binaries, datasets and weights.',
+        'publication_notice': 'Local archive includes private roadmap text; publish only files allowed by the separate Git publication manifest.'})
+    archive = run.with_suffix('.tar.gz')
+    assert not archive.exists()
+    with tarfile.open(archive, 'w:gz') as tar:
+        for path in [*files, run / 'artifact-manifest.json']:
+            tar.add(path, arcname=str(Path(run.name) / path.relative_to(run)), recursive=False)
+    for row in rows:
+        path = run / row['path']
+        assert path.stat().st_size == row['size'] and data.digest(path) == row['sha256']
+    record = {'archive': str(archive), 'sha256': data.digest(archive), 'bytes': archive.stat().st_size,
+              'manifest_sha256': data.digest(run / 'artifact-manifest.json'), 'files': len(rows)+1}
+    data.write_json(Path(str(archive) + '.json'), record)
+    print(json.dumps(record), flush=True)
+
+
+if __name__ == '__main__':
+    main(Path(sys.argv[1]).resolve())

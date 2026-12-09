@@ -1,6 +1,6 @@
 # 分支与实验记录
 
-更新：2026-12-07。用户授权将有效方案发布到 `main`，完整尝试按 `exp_具体内容` 归档。
+更新：2026-12-10。用户授权将有效方案发布到 `main`，完整尝试按 `exp_具体内容` 归档。新增P5及正在评测的状态步长代码本轮只更新实验分支；roadmap原文及快照留在本地。
 
 | 分支 | 代码修改 | 最终结果与用途 |
 | --- | --- | --- |
@@ -9,7 +9,7 @@
 | [exp_token_reliability](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/exp_token_reliability) | Token可靠性选择、评分与作用位置消融；早期适应信号/动力学/配对/融合源码快照 | 46项Token评测；相对LR×4的既有/新增条件增益 +0.011/+0.059pp，区间跨0 |
 | [exp_ln_bias_queue](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/exp_ln_bias_queue) | LN尾层更新、末端bias、因果边际队列、梯度归一化 | 17项评测；LN 66.265% vs LR×4 66.232%；Q256 64.391%；无候选晋级 |
 | [exp_ln_sets_replay](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/exp_ln_sets_replay) | LN首步1%/3%校准、Top-k/Top-p集合监督、等更新次数历史回放、双损纯前向诊断 | 42项评测；最佳LN/集合/回放 65.495/66.098/66.165%，均低于66.232%对照 |
-| [exp_dual_continual](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/exp_dual_continual) | 四状态路由、双侧与KL消融、检测/周期重置、LN模态学习率、VGG迁移、恢复和审计 | 第三轮69项、860条件、822,216计分实例；完整成功/失败日志及前三轮归档 |
+| [exp_dual_continual](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/exp_dual_continual) | 四状态路由、双侧与KL消融、检测/周期重置、独立校准LN、批大小阈值、状态步长、恢复和审计 | 第三轮69项；新增P5 47项：KS50双损38.934%，VGG阈值修复16.748%；状态步长预检通过、评测中 |
 
 ## 对照与适用范围
 
