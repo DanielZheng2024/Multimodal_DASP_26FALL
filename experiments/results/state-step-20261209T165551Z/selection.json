@@ -1,0 +1,12 @@
+{
+  "selected": true,
+  "gains": {
+    "dual": 0.005213951815893514,
+    "audio": 0.0,
+    "video": 0.0002696871628909969,
+    "dual_vs_old": 0.00916936353829556,
+    "single_vs_no_ln": 0.0010787486515641542
+  },
+  "clean_parity": true,
+  "confirmation_used_for_selection": false
+}

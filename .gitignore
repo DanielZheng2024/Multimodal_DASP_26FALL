@@ -46,6 +46,9 @@ __pycache__/
 !/experiments/results/p5-unified-20261209T111558Z/
 !/experiments/results/p5-unified-20261209T111558Z-local-verification.json
 !/experiments/results/p5-unified-20261209T111558Z-source-verification.json
+!/experiments/results/state-step-20261209T165551Z/
+!/experiments/results/state-step-20261209T165551Z-local-verification.json
+!/experiments/results/state-step-20261209T165551Z-source-verification.json
 /experiments/results/**/*-pid
 /experiments/results/**/*.so
 /cache/

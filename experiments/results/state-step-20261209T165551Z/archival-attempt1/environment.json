@@ -1,0 +1,20 @@
+{
+  "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]",
+  "platform": "Linux-6.12.101-compshare-x86_64-with-glibc2.35",
+  "versions": {
+    "torch": "2.7.0+cu128",
+    "torchvision": "0.22.0+cu128",
+    "torchaudio": "2.7.0+cu128",
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "pillow": "11.2.1",
+    "timm": "1.0.25",
+    "soundfile": "0.14.0",
+    "yacs": "0.1.8"
+  },
+  "gpu": null,
+  "gpu_processes": null,
+  "collected_utc": "2026-12-10T02:54:11.291751+00:00",
+  "cpu_only_archival": true,
+  "observation_scope": "Post-run archival environment; not a new GPU measurement or evaluation."
+}

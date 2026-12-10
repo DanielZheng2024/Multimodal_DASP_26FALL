@@ -21,6 +21,10 @@ OMP_NUM_THREADS=4 /workspace/DASP/.venv/bin/python experiments/analyze_state.py 
 OMP_NUM_THREADS=4 /workspace/DASP/.venv/bin/python experiments/archive_state.py "$RUN"
 ```
 
+若重启为无GPU模式，分析器只在CPU上读取现有预测和复算统计；可设置`CUDA_VISIBLE_DEVICES=`。归档器使用`archive_state.py "$RUN" --cpu-only`，只检查已有评测/控制器进程并读取文件，不查询GPU。环境记录明确标记为运行后CPU归档状态，不将其当作实验时GPU状态；不启动模型评测。
+
+用户只要求汇总代码和现有结果时，可再加`--results-only`，跳过外部图像缓存的重新读取；清单会明确`media_cache_reverified=false`、媒体审计未执行，不能声称缓存图片逐张复核通过。结果、代码文件本身仍逐一按大小和SHA封存。归档器仅依赖Python标准库，不导入模型框架。2026-12-10的无GPU收尾采用此模式；先前耗时较长的媒体读取尝试及原因保存于`archival-attempt1/`，未影响正式评测。
+
 只有固定关机预留触发的正常操作性停止，可向分析器加`--allow-operational-stop`；输出必须明确`matrix_complete=false`和未完成任务，不能将部分矩阵当作全部完成。其他失败需要单独修复或披露。
 
 分析器复算开发晋级、所有实例/批次/更新计数、源特征路由、实际external学习率、批大小阈值、梯度和校准，并核对同轮输入与干净预测。多种子区间将同一视频全部种子和条件一起聚类，bootstrap5000次；它条件于已观察适应流，不重新适应，未作多重比较校正。severity3/4各自报告，历史上做过路由诊断，不称全新盲测。

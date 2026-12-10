@@ -1,0 +1,7 @@
+{
+  "complete": false,
+  "performed": false,
+  "reason": "Code/results-only collection; external media cache was not rehashed.",
+  "previous_manifest_sha256": "ca4703453e89ecbfef2aca1567d9a7288e80c200bdeec2fd17fa137ad49d8438",
+  "previous_generated_images": 23298
+}

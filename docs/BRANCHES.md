@@ -1,6 +1,6 @@
 # 分支与实验记录
 
-更新：2026-12-10。用户授权将有效方案发布到 `main`，完整尝试按 `exp_具体内容` 归档。新增P5及状态步长代码本轮只更新实验分支；状态步长服务器结果待取回。roadmap原文及快照留在本地。
+更新：2026-12-10。用户授权将有效方案发布到 `main`，完整尝试按 `exp_具体内容` 归档。新增P5及状态步长本轮只更新实验分支；37项状态步长矩阵完成并通过无GPU离线审计。roadmap原文及快照留在本地。
 
 | 分支 | 代码修改 | 最终结果与用途 |
 | --- | --- | --- |
@@ -9,7 +9,7 @@
 | [exp_token_reliability](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/exp_token_reliability) | Token可靠性选择、评分与作用位置消融；早期适应信号/动力学/配对/融合源码快照 | 46项Token评测；相对LR×4的既有/新增条件增益 +0.011/+0.059pp，区间跨0 |
 | [exp_ln_bias_queue](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/exp_ln_bias_queue) | LN尾层更新、末端bias、因果边际队列、梯度归一化 | 17项评测；LN 66.265% vs LR×4 66.232%；Q256 64.391%；无候选晋级 |
 | [exp_ln_sets_replay](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/exp_ln_sets_replay) | LN首步1%/3%校准、Top-k/Top-p集合监督、等更新次数历史回放、双损纯前向诊断 | 42项评测；最佳LN/集合/回放 65.495/66.098/66.165%，均低于66.232%对照 |
-| [exp_dual_continual](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/exp_dual_continual) | 四状态路由、双侧与KL消融、检测/周期重置、独立校准LN、批大小阈值、状态步长、恢复和审计 | 第三轮69项；P5 47项完整归档；状态步长VGG三种子双损17.053%，比旧双侧+0.827pp；最后观察21/37项完成，新原始记录待取回审计 |
+| [exp_dual_continual](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/exp_dual_continual) | 四状态路由、双侧与KL消融、检测/周期重置、独立校准LN、批大小阈值、状态步长、恢复和审计 | 第三轮69项；P5 47项；状态步长37项完整矩阵：KS50/VGG三种子双损39.282%/17.053%，较旧双侧+2.849/+0.827pp |
 
 ## 对照与适用范围
 
@@ -29,3 +29,5 @@
 各分支保留基线/早期实验的共同提交历史。阅读当前方向从该分支 `docs/BRANCH_RESULT.md` 开始；历史归档内的旧分支名、“未发布”等文字保持原字节，当前发布状态以本索引和根目录状态为准。
 
 结果目录不做换行转换。`docs/publication-20261207.json`（有新增归档的分支）列出文件SHA、代码来源及省略项；Token旧归档另见 `docs/experiment-publication.json`。数据媒体、权重及运行时PID未发布。
+
+P5与状态步长新增归档分别见`docs/publication-20261210-p5.json`和`docs/publication-20261210-state.json`。后者是无GPU模式的代码/结果收集，清单明确外部媒体缓存未重新校验；roadmap原文省略，本地完整归档保留。
