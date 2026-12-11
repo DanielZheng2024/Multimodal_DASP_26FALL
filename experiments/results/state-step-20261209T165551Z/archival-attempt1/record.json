@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-12-10T03:04:11.202383+00:00",
+  "reason": "User requested CPU-only code/results summary; stop slow optional media-cache rehash and archive code/results with the omission disclosed.",
+  "formal_evaluations_affected": false,
+  "stopped_archive_processes": 1,
+  "source_sha256": "eb1ee4b586d1ce02720b66cfb330e93e642d458839c78378f8f514eac5f5fde9"
+}

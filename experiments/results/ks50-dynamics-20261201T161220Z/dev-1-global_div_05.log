@@ -1,0 +1,13 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-01 16:22:35,488 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-01 16:22:35,489 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-01 16:22:35,579 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+RESULT {"phase": "dev", "seed": 1, "variant": "global_div_05", "condition": "video_gaussian", "correct": 237, "n": 498, "seconds": 4.31}
+RESULT {"phase": "dev", "seed": 1, "variant": "global_div_05", "condition": "audio_gaussian", "correct": 373, "n": 498, "seconds": 4.2}
+RESULT {"phase": "dev", "seed": 1, "variant": "global_div_05", "condition": "video_glass", "correct": 306, "n": 498, "seconds": 3.36}
+RESULT {"phase": "dev", "seed": 1, "variant": "global_div_05", "condition": "audio_traffic", "correct": 350, "n": 498, "seconds": 7.35}
+RESULT {"phase": "dev", "seed": 1, "variant": "global_div_05", "condition": "video_fog", "correct": 271, "n": 498, "seconds": 3.18}
+RESULT {"phase": "dev", "seed": 1, "variant": "global_div_05", "condition": "audio_rain", "correct": 363, "n": 498, "seconds": 7.13}
+RESULT {"phase": "dev", "seed": 1, "variant": "global_div_05", "condition": "clean", "correct": 408, "n": 498, "seconds": 2.99}
+COMPLETE {"phase": "dev", "seed": 1, "variant": "global_div_05", "corrupt_mean": 0.6358768406961177, "clean": 0.8192771084337349, "seconds": 32.534035166725516, "peak_MiB": 3823.27880859375}

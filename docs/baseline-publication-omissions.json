@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-11",
+  "run_id": "baseline-B-20261201T142133Z",
+  "original_manifest_sha256": "966332e39a84b54e4ff2cc2379ba773f962fb23cba308de3ba08fb26c8435dcc",
+  "omitted_files": {
+    "pid": {
+      "sha256": "d16dc7135fe2c04f002740c6d0f29613862baa83743acbcbde495c4756e06f12",
+      "bytes": 5,
+      "reason": "Historical process handle; kept locally and removed from Git tracking under AGENTS.md. Original manifest remains unchanged."
+    }
+  }
+}

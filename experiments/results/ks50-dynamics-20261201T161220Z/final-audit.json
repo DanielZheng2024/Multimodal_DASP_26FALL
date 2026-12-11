@@ -1,0 +1,94 @@
+{
+  "verified_utc": "2026-12-02T15:11:45.829872+00:00",
+  "result_files": [
+    "dev-1-audio_div_0.json",
+    "dev-1-audio_div_05.json",
+    "dev-1-baseline.json",
+    "dev-1-control.json",
+    "dev-1-ema_div_05.json",
+    "dev-1-ema_div_09.json",
+    "dev-1-global_div_05.json",
+    "dev-1-global_lr2.json",
+    "dev-1-linear_calibrated.json",
+    "dev-1-plastic_lr2.json",
+    "dev-1-plastic_lr4.json",
+    "dev-1-relu_calibrated.json",
+    "full-1-baseline.json",
+    "full-1-plastic_lr4.json",
+    "holdout-1-baseline.json",
+    "holdout-1-plastic_lr4.json",
+    "holdout-1-relu_calibrated.json",
+    "holdout-2-baseline.json",
+    "holdout-2-plastic_lr4.json",
+    "holdout-2-relu_calibrated.json",
+    "holdout-3-baseline.json",
+    "holdout-3-plastic_lr4.json",
+    "holdout-3-relu_calibrated.json",
+    "feature-cap/dev-1-cap_006.json",
+    "feature-cap/dev-1-cap_010.json",
+    "feature-cap/dev-1-cap_014.json",
+    "feature-cap/dev-1-cap_off.json",
+    "migration-check/full-1-baseline.json"
+  ],
+  "condition_rows": 196,
+  "verified_hashes": {
+    "experiments/ks50_dynamics.py": "f934e0096bafb3470f7e6ae7319254ed5d540c1fb7f6a617ffc116a11a209586",
+    "experiments/run_ks50_dynamics.py": "4e75cbed0ff8c7433f7d3e4df4253bd937e7f7f3632152d27dca35e63f7e86e1",
+    "experiments/ks50_adaptation.py": "510dad9d92f12b64a3ddc160714d364cb02a9c0f91448266d9e2d422a91ed80e",
+    "experiments/ks50_single.py": "1ddbf45a5969b4d046e84df7d65b6963c6452c732a6b2173a90ba437fb87eb70",
+    "methods/dasp.py": "214336781bc19114260c44145edba88cfa5dc4748cfc4ee4efce292e48323024",
+    "models/cav_mae.py": "3e98270ce4d7f0eda33d4250bc6d05e8988cd151bf07ecb79fe63276c7e872be",
+    "cfgs/ks50_c/dasp.yaml": "949090baa2b0024c313e50262faccb8d9f08511a38b713af46127d3d689bff80",
+    "datasets/ks50_list/test_list.json": "b26bbb481688075a292ec14385c9f19cb5de9695dda766fcc9c5cf64d864db4b",
+    "ckpt/cav-mae-ft-ks50.pth": "d850fcc147bbecd9c01b612b54021481b1007ce8cfe4975424cf292683138789",
+    "experiments/ks50_feature_step.py": "e2c4eba78d8c17efe8295567f1e0b81b0b96f5629f798b960409acb0f6f83c73",
+    "experiments/run_ks50_feature_step.py": "670115b411b24913057acf8fac9195bf11998f3153d7b4adb02fae0e21aed54f"
+  },
+  "previous_full_baseline_correct_deltas": {
+    "video_gaussian": 0,
+    "audio_gaussian": 0,
+    "video_glass": 0,
+    "audio_traffic": 0,
+    "video_fog": 0,
+    "audio_rain": 0,
+    "clean": 0
+  },
+  "migration_comparison": {
+    "video_gaussian": {
+      "baseline_prediction_mismatches": 0,
+      "baseline_correct_difference": 0,
+      "candidate_gain_pp": 0.44606650446066504
+    },
+    "audio_gaussian": {
+      "baseline_prediction_mismatches": 0,
+      "baseline_correct_difference": 0,
+      "candidate_gain_pp": -1.094890510948905
+    },
+    "video_glass": {
+      "baseline_prediction_mismatches": 0,
+      "baseline_correct_difference": 0,
+      "candidate_gain_pp": 0.36496350364963503
+    },
+    "audio_traffic": {
+      "baseline_prediction_mismatches": 0,
+      "baseline_correct_difference": 0,
+      "candidate_gain_pp": 0.20275750202757503
+    },
+    "video_fog": {
+      "baseline_prediction_mismatches": 0,
+      "baseline_correct_difference": 0,
+      "candidate_gain_pp": 1.70316301703163
+    },
+    "audio_rain": {
+      "baseline_prediction_mismatches": 0,
+      "baseline_correct_difference": 0,
+      "candidate_gain_pp": -0.48661800486618007
+    },
+    "clean": {
+      "baseline_prediction_mismatches": 0,
+      "baseline_correct_difference": 0,
+      "candidate_gain_pp": 0.0
+    }
+  },
+  "checks": "All jobs complete; input hashes, split membership, prediction counts, labels, order, summaries, clean no-update, cap bounds, control parity, and valid-probe parity checked."
+}

@@ -1,0 +1,13 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-02 16:11:15,098 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-02 16:11:15,098 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-02 16:11:15,188 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "baseline", "condition": "video_gaussian", "correct": 1069, "n": 1968, "seconds": 10.68311856687069}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "baseline", "condition": "audio_gaussian", "correct": 1473, "n": 1968, "seconds": 9.912645623087883}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "baseline", "condition": "video_glass", "correct": 1343, "n": 1968, "seconds": 10.35578165575862}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "baseline", "condition": "audio_traffic", "correct": 1396, "n": 1968, "seconds": 27.350371476262808}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "baseline", "condition": "video_fog", "correct": 1259, "n": 1968, "seconds": 10.12376007437706}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "baseline", "condition": "audio_rain", "correct": 1405, "n": 1968, "seconds": 27.552655703388155}
+RESULT {"suite": "original", "phase": "holdout", "seed": 2, "variant": "baseline", "condition": "clean", "correct": 1620, "n": 1968, "seconds": 10.040168735198677}
+COMPLETE {"corrupt_mean": 0.6728489159891599, "clean": 0.823170731707317, "seconds": 106.01850183494389, "peak_MiB": 3596.583984375}

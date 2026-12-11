@@ -1,0 +1,8 @@
+{
+  "verified_utc": "2026-12-01T16:53:12.432881+00:00",
+  "server_files_verified": 99,
+  "archive_sha256": "6728dc691fd3a04d4f8e8327cf9be9ee9e57278b35d5def88d948fba47ab001a",
+  "state": "paused_by_user",
+  "gpu_processes_at_pause": [],
+  "local_reports_generated_after_pause": true
+}

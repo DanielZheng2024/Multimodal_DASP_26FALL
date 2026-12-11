@@ -1,0 +1,134 @@
+{
+  "complete": true,
+  "audit": {
+    "evaluations": 2,
+    "conditions": 32,
+    "instances": 39552,
+    "batches": 640,
+    "optimizer_steps": 600,
+    "calibrations": 24,
+    "matched_inputs_and_clean_parity": true
+  },
+  "summaries": [
+    {
+      "phase": "p5_dev",
+      "variant": "fallback_a4v1",
+      "dual_mean": 0.15327220424307803,
+      "audio_mean": 0.348435814455232,
+      "video_mean": 0.54638619201726,
+      "single_mean": 0.447411003236246,
+      "corrupt_mean": 0.2709277238403452,
+      "clean": 0.616504854368932,
+      "early": 0.25416666666666665,
+      "late": 0.27286401925391096,
+      "stream_late": 0.2918968692449355,
+      "seconds": 219.376461236272,
+      "peak_MiB": 3730.17529296875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    },
+    {
+      "phase": "p5_dev",
+      "variant": "plus_a4v1",
+      "dual_mean": 0.1588457389428263,
+      "audio_mean": 0.34519956850053934,
+      "video_mean": 0.5428802588996764,
+      "single_mean": 0.44403991370010787,
+      "corrupt_mean": 0.272923408845739,
+      "clean": 0.616504854368932,
+      "early": 0.2552083333333333,
+      "late": 0.2749699157641396,
+      "stream_late": 0.2941068139963168,
+      "seconds": 218.40022768173367,
+      "peak_MiB": 3975.06201171875,
+      "optimizer_steps": 300,
+      "reset_events": 0
+    }
+  ],
+  "comparisons": {
+    "p5_dev/plus_a4v1-vs-fallback_a4v1": {
+      "dual": {
+        "difference_pp": 0.5573534699748292,
+        "ci95_pp": [
+          0.22473930240920534,
+          0.9079467817331894
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": -0.33710895361380794,
+        "ci95_pp": [
+          -0.6742179072276159,
+          -8.757827257361906e-18
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "p5_dev/plus_a4v1-vs-dual_lr4": {
+      "dual": {
+        "difference_pp": 0.719165767709457,
+        "ci95_pp": [
+          0.35958288385472853,
+          1.096727795756922
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.040453074433656935,
+        "ci95_pp": [
+          -0.3640776699029126,
+          0.4584681769147788
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    },
+    "p5_dev/plus_a4v1-vs-plus": {
+      "dual": {
+        "difference_pp": 0.7551240560949298,
+        "ci95_pp": [
+          0.25170801869830994,
+          1.2767439769866922
+        ],
+        "videos": 1236,
+        "conditions": 9,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      },
+      "single": {
+        "difference_pp": 0.0674217907227616,
+        "ci95_pp": [
+          -0.40453074433656955,
+          0.5258899676375404
+        ],
+        "videos": 1236,
+        "conditions": 6,
+        "resamples": 5000,
+        "interpretation": "Video-cluster paired bootstrap conditional on the observed single-seed adaptation streams."
+      }
+    }
+  },
+  "selection": {
+    "selected": false,
+    "gains": {
+      "dual": 0.007191657677094565,
+      "audio": -0.0029665587918015768,
+      "video": 0.003775620280474623,
+      "single_vs_matched": -0.0033710895361381277
+    },
+    "clean_parity": true
+  },
+  "development_informed": true,
+  "analysis_sha256": "849ba3c4648f6fadd4290422c61cec73af5a10d91a3dd17dffd518621f1e9ff4"
+}

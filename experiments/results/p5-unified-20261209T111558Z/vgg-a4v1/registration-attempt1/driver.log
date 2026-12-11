@@ -1,0 +1,9 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Traceback (most recent call last):
+  File "/workspace/DASP-roadmap-20261206/experiments/run_plus_vgg_lr.py", line 115, in <module>
+    main(Path(sys.argv[1]).resolve())
+  File "/workspace/DASP-roadmap-20261206/experiments/run_plus_vgg_lr.py", line 33, in main
+    assert not any('p5_confirm' in j['label'] for j in main_status['jobs'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

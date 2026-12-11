@@ -1,0 +1,1024 @@
+{
+  "complete": true,
+  "sealed_utc": "2026-12-09T14:30:24.094730+00:00",
+  "run_id": "p5-unified-20261209T111558Z",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 5890,
+      "sha256": "40b3facf534c58d057e87f1c581963bcdd89bbcdb98cf2225650b323459ffb43"
+    },
+    {
+      "path": "THRESHOLD_DIAGNOSTIC.md",
+      "size": 1421,
+      "sha256": "bdf0451492a1eea1a34ee37e76e1d178886a17c413651f1f25ccfd722a5f9fae"
+    },
+    {
+      "path": "analysis.json",
+      "size": 64973,
+      "sha256": "406966c72e44b8145dc15a882f47d191a72a2b387716822050defb1d362ad56a"
+    },
+    {
+      "path": "code/P5_PLAN_20261209.md",
+      "size": 3343,
+      "sha256": "98f81e46a661d4f6afb2a96942d0704b5437cde6e294c531a7a9e23207000c61"
+    },
+    {
+      "path": "code/RUN_PLUS.md",
+      "size": 4332,
+      "sha256": "3974d88b04deea25fdc585ab8bbe2caf2dafb52352415054f6277101982eb556"
+    },
+    {
+      "path": "code/analyze_plus.py",
+      "size": 9772,
+      "sha256": "4a481b37f4dc5d0b8f2de4b0eff1bb74f780c19153f6b6b78860e60dc8d29c29"
+    },
+    {
+      "path": "code/archive_plus.py",
+      "size": 4436,
+      "sha256": "a8a5fbf6027c7119915c9a771935ae2a40d26e1a501034cec0fab72cd19ea014"
+    },
+    {
+      "path": "code/audit_plus_completion.py",
+      "size": 8277,
+      "sha256": "915ea3f12c0cf7f917693d9aef5f6496f26f9d7db4162877a46a8ed94c58e2b4"
+    },
+    {
+      "path": "code/dasp_plus.py",
+      "size": 7280,
+      "sha256": "1498d7a7909e86be5173a6928734167fd7333b30a39c4f94c867197549a1a344"
+    },
+    {
+      "path": "code/diagnose_p5_parity.py",
+      "size": 2048,
+      "sha256": "018e0dbfadb20eff0df621689d7e7e82cd6265c269548502e40c510bf275b576"
+    },
+    {
+      "path": "code/diagnose_plus_thresholds.py",
+      "size": 4856,
+      "sha256": "6b4ea53e6d3ace24c7275d2ef9e226415a6013eb880a80bb8dd441fa09ec102d"
+    },
+    {
+      "path": "code/evaluate_plus.py",
+      "size": 2563,
+      "sha256": "71df2e960401a221c9398f49b1a29548b91dd14639ccd0ddd1cdaf9c6d3da6e4"
+    },
+    {
+      "path": "code/smoke_plus-attempt1.py",
+      "size": 6599,
+      "sha256": "46c1822f6fad4bba9e6dc83e0b241df5ff9c1a92755ee2a56daa7a2068ca2a2c"
+    },
+    {
+      "path": "code/smoke_plus.py",
+      "size": 7005,
+      "sha256": "14d4e10b1efb8da35b71adf9e61dcb95880d1d455beb84d89298eedada7fbc9c"
+    },
+    {
+      "path": "code/tree/cfgs/ks50_c/dasp.yaml",
+      "size": 1746,
+      "sha256": "949090baa2b0024c313e50262faccb8d9f08511a38b713af46127d3d689bff80"
+    },
+    {
+      "path": "code/tree/cfgs/ks50_c/pta.yaml",
+      "size": 1688,
+      "sha256": "05f8223e790b92eb0da4b48017991096200ec6de09f2e4e257a6320eea882e92"
+    },
+    {
+      "path": "code/tree/cfgs/vggsound_c/dasp.yaml",
+      "size": 1753,
+      "sha256": "651ffc648b3f58b8c984792b5b5de6a87355c7ee4f8cc99916339bc43f91ee0d"
+    },
+    {
+      "path": "code/tree/cfgs/vggsound_c/pta.yaml",
+      "size": 1691,
+      "sha256": "8d90689a7280ab0d6eec9a581fb16ef87632ea7d369baba7b095624a06a42bae"
+    },
+    {
+      "path": "code/tree/conf.py",
+      "size": 8524,
+      "sha256": "d4988472a077eeccdba3d7b665690189733c973a60057b6d8af79f188f3ccce2"
+    },
+    {
+      "path": "code/tree/datasets/AudiosetDataset.py",
+      "size": 4090,
+      "sha256": "0fd65ed52027e57ef8ee8123cad81b4e1fac5c14141c86f22cbd5eecca1d09db"
+    },
+    {
+      "path": "code/tree/datasets/corruption_datasets.py",
+      "size": 2055,
+      "sha256": "63eeb6ea1ef8e35d167b1c81017e98fb2fe7156074e6f3ed6a762a14d2a7c4b6"
+    },
+    {
+      "path": "code/tree/datasets/data_loading.py",
+      "size": 2958,
+      "sha256": "5bfb0f0e27ab970e02833a35b0c5e7750a5ee944d249221231b5b3094bec1cac"
+    },
+    {
+      "path": "code/tree/datasets/ks50_list/class_labels_indices.csv",
+      "size": 978,
+      "sha256": "8c06f29978239fbc4939be030ade1e87ba1ff5bfe89bad7970397d17cc21b5fa"
+    },
+    {
+      "path": "code/tree/datasets/vggsound_list/class_labels_indices.csv",
+      "size": 9207,
+      "sha256": "676fce3e98ba7902aa5a76d6fc8f986a240217de53f4403446fa061dd6e3d870"
+    },
+    {
+      "path": "code/tree/experiments/P5_PLAN_20261209.md",
+      "size": 3343,
+      "sha256": "98f81e46a661d4f6afb2a96942d0704b5437cde6e294c531a7a9e23207000c61"
+    },
+    {
+      "path": "code/tree/experiments/dasp_next.py",
+      "size": 12475,
+      "sha256": "dd38b7f2c1bd9d31a852382a016b59129df7c8229a78a637751b4f6b0ec7a940"
+    },
+    {
+      "path": "code/tree/experiments/dasp_phase3.py",
+      "size": 9174,
+      "sha256": "a35134bde9e198550edfd4f30f039edb3f4ec27199839534e06814d05bbf1332"
+    },
+    {
+      "path": "code/tree/experiments/dasp_plus.py",
+      "size": 7280,
+      "sha256": "1498d7a7909e86be5173a6928734167fd7333b30a39c4f94c867197549a1a344"
+    },
+    {
+      "path": "code/tree/experiments/dasp_roadmap.py",
+      "size": 11576,
+      "sha256": "c789fbc2db85ed7b9403d021ce58addcd382e9c777e2fa3bc7e174daa4cdc047"
+    },
+    {
+      "path": "code/tree/experiments/evaluate_phase3.py",
+      "size": 8962,
+      "sha256": "8df14c76ca05837e2f43c5fd5e997a3cb223c9ab1c00ff386d9ac1973e205836"
+    },
+    {
+      "path": "code/tree/experiments/evaluate_plus.py",
+      "size": 2563,
+      "sha256": "71df2e960401a221c9398f49b1a29548b91dd14639ccd0ddd1cdaf9c6d3da6e4"
+    },
+    {
+      "path": "code/tree/experiments/ks50_adaptation.py",
+      "size": 15217,
+      "sha256": "510dad9d92f12b64a3ddc160714d364cb02a9c0f91448266d9e2d422a91ed80e"
+    },
+    {
+      "path": "code/tree/experiments/ks50_single.py",
+      "size": 10976,
+      "sha256": "1ddbf45a5969b4d046e84df7d65b6963c6452c732a6b2173a90ba437fb87eb70"
+    },
+    {
+      "path": "code/tree/experiments/phase3_data.py",
+      "size": 7223,
+      "sha256": "521a84a238c05739b301a1e388e35f531e78f9f1eeb8b449f5580f974afae4bc"
+    },
+    {
+      "path": "code/tree/experiments/run_plus.py",
+      "size": 7041,
+      "sha256": "9bca4105edce8fce16f5c2eb8a67a9268c4dce8d6ef63ddcc450677dcea55168"
+    },
+    {
+      "path": "code/tree/experiments/smoke_plus.py",
+      "size": 7005,
+      "sha256": "14d4e10b1efb8da35b71adf9e61dcb95880d1d455beb84d89298eedada7fbc9c"
+    },
+    {
+      "path": "code/tree/methods/__init__.py",
+      "size": 418,
+      "sha256": "80470ecece08aec1e7a03a4a6eb8e50504c7dbf7a6e3281219d4655b2e381f9e"
+    },
+    {
+      "path": "code/tree/methods/abpem.py",
+      "size": 3635,
+      "sha256": "ee89fc062ded8ffe2e0acdc59ca9a94dd0e02492c75bcaea0c13fb8bb1a049ae"
+    },
+    {
+      "path": "code/tree/methods/base.py",
+      "size": 5862,
+      "sha256": "5175ef230c1e9d8e09e6473f07c8edcf2e36a98c44a6772bc710f7dbdcc70dd5"
+    },
+    {
+      "path": "code/tree/methods/dasp.py",
+      "size": 6586,
+      "sha256": "214336781bc19114260c44145edba88cfa5dc4748cfc4ee4efce292e48323024"
+    },
+    {
+      "path": "code/tree/methods/eata.py",
+      "size": 9780,
+      "sha256": "f61bda84da2ba31793247b9774a9e11e6e73be5957c850c28bc8c9d8b7ddf924"
+    },
+    {
+      "path": "code/tree/methods/pta.py",
+      "size": 5956,
+      "sha256": "f90e2f5031168bb6144f81f00cfe58a81d6ff1809b83771c18af97c3e377e28c"
+    },
+    {
+      "path": "code/tree/methods/read.py",
+      "size": 2509,
+      "sha256": "0e9542bf0a63710a1b446f3342693878d8f4e76bdfa7673f4cd9f2b5de9237e3"
+    },
+    {
+      "path": "code/tree/methods/sar.py",
+      "size": 8671,
+      "sha256": "3eda9335660c57a417bf1f0aa074aaed98afd8d96d60ca1da9a981c6e97f2c21"
+    },
+    {
+      "path": "code/tree/methods/source.py",
+      "size": 985,
+      "sha256": "ac0b2a3dd632bb7f974d7300e8b1467598a135cddf6f2a43afdfb736b69d086f"
+    },
+    {
+      "path": "code/tree/methods/tent.py",
+      "size": 3443,
+      "sha256": "5df8efc9c476cadbca3d237953b632d062a8962fbed08ee131b56b44d7fda1ee"
+    },
+    {
+      "path": "code/tree/methods/tsa.py",
+      "size": 4157,
+      "sha256": "f74207e3b1069bf27681fcfe221817343b9fc73603c75ccff592d8b45d9eeb89"
+    },
+    {
+      "path": "code/tree/models/__init__.py",
+      "size": 64,
+      "sha256": "a7faa894cca8343bb4ffd435b17087f6355eeebe755425e05c284cb7e598f5b1"
+    },
+    {
+      "path": "code/tree/models/cav_mae.py",
+      "size": 33281,
+      "sha256": "3e98270ce4d7f0eda33d4250bc6d05e8988cd151bf07ecb79fe63276c7e872be"
+    },
+    {
+      "path": "code/tree/models/model.py",
+      "size": 1100,
+      "sha256": "d8fe6e0ae6aa67144da1e3f911287fccc708f1ee34df01241a22c6ee6df163d2"
+    },
+    {
+      "path": "code/tree/models/pos_embed.py",
+      "size": 4901,
+      "sha256": "da301a46a8c243edd5a7a8c5973dd223a088b06272359029dfbfcd70fd6d0b58"
+    },
+    {
+      "path": "code/tree/preprocess/make_corruptions_audio.py",
+      "size": 5698,
+      "sha256": "3e68a640320bf411e997c97422430cd4f25d8d6aab0ccae0784be222114df2a5"
+    },
+    {
+      "path": "code/tree/preprocess/make_corruptions_image.py",
+      "size": 18958,
+      "sha256": "f78ae62dda8e15ee2ec2b420552ca7908d6a6824c9e2275ef9d23e69cadbe9b6"
+    },
+    {
+      "path": "code/tree/utils/eval_utils.py",
+      "size": 1041,
+      "sha256": "dfc182cb879f21da7221f31de7e0188208625c23d4d5a7ff0e65757fe4d71108"
+    },
+    {
+      "path": "code/tree/utils/losses.py",
+      "size": 1863,
+      "sha256": "3bffcbedbc4fbc4921e13d43820fa8ae34730cda05e6cc56214700752c6a82b4"
+    },
+    {
+      "path": "code/tree/utils/misc.py",
+      "size": 894,
+      "sha256": "4743a86902eda8e6b87b356ad676448c3fe3979d2ab8bc88a3c0f26d310af2ef"
+    },
+    {
+      "path": "code/tree/utils/registry.py",
+      "size": 2083,
+      "sha256": "9b02a05bcec0c7cf8e2235637d5ae464e8cf36e7d5dc259b09f644e13560a16c"
+    },
+    {
+      "path": "disabled-parity-deterministic.json",
+      "size": 8069,
+      "sha256": "052b0b75ae0f53aa722028bfe9aa6ac4cead22127d3cfde7364c2c053817654d"
+    },
+    {
+      "path": "disabled-parity-diagnostic.json",
+      "size": 8268,
+      "sha256": "221ba7daf7bb7b5abf2200df41e855b178b01d05b50b685c36fa19827679bc63"
+    },
+    {
+      "path": "entropy-selection.json",
+      "size": 359,
+      "sha256": "d1ca2935f9eb81afbf920b76dec0751e20122987c4082fef04af1042b6b4f550"
+    },
+    {
+      "path": "environment.json",
+      "size": 2206,
+      "sha256": "9aea54ca351f4324515e7c3bd00bf62d3c2b50c619db5911f29c4a32135ad9a4"
+    },
+    {
+      "path": "exit-code",
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "final-audit.json",
+      "size": 5288,
+      "sha256": "826d7a6df9ccdb5a24f9e0d1ad78bb992070044af5ba2c963f880a20801c91ae"
+    },
+    {
+      "path": "generated-media-manifest.json",
+      "size": 4406531,
+      "sha256": "ca4703453e89ecbfef2aca1567d9a7288e80c200bdeec2fd17fa137ad49d8438"
+    },
+    {
+      "path": "ks50-confirmation-checkpoint.json",
+      "size": 4385,
+      "sha256": "68af6f09595ad7584e821afd15512a9bb8b51e9b32de18dcf943fd1ae5750ee8"
+    },
+    {
+      "path": "ks50-p5_confirm-1-baseline.json",
+      "size": 1637852,
+      "sha256": "47b5d9946d9dbafed2ed1a196c2ffd31c2b6c2e912e5b799bf4cb3503c0121ed"
+    },
+    {
+      "path": "ks50-p5_confirm-1-baseline.log",
+      "size": 3200,
+      "sha256": "7f0548468c00ccbca6529311c8521bb5af5459eb6131c3b66b262865420e1787"
+    },
+    {
+      "path": "ks50-p5_confirm-1-dual_lr4.json",
+      "size": 1988456,
+      "sha256": "45d6bc8b21987c45cf19df87b9af7d20ade6ae1243948f1b5e387e246667ef01"
+    },
+    {
+      "path": "ks50-p5_confirm-1-dual_lr4.log",
+      "size": 3169,
+      "sha256": "e664ab8c747af5ce781f2e22e931e35f8c6ece98fda4ca90e1d59e399c903ade"
+    },
+    {
+      "path": "ks50-p5_confirm-1-fallback_lr4.json",
+      "size": 2007406,
+      "sha256": "392bdbf01515a8921360af007c5b836a05b5cde3c7f4b27ae2c02a12792796f4"
+    },
+    {
+      "path": "ks50-p5_confirm-1-fallback_lr4.log",
+      "size": 3197,
+      "sha256": "5743949dc1994f58b02483f36d58c6a61957dd1641e2a5e0002f700252c8c932"
+    },
+    {
+      "path": "ks50-p5_confirm-1-fallback_modality_lr.json",
+      "size": 2007226,
+      "sha256": "ca717cdd01503b47ecc9192270b0ab30fcabcc130be05cd54223b8917427fbe2"
+    },
+    {
+      "path": "ks50-p5_confirm-1-fallback_modality_lr.log",
+      "size": 3199,
+      "sha256": "fdb7d7f0d503b301e43bdf5442f7ca837d9ffd32e739db4b30d446a89188021e"
+    },
+    {
+      "path": "ks50-p5_confirm-1-ln4_p3_modality_lr.json",
+      "size": 1982360,
+      "sha256": "03f5f0965b294314786f8513cb44901c25b5fe6d128e91d03cb77f5781d3ff79"
+    },
+    {
+      "path": "ks50-p5_confirm-1-ln4_p3_modality_lr.log",
+      "size": 3238,
+      "sha256": "5e4525634b7de0a9dc911f18f988491e8585f5664ff55442a5dbb0343560385d"
+    },
+    {
+      "path": "ks50-p5_confirm-1-plastic_lr4.json",
+      "size": 1955853,
+      "sha256": "239ef9f6dbd328184967efc33e609ed0e52386c2359fa45e40b97ae48ec380bf"
+    },
+    {
+      "path": "ks50-p5_confirm-1-plastic_lr4.log",
+      "size": 3232,
+      "sha256": "5b54c2aa35cf20adb98aa63d0662afeb865b3b680f4a6909c75e516c84a3173e"
+    },
+    {
+      "path": "ks50-p5_confirm-1-plus.json",
+      "size": 2072163,
+      "sha256": "2971fe99581d69391affdd5e4e5212b30a4c465ddebfb6a6a63634ea1d444c5f"
+    },
+    {
+      "path": "ks50-p5_confirm-1-plus.log",
+      "size": 3208,
+      "sha256": "6b3c1ed7c5be3bdbea3fbed9f24796f19c3aac9a0d8d925074f1d29f4a10b32d"
+    },
+    {
+      "path": "ks50-p5_confirm-1-pta.json",
+      "size": 1604160,
+      "sha256": "cd6cf1db345a5335839c853e8d30be8a4808ec73c4cafca64b87de6eeca9fd02"
+    },
+    {
+      "path": "ks50-p5_confirm-1-pta.log",
+      "size": 3221,
+      "sha256": "ec17f6786b8594e68cf6092fd5ffe04ed092b83652922d108f8591e22d81e4de"
+    },
+    {
+      "path": "ks50-p5_confirm-1-source.json",
+      "size": 1549894,
+      "sha256": "dd23125cbb7382b251aac4046a2f886cfff5abfc1bb1264c9f8dfbff0ff4e653"
+    },
+    {
+      "path": "ks50-p5_confirm-1-source.log",
+      "size": 3222,
+      "sha256": "2b5bdac13df8035bdd7361a4b7e6ba402ee2f99d1d45763f99a293cfa60309d8"
+    },
+    {
+      "path": "ks50-p5_dev-1-baseline.json",
+      "size": 419363,
+      "sha256": "d754c506ecf56ae54daca5a24ff3f507f65c09e6edb59605f0169e04dca92199"
+    },
+    {
+      "path": "ks50-p5_dev-1-baseline.log",
+      "size": 3154,
+      "sha256": "e23393529a80598a310e1aedb40aecfed01f80cad9f78bcbb2f0b2dead3ab077"
+    },
+    {
+      "path": "ks50-p5_dev-1-dual_lr4.json",
+      "size": 509837,
+      "sha256": "5b4e496ef26a852a82e17b07877fef9d3119fedc473aca4f9d89bea426c0456d"
+    },
+    {
+      "path": "ks50-p5_dev-1-dual_lr4.log",
+      "size": 3154,
+      "sha256": "a2c3cdbea087e7839f8b68cd7c843fd3ba2ef46c6b797cd012229f03aa9ef944"
+    },
+    {
+      "path": "ks50-p5_dev-1-fallback_lr4.json",
+      "size": 514718,
+      "sha256": "667973da7d04fc50424f8174bd4044b818d2b277c05e5fd8c9e063a5c912128d"
+    },
+    {
+      "path": "ks50-p5_dev-1-fallback_lr4.log",
+      "size": 3152,
+      "sha256": "9448369894d8432fd23fd74d094bdd9bd9739cfccae380690017c442941911c6"
+    },
+    {
+      "path": "ks50-p5_dev-1-fallback_modality_lr.json",
+      "size": 514730,
+      "sha256": "3b39410a446a2267b1a86a75dc6f5035801786842ec6ea624b20f38a1b095964"
+    },
+    {
+      "path": "ks50-p5_dev-1-fallback_modality_lr.log",
+      "size": 3159,
+      "sha256": "8f7c321fea48aedf47df3e29b62cdcb3b43a8536ed690dd088fc1cc6a4300d99"
+    },
+    {
+      "path": "ks50-p5_dev-1-fallback_soft_entropy_lr4.json",
+      "size": 515903,
+      "sha256": "93a83b334e58273a2f6cfccb0b30af94021ed21b4c14219969f04a2e397f360b"
+    },
+    {
+      "path": "ks50-p5_dev-1-fallback_soft_entropy_lr4.log",
+      "size": 3162,
+      "sha256": "a316adadfee58017703d01af882c4b0a8029a4a014d41e31e97185d3a6cf9925"
+    },
+    {
+      "path": "ks50-p5_dev-1-fallback_soft_legacy_lr4.json",
+      "size": 515910,
+      "sha256": "fe91bb3d3114c70e050a8a5231c84b096ce425489db6dfdf048f582bb867b14b"
+    },
+    {
+      "path": "ks50-p5_dev-1-fallback_soft_legacy_lr4.log",
+      "size": 3159,
+      "sha256": "aad77317e36bf9dd8c3aa5f5d6a39a6261efedc4c2bbca3938d7024cd1e18e32"
+    },
+    {
+      "path": "ks50-p5_dev-1-ln4_p3_modality_lr.json",
+      "size": 511862,
+      "sha256": "e4b7fc813378d057f6942e3063230f719f19f52228112e4f97ca14abf77b1ba9"
+    },
+    {
+      "path": "ks50-p5_dev-1-ln4_p3_modality_lr.log",
+      "size": 3175,
+      "sha256": "31bc8ed6683d6c87431796b7b7d76aa7a47652a52774c3631821a1c6fdc73c0e"
+    },
+    {
+      "path": "ks50-p5_dev-1-plastic_lr4.json",
+      "size": 501673,
+      "sha256": "55372f646942aca74fc7051c0553b50a82207e17b1554ccfff1fb35d0f4a3a9d"
+    },
+    {
+      "path": "ks50-p5_dev-1-plastic_lr4.log",
+      "size": 3192,
+      "sha256": "0b419ab36f0d864074718817f1f1df87dece2f7bb82624de11ed8a407df1bb93"
+    },
+    {
+      "path": "ks50-p5_dev-1-plus.json",
+      "size": 540810,
+      "sha256": "59a38106b65ec6d9dc832dd972e55778cbcf625466f71e2aed628f22655573c9"
+    },
+    {
+      "path": "ks50-p5_dev-1-plus.log",
+      "size": 3163,
+      "sha256": "c1f4234b3161088e06a88c175a1b509b579c148e632b9d94db72562e0675adb5"
+    },
+    {
+      "path": "ks50-p5_dev-1-plus_entropy.json",
+      "size": 541921,
+      "sha256": "6ddacaaae7a261a58d6efaabba7c76b32d98ea4db092ea979993a440c537d5c9"
+    },
+    {
+      "path": "ks50-p5_dev-1-plus_entropy.log",
+      "size": 3152,
+      "sha256": "a07201430fce382b1fdcbbbf6c3cf44e0484b43bee9252d2ed9a98d999050374"
+    },
+    {
+      "path": "ks50-p5_dev-1-pta.json",
+      "size": 410739,
+      "sha256": "96bb49b2e96ff460ae9e2f30f357f647a6e75cc06fe5c108658b0808a1686e69"
+    },
+    {
+      "path": "ks50-p5_dev-1-pta.log",
+      "size": 3190,
+      "sha256": "b1d64881d8ff23e16fd8b47ca84ef01cdf40e7d732e66435f2a6162fe1256d07"
+    },
+    {
+      "path": "ks50-p5_dev-1-source.json",
+      "size": 397062,
+      "sha256": "b2a0c796aa413a04eb96b5070e56b80e309a4223c16672ca7fa2899189d6f29a"
+    },
+    {
+      "path": "ks50-p5_dev-1-source.log",
+      "size": 3194,
+      "sha256": "9c21be22e3a71674e601d5669ed0baf34cad96cc9ff67ab61db1d764b2190a59"
+    },
+    {
+      "path": "matrix-driver.log",
+      "size": 18778,
+      "sha256": "35c9db280859ba974fff43b6353d3885c37adaaca7496dd1309e82192a9b3d57"
+    },
+    {
+      "path": "media-regression-audit.json",
+      "size": 203,
+      "sha256": "4ea386a0727c4d2169ab2f80a7585ba0876e6aec83263f4c99e7c84727e89f22"
+    },
+    {
+      "path": "preflight-attempt1.log",
+      "size": 4454,
+      "sha256": "7812c9b5cc1cea97975bc853b0a1147911909c8d7b5dce9cc7755741e4218a96"
+    },
+    {
+      "path": "preflight-driver.log",
+      "size": 4017,
+      "sha256": "40ba7b8a10d7267be8f4177a489a1efc3078f17a3875267ac785b5f45e6c7142"
+    },
+    {
+      "path": "protocol.json",
+      "size": 438146,
+      "sha256": "5ee7f8afe313fb8f2aa0c4753dbd619de7d7e43c73b0600bfb5099bf7a0c85cb"
+    },
+    {
+      "path": "results.csv",
+      "size": 95924,
+      "sha256": "89393b656c5056603c339470b496b7d1d03295e4a822841215c88d0ebbd0e01f"
+    },
+    {
+      "path": "smoke-ks50-initial.json",
+      "size": 50144,
+      "sha256": "355deb5adec19b341004ce782bbe6fdd90cac0312e04154ea0be9d43736e5d4b"
+    },
+    {
+      "path": "smoke-ks50-initial.log",
+      "size": 3137,
+      "sha256": "6554375d66054917abcc016f7e1b7bbc7366d8cc3b319e1285820108e8071d4e"
+    },
+    {
+      "path": "smoke-ks50.json",
+      "size": 50223,
+      "sha256": "8d2fcc8b083ec930b148d9e48559eb0e2a42982cc4bb45667c4a92cde3e63a33"
+    },
+    {
+      "path": "smoke-vggsound.json",
+      "size": 50205,
+      "sha256": "4c40e7014a3da8a2d7902fe24e593c041eb20b86afba028b46906eef9048646a"
+    },
+    {
+      "path": "status.json",
+      "size": 23564,
+      "sha256": "2e2c4b1b89ba8291e9ee2412e3f483b5d897c66b7e7265476bfdfb71c22e214c"
+    },
+    {
+      "path": "summary.csv",
+      "size": 9989,
+      "sha256": "8c9777e2b618556a7c0b780ccd7a40a4f48c00a73b481220bfac736982c8971b"
+    },
+    {
+      "path": "threshold-batch-size-diagnostic.json",
+      "size": 14214,
+      "sha256": "91e02b43caf95588458d3f6903f8db4112fe471b9f4c861b6fa40875691f9c4c"
+    },
+    {
+      "path": "thresholds-ks50.json",
+      "size": 26850,
+      "sha256": "e3cc0587de3c78df09e274638889160424eb11c037b55b4f0a51ec0718389613"
+    },
+    {
+      "path": "thresholds-vggsound.json",
+      "size": 72781,
+      "sha256": "6d795ec6c196452112c7731ee9cd7a4520e4ea1dd7f4bd7ee5046f4728e88274"
+    },
+    {
+      "path": "vgg-a4v1/README.md",
+      "size": 1147,
+      "sha256": "6c9ce84ea3d4e6178af6958db8ff1bbda14f1b8a1b6d3dbd47726b76805d9d1c"
+    },
+    {
+      "path": "vgg-a4v1/analysis.json",
+      "size": 4016,
+      "sha256": "143388c1a4584e9b951e56058dc058e6122f1c0101bda1b3f16707a663d818fb"
+    },
+    {
+      "path": "vgg-a4v1/code/P5_VGG_LR_SUPPLEMENT.md",
+      "size": 1887,
+      "sha256": "9a9309f932c197ea6e306aa5877446da37d25b6b0a369126e3c60620cf17f1b9"
+    },
+    {
+      "path": "vgg-a4v1/code/analyze_plus_vgg_lr.py",
+      "size": 4993,
+      "sha256": "849ba3c4648f6fadd4290422c61cec73af5a10d91a3dd17dffd518621f1e9ff4"
+    },
+    {
+      "path": "vgg-a4v1/code/evaluate_plus_vgg_lr.py",
+      "size": 1347,
+      "sha256": "293734c247e32c803d6d67c790cb65935e92b91f38888963b83276aab5797c7d"
+    },
+    {
+      "path": "vgg-a4v1/code/run_plus_vgg_lr.py",
+      "size": 5454,
+      "sha256": "ff08bff183ccb4b6fc156aad8d90778fe6bc298111aea2c1fddeaaee30efd3c1"
+    },
+    {
+      "path": "vgg-a4v1/exit-code",
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "vgg-a4v1/protocol.json",
+      "size": 998,
+      "sha256": "ac180a747e2d9d549f7eeef0b7a6fb07b09cffbd0e33ec1b144b962cd8d92bfb"
+    },
+    {
+      "path": "vgg-a4v1/registration-attempt1/P5_VGG_LR_SUPPLEMENT.md",
+      "size": 1577,
+      "sha256": "4ed61df3d02f9c41fcfa0801a9e7006d6c8f333acaad782eadc9cb15ba679a14"
+    },
+    {
+      "path": "vgg-a4v1/registration-attempt1/driver.log",
+      "size": 713,
+      "sha256": "b81824d4e2fc35c2593f894cab7dc6f7ecd8fbd4a18d73a17efb16c810bcfa55"
+    },
+    {
+      "path": "vgg-a4v1/registration-attempt1/run_plus_vgg_lr.py",
+      "size": 5289,
+      "sha256": "478199327f0d2713f07f14867c28b4b7f5b90a41a6630c81dece48d44ce2db65"
+    },
+    {
+      "path": "vgg-a4v1/selection.json",
+      "size": 220,
+      "sha256": "1858119b5df23d0b4da3b9e954a5fdf35c4399ccfee6ca63348f5b4d245fa5cf"
+    },
+    {
+      "path": "vgg-a4v1/status.json",
+      "size": 928,
+      "sha256": "ba9b66964978c49acda501c952a14b22fda3c8ff3f893c00c4af7738922469b8"
+    },
+    {
+      "path": "vgg-a4v1/thresholds-vggsound.json",
+      "size": 72781,
+      "sha256": "6d795ec6c196452112c7731ee9cd7a4520e4ea1dd7f4bd7ee5046f4728e88274"
+    },
+    {
+      "path": "vgg-a4v1/vggsound-p5_dev-1-fallback_a4v1.json",
+      "size": 1367440,
+      "sha256": "aa34e1e6d5dc141b4bfd78db425715d984096173bc0bbabbc153dd18372d22cf"
+    },
+    {
+      "path": "vgg-a4v1/vggsound-p5_dev-1-fallback_a4v1.log",
+      "size": 3019,
+      "sha256": "62a0ed51aab2d3b1b16ad9d8a979dfd01597350dbb51b7197102d009b85debdd"
+    },
+    {
+      "path": "vgg-a4v1/vggsound-p5_dev-1-plus_a4v1.json",
+      "size": 1411896,
+      "sha256": "cd041610d6091585fe026caf5df0c0bd1e20689ae89096d5eec8cf59c4753a91"
+    },
+    {
+      "path": "vgg-a4v1/vggsound-p5_dev-1-plus_a4v1.log",
+      "size": 3017,
+      "sha256": "4b4d2e39da1168af2fe33daae1b49ea663d0b0a19fb9e31ab55dae2656fd7b6a"
+    },
+    {
+      "path": "vgg-a4v1-driver.log",
+      "size": 1188,
+      "sha256": "db70376fdcd9b32638e03d44ff81d9681cfc10008569f03e7b8c4996a5020bbc"
+    },
+    {
+      "path": "vgg-driver.log",
+      "size": 2417,
+      "sha256": "3076e3bf9eb842611d9f2ebb1e95badc0d560ee559a69daf7ac26a43ec749ee8"
+    },
+    {
+      "path": "vgg-size-driver.log",
+      "size": 1635,
+      "sha256": "1b3adda7ee9912eb9c9d452465242c174e52f67bf1b6dfddd187a1b160c71ce2"
+    },
+    {
+      "path": "vgg-size-threshold/README.md",
+      "size": 1171,
+      "sha256": "e7c231d261741109231753c7611324e874e320a07b1cd27a5a30b4f1ee30974f"
+    },
+    {
+      "path": "vgg-size-threshold/analysis.json",
+      "size": 14278,
+      "sha256": "84d6d5e641115b0b468c06b3db344352fca2dbd52b709acf3b60d6dfe5c1a6b5"
+    },
+    {
+      "path": "vgg-size-threshold/code/P5_SIZE_THRESHOLD_SUPPLEMENT.md",
+      "size": 1897,
+      "sha256": "f21a22e1b9bd4d9610412a7a24f64e553ce3c46ecf2c1d1cf6b582cd243e013f"
+    },
+    {
+      "path": "vgg-size-threshold/code/analyze_plus_size.py",
+      "size": 5354,
+      "sha256": "b83493bcde6ef694a300170a1dc2424b9b6374037b1ee393e9707054bb2c069c"
+    },
+    {
+      "path": "vgg-size-threshold/code/diagnose_plus_thresholds.py",
+      "size": 4856,
+      "sha256": "6b4ea53e6d3ace24c7275d2ef9e226415a6013eb880a80bb8dd441fa09ec102d"
+    },
+    {
+      "path": "vgg-size-threshold/code/evaluate_plus_size.py",
+      "size": 2503,
+      "sha256": "44c344746dc01892e7644352484a3008e0b6f006e9129332446d961afefea74e"
+    },
+    {
+      "path": "vgg-size-threshold/code/run_plus_size.py",
+      "size": 5389,
+      "sha256": "107dcaa2eb1e9f3acebd8d269a71fcf219eb32843d71762c39120d7e6618ba8e"
+    },
+    {
+      "path": "vgg-size-threshold/exit-code",
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "vgg-size-threshold/protocol.json",
+      "size": 1155,
+      "sha256": "5c5582577c82b7e77d83a82e74242f4112a6e9a003ac4b4187cba5b29f88a8ca"
+    },
+    {
+      "path": "vgg-size-threshold/selection.json",
+      "size": 441,
+      "sha256": "becae6c02ddd8e5d51760056e78d9dde424783134c49cbfca851e0e76842ec90"
+    },
+    {
+      "path": "vgg-size-threshold/status.json",
+      "size": 1357,
+      "sha256": "26efa99e59a0bf13e0bb96a5ab91eb222dd828d6966195e095573e26a17f628e"
+    },
+    {
+      "path": "vgg-size-threshold/thresholds-vggsound.json",
+      "size": 72781,
+      "sha256": "6d795ec6c196452112c7731ee9cd7a4520e4ea1dd7f4bd7ee5046f4728e88274"
+    },
+    {
+      "path": "vgg-size-threshold/vggsound-p5_confirm-1-size_plus.json",
+      "size": 1464807,
+      "sha256": "8dd15a2890e6a38823ee21cdd7c13e0bb0889f5e79b24c11b64c6f9f9f18b2d4"
+    },
+    {
+      "path": "vgg-size-threshold/vggsound-p5_confirm-1-size_plus.log",
+      "size": 3024,
+      "sha256": "898e40a1b4f77c059a632d8ea222431e3b3a07c9d2e497a4fd1ccbe82076105c"
+    },
+    {
+      "path": "vgg-size-threshold/vggsound-p5_dev-1-size_lr4.json",
+      "size": 1419224,
+      "sha256": "3b81973af309e784ebe70512ce8429e9d987df5a6182cb2f438dbb6c6c9a7d29"
+    },
+    {
+      "path": "vgg-size-threshold/vggsound-p5_dev-1-size_lr4.log",
+      "size": 3020,
+      "sha256": "99f65d47dabf3b4c69c36b97d1e3f91bfc79f46bdc87763aae51213a26b215a5"
+    },
+    {
+      "path": "vgg-size-threshold/vggsound-p5_dev-1-size_plus.json",
+      "size": 1465631,
+      "sha256": "cc78f2f090058f56986c9c24b866e6f5880d179f56ec6b221478ce9556b9d47b"
+    },
+    {
+      "path": "vgg-size-threshold/vggsound-p5_dev-1-size_plus.log",
+      "size": 3007,
+      "sha256": "f0981da3aced77a071e6b0742d89e2f1c0f1b902ae851fc63a67a910b076dcdf"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-baseline.json",
+      "size": 1129533,
+      "sha256": "6f72391c579f989a0471a544bed15a688793fb41092373581b46515683fc870d"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-baseline.log",
+      "size": 3032,
+      "sha256": "9bd962d4449720438612871f222283e2ccaa782374a01f54580f02b1984394d2"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-dual_lr4.json",
+      "size": 1351201,
+      "sha256": "9a2fa503438911d173517449d8d7ee789a3b59ec54f1ddcbf1c2437187c0f371"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-dual_lr4.log",
+      "size": 3025,
+      "sha256": "1621c3bd778584640dd29c27f0b3433d3a9f405fb115c5e81cc030a226ceec36"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-fallback_lr4.json",
+      "size": 1366336,
+      "sha256": "00f48cc1b919a19e42ff8f7d13463a7fd2a92fd42653206ce735cbfe5075997e"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-fallback_lr4.log",
+      "size": 3020,
+      "sha256": "2a3338e7f9837ba03d43e082b5cd9124f5648c40661959ab8fa9c36800e8f4f8"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-fallback_modality_lr.json",
+      "size": 1366568,
+      "sha256": "753e36ef68963e070f6574d4ccfc6c42e3634a3985e5b5150fd9bd9fc930f17f"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-fallback_modality_lr.log",
+      "size": 3020,
+      "sha256": "898604c398c9e1d57ded2afb765b273ff3b66e1c67f06acb9087ed6e986c37fd"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-ln4_p3_modality_lr.json",
+      "size": 1349492,
+      "sha256": "b2727505b54d294ab4e32ce05225e7d96fdfe23254fc405e3d51727bd29de909"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-ln4_p3_modality_lr.log",
+      "size": 3021,
+      "sha256": "02774ceab943778d74fb91b2134a907f302e051cc833afc2339f4002f950f437"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-plastic_lr4.json",
+      "size": 1331625,
+      "sha256": "8d5b43fb4fa98bea7509d24b62184e95fe479fefd929ffbdca310ab865093829"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-plastic_lr4.log",
+      "size": 3026,
+      "sha256": "6ac051230f68f78cc66ef5adac0ec32ebc4963e77a17875279b55235565a65ad"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-plus.json",
+      "size": 1411456,
+      "sha256": "8682db9909dd6e97d8fb3c780ddc613c16ff098f19b06e6bc8f99ee23a5feeb0"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-plus.log",
+      "size": 3009,
+      "sha256": "f52d3f8535b55a510809f7fad8ab5eff79d375cfdee6d110731cd35d31b59276"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-pta.json",
+      "size": 1107753,
+      "sha256": "e1a8cd30d3b030533d24000499f241cba060dea92e1e83bd150439398949b9a1"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-pta.log",
+      "size": 3043,
+      "sha256": "4e3e67560a9c951f8034b1dfd29f6d03e034b2c7050152e4a42eaf4e513c4f17"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-source.json",
+      "size": 1073435,
+      "sha256": "343aa0ce96a4f7c016ba4988cfa185221b96ec29ed6e62824ddbe7e083be4714"
+    },
+    {
+      "path": "vggsound-p5_confirm-1-source.log",
+      "size": 2968,
+      "sha256": "534728bf14adcbbb9ede7fd6fc8ead337a82c9a1266322e24c84fd1f2e746300"
+    },
+    {
+      "path": "vggsound-p5_dev-1-baseline.json",
+      "size": 1130423,
+      "sha256": "9d7ede60cd7e07ba3eba7d8db600d435da6ad839c91a9435c0bf3fcbc6cec670"
+    },
+    {
+      "path": "vggsound-p5_dev-1-baseline.log",
+      "size": 3031,
+      "sha256": "73a2745f6d8e51b6c8d9467b5d2fedab700a2a06e3dd7f5c4ee278f17329d00a"
+    },
+    {
+      "path": "vggsound-p5_dev-1-dual_lr4.json",
+      "size": 1351888,
+      "sha256": "2fa836f7046c1d68b0394cf9e22629f749e37204c7857f13c2ca8c418019b93a"
+    },
+    {
+      "path": "vggsound-p5_dev-1-dual_lr4.log",
+      "size": 3019,
+      "sha256": "1f8b32f378762ed2e6a6ad9b6d9276ec7e8def7df57bbf7ecbcf88c7e6775145"
+    },
+    {
+      "path": "vggsound-p5_dev-1-fallback_lr4.json",
+      "size": 1367196,
+      "sha256": "2e1059f581271f2fb2ee3002fc5086e4a3977fd98277d76aa62101c406ef0ff0"
+    },
+    {
+      "path": "vggsound-p5_dev-1-fallback_lr4.log",
+      "size": 3013,
+      "sha256": "1dd1d275b54df64c14ce9543c6adc9e2a2205f2cf3697c983a8287d5a943666c"
+    },
+    {
+      "path": "vggsound-p5_dev-1-fallback_modality_lr.json",
+      "size": 1367465,
+      "sha256": "07e7b386aad0fb32b836d9d288c38be00cc7e15c3916d4ed588e0bfcc703ba44"
+    },
+    {
+      "path": "vggsound-p5_dev-1-fallback_modality_lr.log",
+      "size": 3022,
+      "sha256": "454c9c743a4d4e18f82a09accb7e3cde7f5dc52722dce81e5a0085c4b1a7b86f"
+    },
+    {
+      "path": "vggsound-p5_dev-1-fallback_soft_entropy_lr4.json",
+      "size": 1369071,
+      "sha256": "ce8b4e1c390fc0add8c61bcc9f6717a6605c0856c6d413f6d94cf5f4b920b35c"
+    },
+    {
+      "path": "vggsound-p5_dev-1-fallback_soft_entropy_lr4.log",
+      "size": 3022,
+      "sha256": "79e2cc58159f078a5f91a560cde97197d43508e1521d6cd1606301bcfb5249bd"
+    },
+    {
+      "path": "vggsound-p5_dev-1-fallback_soft_legacy_lr4.json",
+      "size": 1369370,
+      "sha256": "9e81541bf73ddb3556a7b67b6cc17d6f4ed6d460b4cf3a2e2edb220be8b0ba89"
+    },
+    {
+      "path": "vggsound-p5_dev-1-fallback_soft_legacy_lr4.log",
+      "size": 3022,
+      "sha256": "735fe128473a49bdbd49808de32a2934dd3f2e4b55238be4023a7c816a0db625"
+    },
+    {
+      "path": "vggsound-p5_dev-1-ln4_p3_modality_lr.json",
+      "size": 1351010,
+      "sha256": "ace9ccaf7ad8212db565e771fcbe852d74837d2b55d32e019d21be7c85ed211b"
+    },
+    {
+      "path": "vggsound-p5_dev-1-ln4_p3_modality_lr.log",
+      "size": 3017,
+      "sha256": "a0b9ec69cea6a562563ff83e9ae3e3ad91cff6f57d57d99ec7c8f0d137e54a3b"
+    },
+    {
+      "path": "vggsound-p5_dev-1-plastic_lr4.json",
+      "size": 1332348,
+      "sha256": "f220e70b246437ed0f57c0bd96a6f8ce6811ba37592dd7527d50bdde153e5700"
+    },
+    {
+      "path": "vggsound-p5_dev-1-plastic_lr4.log",
+      "size": 3021,
+      "sha256": "b2fb7d871cb5c3cb82a40fe4e7223d976073e73ac610fd898b1704c20d5cbcd1"
+    },
+    {
+      "path": "vggsound-p5_dev-1-plus.json",
+      "size": 1411950,
+      "sha256": "d02ccd4260cadae16dd9e971d3fdf36173690f66af9292580aba6f60c8350306"
+    },
+    {
+      "path": "vggsound-p5_dev-1-plus.log",
+      "size": 3019,
+      "sha256": "4040c348de51b7592b322a0259d1f9e397bea7ebe136c1b42f52671887bf08c0"
+    },
+    {
+      "path": "vggsound-p5_dev-1-plus_entropy.json",
+      "size": 1413614,
+      "sha256": "207a9b5444059fb1171fcf20d35a31601c7648f05ebe1f26736da5005023b70d"
+    },
+    {
+      "path": "vggsound-p5_dev-1-plus_entropy.log",
+      "size": 3012,
+      "sha256": "9ca52ef4ca32a4fa13b1f01811e81b1450d7b0748e9a6cffb491140db84308b1"
+    },
+    {
+      "path": "vggsound-p5_dev-1-pta.json",
+      "size": 1108376,
+      "sha256": "a9ef2fd9aa97e5cb1a764a95af01a6c1485ce59796732801a026ce2386a5c717"
+    },
+    {
+      "path": "vggsound-p5_dev-1-pta.log",
+      "size": 3055,
+      "sha256": "943723bc68621926cfb0a99c820ca1919bb3a5cebd455882aa3de3153790b636"
+    },
+    {
+      "path": "vggsound-p5_dev-1-source.json",
+      "size": 1074008,
+      "sha256": "aec2e4fe62a5f8617f7954d8fa95ed8a9fda58680cb47bb928676dd58942ca39"
+    },
+    {
+      "path": "vggsound-p5_dev-1-source.log",
+      "size": 2971,
+      "sha256": "962ad40fb49fbbece19e6d6a3d49fb38339e939721488fbb52a2428c55a52b9c"
+    }
+  ],
+  "omissions": "Process handles, compiled binaries, datasets and model weights.",
+  "generated_media_files": 23298
+}

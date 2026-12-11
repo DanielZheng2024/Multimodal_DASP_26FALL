@@ -1,0 +1,5 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-06 17:36:01,388 load cav-mae finetuned weights from ckpt/cav-mae-ft-vgg.pth
+2026-12-06 17:36:01,388 missing keys: [], unexpected keys: []
+THRESHOLDS {"64": {"audio": 0.2969416260719299, "video": 0.30899577140808104}, "32": {"audio": 0.2969416260719299, "video": 0.30899577140808104}}

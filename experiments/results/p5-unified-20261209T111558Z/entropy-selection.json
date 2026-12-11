@@ -1,0 +1,20 @@
+{
+  "ks50": {
+    "gains": {
+      "dual": -0.0015618027666221557,
+      "audio": 0.0,
+      "video": 0.0
+    },
+    "clean_parity": true,
+    "include_plus_entropy": false
+  },
+  "vggsound": {
+    "gains": {
+      "dual": 0.00044947860481839297,
+      "audio": 0.0,
+      "video": 0.0
+    },
+    "clean_parity": true,
+    "include_plus_entropy": false
+  }
+}

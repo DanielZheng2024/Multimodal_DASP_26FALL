@@ -1,27 +1,26 @@
 # Project State — Multimodal_DASP_26FALL
 
-更新：2026-12-07（Asia/Shanghai）。用户授权将有效方案push到main、全部尝试按 `exp_具体内容` 归档，并记录代码修改及最终结果。
+更新：2026-12-11（Asia/Shanghai）。用户授权推送相关代码，并将最强实验分支及最终方法合并到main。来源为已推送的 `exp_dual_continual`（`3dc72adb2991b04f91f0a60f9a093457588b15c5`）；roadmap原文及快照继续留在本地并由gitignore排除。
 
-## 主线成果
+## 主线最终方法
 
-- `dual_lr4`：四状态双侧可塑适应。KS50六个非对角双损36.137%，相对LR×4 +3.015pp [2.278,3.777]；VGGSound九组双损16.217%，+1.393pp [0.926,1.861]。
-- `ln4_p3_modality_lr`：后4层路由侧LN，首步无标签位移3%，external音频1e-4/视觉4e-4。KS50六单损三种子68.264%，相对LR×4 +0.517pp，匹配LR无LN对照67.847%，额外+0.418pp [0.209,0.621]。
-- 冻结算法与评测代码、公共运行入口、必要对照、原始预测、阈值、协议及SHA归档已整理到本分支。原版DASP默认算法和配置保持原值。
+- 公共入口：`python experiments/run_validated.py --recipe final --dataset ks50|vggsound`。默认severity5、seeds1/2/3；支持已登记的severity3/4（默认seed1），复用冻结实现和输入指纹。
+- `state_plus`：源特征四状态路由与相对冗余回退；双损同时更新两侧external与后4层LN，各侧LN首步特征位移独立校准3%；双损冻结internal、关闭KL。
+- KS50 external音频/视觉1e-4/4e-4，与P5 plus相同。VGG仅both态4e-4/1e-4，其他状态1e-4/1e-4；B64使用满批干净标定阈值，20样本尾批使用原阈值。
+- 主线保留旧dual/LN入口、原版DASP默认参数及上游历史。VGG同时暴露 `size_plus` 和 `state_no_ln` 匹配对照，完整探索记录随分支合并保留。
 
-结果和代码映射见[VALIDATED_RESULTS](docs/VALIDATED_RESULTS.md)，各实验分支与改名见[BRANCHES](docs/BRANCHES.md)。完整三轮过程位于 `exp_dual_continual` 的项目状态和报告，前两轮及Token另有专门分支。
+## 最终结果与限制
 
-## 证据与适用范围
+37/37项已完成：592条件、848,832计分实例。severity5三种子九双损，KS50 **39.282%**（旧双侧36.433%，+2.849pp，95%视频配对区间[2.433,3.258]）；VGG **17.053%**（16.226%，+0.827pp，[0.530,1.133]）。六单损分别68.259%与46.000%。severity3/4各seed1的双损均有提升。
 
-第三轮69项正式评测、860条件、822,216条计分实例已完成。最终审计核对13,151批、10,769次计划更新、46次LN校准、156次重置、46个输入指纹及6,972条历史参考预测。原始封存328文件，tar SHA `cf66321a8dac0df56847c87d5dded45405dc436afe26cd084ba49cc127550c35`；主线发布子集与完整实验分支通过各自清单解释所有省略项。
+当前组合拥有本轮最高双损确认均值。VGG相对size_plus额外+0.357pp的区间[-0.012,0.731]跨0，单损小降0.045pp；状态切换也没有相对固定音频LR4的确认比较。KS50配置未增加新的状态LR贡献。确认视频与强度扩展有历史暴露，区间条件于观察到的适应流。mixed_domains和B8/16尚未执行。
 
-KS50三组双损开发未通过+1pp晋级门槛，固定方案的六组非对角补充另行登记，收益集中于带雾化组合。既有KS50留出此前已用于探索。VGG为309类每类4开发+4互斥确认视频，开发/确认各1,236；LN迁移整体区间跨0。统计区间条件于已观察的在线适应轨迹。
+详细数值、负收益与代码说明见[当前主线结果](docs/VALIDATED_RESULTS.md)、[最终报告](experiments/STATE_FINDINGS_20261210.md)、[P5报告](experiments/P5_FINDINGS_20261209.md)。旧主线第三轮结果见[历史报告](docs/PHASE3_RESULTS_20261207.md)。
 
-连续流检测重置在KS50未胜过周期对照，VGG相对LR×4 -0.420pp。Token、队列、集合监督、回放等未达到既定晋级标准，完整尝试保留在实验分支。
+## 合并与证据
 
-VGG所有适应方法统一AMP初始scale4096；原65536溢出、失败检查及恢复日志留在完整归档。测量使用冻结实现；本次发布进行源码一致性、原始文件SHA、计数/均值和命令矩阵检查，新公共调度入口尚未整套GPU重跑。校验结果见[publication-validation](docs/publication-validation-20261207.json)。
+本次只在本地CPU检查代码、结果和新公共入口，没有新的GPU实验。算法与冻结源码保持一致；公开final矩阵对应原31项确认/扩展，不重复开发筛选。验证脚本核对P5/状态步长发布文件SHA、37项原始预测/计数、冻结运行源码、命令矩阵、调度适配器及输出目录保护。新入口未整套GPU重跑，外部媒体缓存未重新哈希。
 
-## 后续
+主线原第三轮发布清单和校验记录保留原名；实验分支同名清单另存为 `docs/publication-20261207-experiments.json` 和 `docs/publication-validation-20261207-experiments.json`。P5与状态步长清单保持原字节。最新离线检查见[publication-validation-20261211.json](docs/publication-validation-20261211.json)。
 
-保留当前固定配置，若继续实验另立协议与新结果目录。双侧+LN组合、LN连续流、mixed_domains及B8/16尚未执行。新的确认数据优先于继续在已有确认结果上调参。
-
-本分支继承用户仓库 `project/main`，保留上游 `he4cs/DASP` 历史。发布目标为 `DanielZheng2024/Multimodal_DASP_26FALL`；所有数据媒体、检查点和凭据留在本地/服务器。
+后续若继续实验，使用新目录及独立协议；优先新的确认数据。唯一发布目标为 `project`（DanielZheng2024/Multimodal_DASP_26FALL），保留 `he4cs/DASP` 归属。原始用户工作区和未跟踪文件未改动。

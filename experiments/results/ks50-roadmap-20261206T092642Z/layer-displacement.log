@@ -1,0 +1,10 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-06 09:43:27,138 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 09:43:27,139 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 09:43:27,236 #Trainable/total parameters: 1,302,528/165,818,162, Ratio: 0.786% 
+DISPLACEMENT {"variant": "ln4_lr4", "predictions_match": true}
+2026-12-06 09:44:02,179 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-06 09:44:02,179 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-06 09:44:02,205 #Trainable/total parameters: 1,304,064/165,819,698, Ratio: 0.786% 
+DISPLACEMENT {"variant": "ln4_bias_lr4", "predictions_match": true}

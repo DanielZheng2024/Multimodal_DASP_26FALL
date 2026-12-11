@@ -1,0 +1,9 @@
+2026-11-30T07:05:08Z	START	dev seed=1
+2026-11-30T07:07:14Z	DONE	dev seed=1 elapsed=126s
+2026-11-30T07:07:14Z	START	holdout seed=1
+2026-11-30T07:09:33Z	DONE	holdout seed=1 elapsed=139s
+2026-11-30T07:09:33Z	START	holdout seed=2
+2026-11-30T07:11:51Z	DONE	holdout seed=2 elapsed=138s
+2026-11-30T07:11:51Z	START	holdout seed=3
+2026-11-30T07:14:10Z	DONE	holdout seed=3 elapsed=139s
+2026-11-30T07:14:10Z	DONE	all

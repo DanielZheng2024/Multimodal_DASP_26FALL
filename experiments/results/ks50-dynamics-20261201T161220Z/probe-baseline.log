@@ -1,0 +1,12 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-01 16:12:26,554 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-01 16:12:26,555 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-01 16:12:26,642 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+{"variant": "baseline", "condition": "video_gaussian", "mismatches": 0, "correct": 235}
+{"variant": "baseline", "condition": "audio_gaussian", "mismatches": 0, "correct": 375}
+{"variant": "baseline", "condition": "video_glass", "mismatches": 0, "correct": 320}
+{"variant": "baseline", "condition": "audio_traffic", "mismatches": 0, "correct": 350}
+{"variant": "baseline", "condition": "video_fog", "mismatches": 0, "correct": 287}
+{"variant": "baseline", "condition": "audio_rain", "mismatches": 0, "correct": 370}
+{"variant": "baseline", "condition": "clean", "mismatches": 0, "correct": 408}

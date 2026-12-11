@@ -1,71 +1,78 @@
-# 有效方案、代码修改与最终结果
+# 最终方法、主线入口与实验结果
 
-2026-12-07 发布。`main` 收录双模态受损的固定双侧适应与 KS50 单损的校准 LN；完整探索见[分支索引](BRANCHES.md)。原始实验为 `ks50-dual-continual-20261206T123608Z`，在发布前完成，全部第三轮共69项、860条件、822,216条计分实例。
+2026-12-11：按用户要求，将 `exp_dual_continual` 的最终代码、实验结果与历史合并到main。公共 `final` 配置使用冻结的 `state_plus`，并暴露同轮对照。37项评测已在2026-12-10完成，本次合并只做CPU离线检查。
 
 ## 最终结果
 
-准确率单位为%，增益为百分点（pp）。各行使用相同输入、流顺序与数值策略的对照。
+severity5、seeds1/2/3、每条件重置、batch64、先预测后更新。九双损和六单损分别取均值，准确率为%，增益为百分点。KS50每条件1,968视频，VGGSound每条件1,236视频。
 
-| 方法与场景 | 原版DASP | Plastic LR×4 | 发布方案 | 相对LR×4及95%视频配对区间 |
-| --- | ---: | ---: | ---: | --- |
-| 双侧适应，KS50六个非对角双损，1,968视频/条件、seed1 | 32.021 | 33.122 | **36.137** | **+3.015** [2.278, 3.777] |
-| 双侧适应，VGGSound九组双损，1,236视频/条件、seed1 | 13.619 | 14.824 | **16.217** | **+1.393** [0.926, 1.861] |
-| 校准LN，KS50六单损，1,968视频/条件、三种子均值 | 67.197 | 67.748 | **68.264** | **+0.517** [0.243, 0.796] |
+| 数据集 | 方法 | 九双损 | 六单损 |
+| --- | --- | ---: | ---: |
+| KS50 | 旧双侧 dual_lr4 | 36.433 | 67.742 |
+| KS50 | **state_plus** | **39.282** | **68.259** |
+| VGGSound | 原版DASP | 13.442 | 45.811 |
+| VGGSound | 旧双侧 dual_lr4 | 16.226 | 45.874 |
+| VGGSound | size_plus | 16.697 | 46.045 |
+| VGGSound | 匹配状态LR、无LN state_no_ln | 16.160 | 45.761 |
+| VGGSound | **state_plus** | **17.053** | 46.000 |
 
-LN的相同模态学习率、无LN对照为 **67.847%**；LN额外增益 **+0.418pp [0.209, 0.621]**，三个种子分别 +0.381/+0.508/+0.364pp。这一区分了模态学习率分配与LN更新的收益。
+相对同轮旧双侧，KS50双损 **+2.849pp [2.433,3.258]**、单损+0.517pp [0.231,0.799]；VGG双损 **+0.827pp [0.530,1.133]**、单损+0.126pp [-0.310,0.575]。VGG匹配状态学习率和阈值后，LN的额外双损贡献+0.893pp [0.611,1.181]。
 
-双侧方案的KS50六单损正确性与LR×4相同，VGG六单损均值相同；干净预测与对应Source逐条一致。KS50双损收益主要来自带雾化组合，两种雨声组合仍下降。三组对角开发中双侧33.333%、LR×4 33.534%，原+1pp晋级门槛未通过；六组非对角补充按另行登记的固定方案执行。开发和补充使用不同视频规模，分别报告。
+`state_plus` 是当前完整确认矩阵中双损均值最高的组合。相对 `size_plus`，VGG双损额外+0.357pp的区间[-0.012,0.731]跨0，六单损反而-0.045pp [-0.081,-0.009]；不能将组合收益解释为状态学习率的独立优势。KS50配置与P5 plus相同，本轮是多种子回归。KS50未新增三种子无LN对照，独立LN贡献参考[P5匹配消融](../experiments/P5_FINDINGS_20261209.md)。
 
-VGGSound的LN迁移为45.847%，相同模态LR对照45.725%，差值+0.121pp [-0.229, 0.458]；整体优势未确认。主线推荐范围为KS50单损。KS50既有留出在前期探索中已使用；VGG为每类4个开发与4个互斥确认视频，两组各1,236。区间按视频聚类，条件于已观察的在线适应轨迹。
+severity3/4各seed1，KS50九双损53.946→56.092、46.127→48.566；VGG27.544→29.459、21.530→23.157。VGG相对size_plus在这两种强度的额外增益区间同样跨0。存在单条件负收益与音频单损误判both；固定高音频LR没有本轮确认结果。详细区间、逐种子和负收益见[完整最终报告](../experiments/STATE_FINDINGS_20261210.md)。
 
-## 代码与配置
+确认视频此前已用于探索，severity3/4也做过路由诊断，不能称新盲测。95%区间按视频聚类、bootstrap5000次，将同一视频各条件/种子一起抽样，条件于已观察在线轨迹，未重新适应或做多重比较校正。mixed_domains与B8/16未执行。
 
-| 配置 | 实现和修改 | 实际学习率 |
+## 代码与固定配置
+
+| 部分 | 最终行为 | 实现 |
 | --- | --- | --- |
-| `dual_lr4` | [Phase3DASP](../experiments/dasp_phase3.py)：干净校准阈值识别clean/audio/video/both；双损同时更新两侧可塑末端，冻结稳定分支、关闭双损KL；单损保留相应单侧机制 | external音频/视觉4e-4，internal 1e-4 |
-| `ln4_p3_modality_lr` | [NextDASP](../experiments/dasp_next.py)及[RoadmapDASP](../experiments/dasp_roadmap.py)：更新路由受损侧后4层LN，按首次无标签特征位移3%校准步幅；冻结Source参照和前部特征 | external音频1e-4、视觉4e-4；internal 1e-4；LN基于1e-4按模态校准 |
-| `plastic_lr4` | 同一评测路径中的强对照，仅可塑末端LR×4 | external 4e-4，internal 1e-4 |
-| `plastic_modality_lr` | 相同音频/视觉末端LR、无LN更新，隔离LN增益 | external音频1e-4、视觉4e-4；internal 1e-4 |
+| 源特征路由 | 冻结源LN，绝对clean/audio/video/both象限；单侧绝对受损直接路由，clean象限仍保留原相对冗余回退 | [dasp_plus.py](../experiments/dasp_plus.py) |
+| 双损更新 | 同时更新两侧external与末4层LN；internal冻结、无KL；LN按侧首步无标签特征位移3%独立校准 | [dasp_plus.py](../experiments/dasp_plus.py)、[dasp_next.py](../experiments/dasp_next.py) |
+| KS50 | external音频1e-4、视觉4e-4，原阈值；与P5 plus一致 | [dasp_state.py](../experiments/dasp_state.py) |
+| VGGSound | both态external音频4e-4、视觉1e-4；其他状态恢复1e-4/1e-4；保留Adam状态和LN校准LR | [dasp_state.py](../experiments/dasp_state.py) |
+| VGG阈值 | B64只用19个完整干净批标定；20样本尾批沿用原阈值 | [dasp_state.py](../experiments/dasp_state.py) |
+| 计分 | 每条件从初始模型重置，先预测后更新；FP16，VGG初始scale4096、KS50为65536 | [evaluate_state.py](../experiments/evaluate_state.py)、[evaluate_phase3.py](../experiments/evaluate_phase3.py) |
 
-三个继承模块、数据模块、评测器及数值包装器均沿用实际GPU运行源码，发布仅规范化活动文本文件的LF换行。共享模块保留内部消融分支，公共入口只暴露上表有效方案及Source/DASP/PTA等必要对照。完整扫描控制器、恢复逻辑和其他尝试位于 `exp_` 分支。`ks50_single.py`、`ks50_adaptation.py`作为原数据划分、媒体检查和写入工具的依赖一并保留。
-
-原版 `methods/dasp.py` 和 `cfgs/*/dasp.yaml` 的默认算法与LR保持原设置。VGG适应方法统一使用原FP16 autocast、GradScaler初始scale4096；原65536溢出及修订证据保存在归档，KS50维持原值。评测严格检查先预测后更新、有限输出、实际更新次数与计划一致、按条件重置和干净旁路。
+原版 `methods/dasp.py` 与 `cfgs/*/dasp.yaml` 默认设置保持原值。算法和评测文件与已完成GPU实验的冻结快照一致，活动文本只允许LF/CRLF差异。主线新增调度层不改损失、学习率或阈值公式。
 
 ## 运行
 
-按[Baseline说明](BASELINE.md#环境与输入)准备Linux、Python3.12、PyTorch2.7.0+cu128及匹配torchvision/torchaudio、数据和权重。完整测量环境见[final-environment.json](../experiments/results/ks50-dual-continual-20261206T123608Z/final-environment.json)。使用相同数据清单、权重与受损媒体；现有损坏直接复用，缺失损坏通过冻结数据模块生成，新增图像在 `cache/phase3-media`。
-
-玻璃模糊的历史C内核以源码发布，在Linux本机编译：
+按[Baseline环境与输入](BASELINE.md#环境与输入)准备Linux、Python3.12、PyTorch2.7.0+cu128及匹配依赖、原数据清单与检查点。缺失损坏由冻结数据模块生成，已存在损坏复用；新增图像缓存位于 `cache/phase3-media`。运行入口检查源码、清单、噪声素材和检查点SHA，不需要私有roadmap文件。
 
 ```bash
+# 只列出最终确认矩阵：标准库即可，无GPU/数据，不创建输出目录。
+python experiments/run_validated.py --recipe final --dataset ks50 --dry-run
+python experiments/run_validated.py --recipe final --dataset vggsound --dry-run
+
+# 实际评测前在Linux编译历史玻璃模糊内核。
 gcc -O3 -shared -fPIC experiments/support/glass_kernel.c -o experiments/support/glass_kernel.so
+
+# 默认severity5，seeds1/2/3，包含同轮对照；输出目录必须全新。
+python experiments/run_validated.py --recipe final --dataset ks50 --run-dir logs/final-ks50
+python experiments/run_validated.py --recipe final --dataset vggsound --run-dir logs/final-vgg
+
+# 强度扩展默认seed1，VGG包含旧双侧、size_plus与state_plus。
+python experiments/run_validated.py --recipe final --dataset vggsound --severity 3 --run-dir logs/final-vgg-s3
 ```
 
-从仓库根目录运行：
+KS50的final矩阵为旧双侧和state_plus；VGG severity5还包括原版DASP、size_plus及匹配无LN。合计severity5为21项，severity3/4为10项，与已完成的31项确认/扩展一致；六项开发及晋级选择留在[原冻结协议](../experiments/STATE_PLAN_20261210.md)，公开入口不重新选型。`--seeds` 可指定其他流顺序，其结果属于新评测。
+
+每项独立进程，目录记录协议、输入SHA、日志及原始预测；`status.json` 的state为complete、各结果complete=true才表示完整结束。历史 `--recipe dual` 和 `--recipe ln` 继续可用，范围与旧成绩见[第三轮主线说明](PHASE3_RESULTS_20261207.md)。
+
+## 证据与本次验证
+
+- [37项完整结果与CPU总审计](../experiments/results/state-step-20261209T165551Z/analysis.json)、[逐条件表](../experiments/results/state-step-20261209T165551Z/results.csv)、[原执行状态](../experiments/results/state-step-20261209T165551Z/status.json)。
+- [状态步长发布清单](publication-20261210-state.json)、[P5发布清单](publication-20261210-p5.json)、[冻结运行输入](validated-state-runtime.json)。
+- [本次离线验证记录](publication-validation-20261211.json)、[历史主线发布清单](publication-20261207.json)、[合并实验分支第三轮完整清单](publication-20261207-experiments.json)。
 
 ```bash
-# 查看固定矩阵，无需PyTorch、数据或GPU，不创建输出目录。
-python experiments/run_validated.py --recipe dual --dataset ks50 --dry-run
-python experiments/run_validated.py --recipe ln --dataset ks50 --dry-run
-
-# 每项独立进程；每个目录必须全新。双损默认seed1，KS50 LN默认seeds1/2/3。
-python experiments/run_validated.py --recipe dual --dataset ks50 --run-dir logs/validated-dual-ks50
-python experiments/run_validated.py --recipe dual --dataset vggsound --run-dir logs/validated-dual-vgg
-python experiments/run_validated.py --recipe ln --dataset ks50 --run-dir logs/validated-ln-ks50
-
-# 固定LN跨任务核对（历史结果整体区间跨0）。
-python experiments/run_validated.py --recipe ln --dataset vggsound --run-dir logs/validated-ln-vgg
+python experiments/verify_final_publication.py
+python experiments/verify_publication.py
+python experiments/baseline/verify_results.py
 ```
 
-公共入口复用冻结阈值和划分，核对运行源码、数据清单、噪声素材和检查点指纹，记录本次命令、结果和代码SHA。支持 `--seeds` 指定新的流顺序；报告另行标明种子。结果中 `complete=true`，目录 `status.json` 为 `complete` 表示完整结束；失败保留日志及partial，新评测另用新目录。
+新检查核对P5/状态步长发布文件SHA、原37项预测与计数、68份运行源码/输入指纹、31项公开矩阵，以及用模型边界替身检查真实公共worker的调度行为。原GPU审计另覆盖13,600批、12,539次计划更新、437次LN校准和7,920批实际LR/阈值；其原始记录不改写。
 
-## 结果与发布校验
-
-- [逐条件汇总](../experiments/results/ks50-dual-continual-20261206T123608Z/results.csv)、[完整附加统计](../experiments/results/ks50-dual-continual-20261206T123608Z/additional-analysis.json)、[最终审计](../experiments/results/ks50-dual-continual-20261206T123608Z/final-audit.json)。
-- [KS50双损原始预测](../experiments/results/ks50-dual-continual-20261206T123608Z/pair-audit/)、[匹配LR对照](../experiments/results/ks50-dual-continual-20261206T123608Z/modality-control/)、[VGG LN迁移](../experiments/results/ks50-dual-continual-20261206T123608Z/vgg-ln-transfer/)。
-- [完整第三轮报告与所有尝试](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/exp_dual_continual/experiments/PHASE3_FINDINGS_20261207.md)。
-- [发布文件SHA及省略清单](publication-20261207.json)、[活动运行源码指纹](validated-runtime.json)、[发布检查记录](publication-validation-20261207.json)。
-
-主线归档为有清单的原始文件子集，保留所选结果、必要对照、协议与审计。原始归档manifest保持原字节，完整剩余文件位于 `exp_dual_continual`；省略项按发布清单解释。最终审计覆盖全部69项，10,769次实际更新与计划一致，46次LN校准、156次重置已核对。
-
-发布检查包括历史文件SHA、源码与冻结快照一致性、逐样本计数/均值和四组命令矩阵。测量所用模型、损失和评测器已有完整GPU执行记录；新公共调度入口在此次发布做了离线检查，尚未从该入口整套GPU重跑。
+本次未启动GPU或重新跑模型，新公共入口尚未整套GPU重跑；无卡收尾未重新读取外部媒体缓存。roadmap原文和快照已停止跟踪并被gitignore排除，历史提交未改写；发布清单解释原完整归档中的省略项，结果文件保持原字节。

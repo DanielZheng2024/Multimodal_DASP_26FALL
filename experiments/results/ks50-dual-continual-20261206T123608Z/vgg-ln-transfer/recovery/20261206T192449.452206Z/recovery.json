@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-12-06T19:24:49.452941+00:00",
+  "reason": "Common VGGSound AMP initial scale 4096 after reproduced overflow; frozen method, LR and selection unchanged.",
+  "interrupted_jobs": [],
+  "preserved_sha256": {
+    "protocol.json": "24a6cf0ba85157e58cb9540bb0f6247b521adf0cd8e989fdfeca4bc5e08c74f0"
+  },
+  "resumer_sha256": "c379f490aa40e45e46b8e211bb66bbec7ae11cc6d847952d7009334a4cf7dc54",
+  "prior_completed_job_seconds": 0
+}

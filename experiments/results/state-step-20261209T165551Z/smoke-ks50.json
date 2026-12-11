@@ -1,0 +1,1061 @@
+{
+  "complete": true,
+  "records": {
+    "size_plus": {
+      "clean": [
+        {
+          "r_audio": 0.255036324262619,
+          "r_video": 0.2724408805370331,
+          "quadrant": "clean",
+          "gate": null,
+          "routed": false,
+          "batch_index": 0,
+          "relative_fallback": false,
+          "loss": -3.0777111053466797,
+          "entropy": 1.1533554792404175,
+          "diversity": -3.654388904571533,
+          "kl": 0.0,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "optimizer_steps": 0,
+          "updated": false,
+          "total_optimizer_steps": 0,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 0,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 0,
+          "cache_MiB": 0.0,
+          "calibration_scales": {}
+        },
+        {
+          "r_audio": 0.2252417504787445,
+          "r_video": 0.2301207333803177,
+          "quadrant": "clean",
+          "gate": null,
+          "routed": false,
+          "batch_index": 1,
+          "relative_fallback": false,
+          "loss": -3.0230908393859863,
+          "entropy": 1.3765922784805298,
+          "diversity": -3.7113869190216064,
+          "kl": 0.0,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "optimizer_steps": 0,
+          "updated": false,
+          "total_optimizer_steps": 0,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 0,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 1,
+          "cache_MiB": 0.0,
+          "calibration_scales": {}
+        }
+      ],
+      "audio_gaussian_noise": [
+        {
+          "r_audio": 0.6168141961097717,
+          "r_video": 0.2585814595222473,
+          "quadrant": "audio",
+          "gate": "a",
+          "routed": true,
+          "batch_index": 0,
+          "relative_fallback": false,
+          "loss": -2.865816354751587,
+          "entropy": 1.7146226167678833,
+          "diversity": -3.723127603530884,
+          "kl": 8.375877769140061e-10,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_a": 0.13169512049644358,
+            "external_adapter_a": 1.8297893414386144,
+            "internal_adapter_v": 0.17282484138976192
+          },
+          "calibration": {
+            "target": 0.03,
+            "initial_relative_step": 0.001213128326058436,
+            "actual_relative_step": 0.029700968269676272,
+            "scale": 26.0,
+            "lr": 0.0026000000000000003,
+            "evaluations": 10,
+            "arrival": 0
+          },
+          "calibration_by_side": {
+            "a": {
+              "target": 0.03,
+              "initial_relative_step": 0.001213128326058436,
+              "actual_relative_step": 0.029700968269676272,
+              "scale": 26.0,
+              "lr": 0.0026000000000000003,
+              "evaluations": 10,
+              "arrival": 0
+            }
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 1,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 0,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "a": 26.0
+          }
+        },
+        {
+          "r_audio": 0.5795421004295349,
+          "r_video": 0.22879095375537872,
+          "quadrant": "audio",
+          "gate": "a",
+          "routed": true,
+          "batch_index": 1,
+          "relative_fallback": false,
+          "loss": -2.7745330333709717,
+          "entropy": 1.9741088151931763,
+          "diversity": -3.7615914344787598,
+          "kl": 4.064440872753039e-06,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_a": 0.1259984750042939,
+            "external_adapter_a": 1.91530123739219,
+            "internal_adapter_v": 0.1931095520321667
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 2,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 1,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "a": 26.0
+          }
+        }
+      ],
+      "video_glass_blur": [
+        {
+          "r_audio": 0.2808142304420471,
+          "r_video": 0.4917736351490021,
+          "quadrant": "video",
+          "gate": "v",
+          "routed": true,
+          "batch_index": 0,
+          "relative_fallback": false,
+          "loss": -2.7404863834381104,
+          "entropy": 1.819779872894287,
+          "diversity": -3.650376319885254,
+          "kl": 2.3610482458025217e-09,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_v": 0.2798220815433506,
+            "external_adapter_v": 1.4520605967569167,
+            "internal_adapter_a": 0.19646004209520312
+          },
+          "calibration": {
+            "target": 0.03,
+            "initial_relative_step": 0.0012797619440375555,
+            "actual_relative_step": 0.028961475074127996,
+            "scale": 24.0,
+            "lr": 0.0024000000000000002,
+            "evaluations": 8,
+            "arrival": 0
+          },
+          "calibration_by_side": {
+            "v": {
+              "target": 0.03,
+              "initial_relative_step": 0.0012797619440375555,
+              "actual_relative_step": 0.028961475074127996,
+              "scale": 24.0,
+              "lr": 0.0024000000000000002,
+              "evaluations": 8,
+              "arrival": 0
+            }
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 1,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 0,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "v": 24.0
+          }
+        },
+        {
+          "r_audio": 0.23254291713237762,
+          "r_video": 0.4576584994792938,
+          "quadrant": "video",
+          "gate": "v",
+          "routed": true,
+          "batch_index": 1,
+          "relative_fallback": false,
+          "loss": -2.7592263221740723,
+          "entropy": 1.8046729564666748,
+          "diversity": -3.6615676879882812,
+          "kl": 4.68980215373449e-06,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_v": 0.24981956570211017,
+            "external_adapter_v": 1.3870695288351178,
+            "internal_adapter_a": 0.1799514592152277
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 2,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 1,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "v": 24.0
+          }
+        }
+      ],
+      "dual_gaussian_noise_gaussian_noise": [
+        {
+          "r_audio": 0.49079978466033936,
+          "r_video": 0.7447069883346558,
+          "quadrant": "both",
+          "gate": "both",
+          "routed": true,
+          "batch_index": 0,
+          "relative_fallback": false,
+          "loss": -1.8974378108978271,
+          "entropy": 2.809542179107666,
+          "diversity": -3.30220890045166,
+          "kl": 0.0,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_a": 0.3203654353628966,
+            "ln_v": 0.20116432517777813,
+            "external_adapter_a": 2.458222747729264,
+            "external_adapter_v": 1.7798943966174936
+          },
+          "calibration": {
+            "target": 0.03,
+            "initial_relative_step": 0.0010366192120052288,
+            "actual_relative_step": 0.03147658000621176,
+            "scale": 32.0,
+            "lr": 0.0032,
+            "evaluations": 7,
+            "arrival": 0
+          },
+          "calibration_by_side": {
+            "a": {
+              "target": 0.03,
+              "initial_relative_step": 0.0015217996536125717,
+              "actual_relative_step": 0.02930637095885611,
+              "scale": 20.0,
+              "lr": 0.002,
+              "evaluations": 9,
+              "arrival": 0
+            },
+            "v": {
+              "target": 0.03,
+              "initial_relative_step": 0.0010366192120052288,
+              "actual_relative_step": 0.03147658000621176,
+              "scale": 32.0,
+              "lr": 0.0032,
+              "evaluations": 7,
+              "arrival": 0
+            }
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 1,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 0,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "a": 20.0,
+            "v": 32.0
+          }
+        },
+        {
+          "r_audio": 0.49436938762664795,
+          "r_video": 0.7962603569030762,
+          "quadrant": "both",
+          "gate": "both",
+          "routed": true,
+          "batch_index": 1,
+          "relative_fallback": false,
+          "loss": -2.087728500366211,
+          "entropy": 3.1422414779663086,
+          "diversity": -3.6588492393493652,
+          "kl": 0.0,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_a": 0.14534470217539128,
+            "ln_v": 0.13831217949108446,
+            "external_adapter_a": 1.1638212017891265,
+            "external_adapter_v": 0.8380296854073621
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 2,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 1,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "a": 20.0,
+            "v": 32.0
+          }
+        }
+      ]
+    },
+    "state_plus": {
+      "clean": [
+        {
+          "r_audio": 0.255036324262619,
+          "r_video": 0.2724408805370331,
+          "quadrant": "clean",
+          "gate": null,
+          "routed": false,
+          "batch_index": 0,
+          "relative_fallback": false,
+          "loss": -3.0777111053466797,
+          "entropy": 1.1533554792404175,
+          "diversity": -3.654388904571533,
+          "kl": 0.0,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "optimizer_steps": 0,
+          "updated": false,
+          "total_optimizer_steps": 0,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 0,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 0,
+          "cache_MiB": 0.0,
+          "calibration_scales": {}
+        },
+        {
+          "r_audio": 0.2252417504787445,
+          "r_video": 0.2301207333803177,
+          "quadrant": "clean",
+          "gate": null,
+          "routed": false,
+          "batch_index": 1,
+          "relative_fallback": false,
+          "loss": -3.0230908393859863,
+          "entropy": 1.3765922784805298,
+          "diversity": -3.7113869190216064,
+          "kl": 0.0,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "optimizer_steps": 0,
+          "updated": false,
+          "total_optimizer_steps": 0,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 0,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 1,
+          "cache_MiB": 0.0,
+          "calibration_scales": {}
+        }
+      ],
+      "audio_gaussian_noise": [
+        {
+          "r_audio": 0.6168141961097717,
+          "r_video": 0.2585814595222473,
+          "quadrant": "audio",
+          "gate": "a",
+          "routed": true,
+          "batch_index": 0,
+          "relative_fallback": false,
+          "loss": -2.865816354751587,
+          "entropy": 1.7146226167678833,
+          "diversity": -3.723127603530884,
+          "kl": 8.375877769140061e-10,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_a": 0.13169461563470025,
+            "external_adapter_a": 1.829789406587801,
+            "internal_adapter_v": 0.1728248521674087
+          },
+          "calibration": {
+            "target": 0.03,
+            "initial_relative_step": 0.0012140553055166032,
+            "actual_relative_step": 0.029702140260431744,
+            "scale": 26.0,
+            "lr": 0.0026000000000000003,
+            "evaluations": 10,
+            "arrival": 0
+          },
+          "calibration_by_side": {
+            "a": {
+              "target": 0.03,
+              "initial_relative_step": 0.0012140553055166032,
+              "actual_relative_step": 0.029702140260431744,
+              "scale": 26.0,
+              "lr": 0.0026000000000000003,
+              "evaluations": 10,
+              "arrival": 0
+            }
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 1,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 0,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "a": 26.0
+          }
+        },
+        {
+          "r_audio": 0.5795421004295349,
+          "r_video": 0.22879095375537872,
+          "quadrant": "audio",
+          "gate": "a",
+          "routed": true,
+          "batch_index": 1,
+          "relative_fallback": false,
+          "loss": -2.7745025157928467,
+          "entropy": 1.9741857051849365,
+          "diversity": -3.761599540710449,
+          "kl": 4.064440872753039e-06,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_a": 0.1260100690228955,
+            "external_adapter_a": 1.9155515522901494,
+            "internal_adapter_v": 0.1931417746794752
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 2,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 1,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "a": 26.0
+          }
+        }
+      ],
+      "video_glass_blur": [
+        {
+          "r_audio": 0.2808142304420471,
+          "r_video": 0.4917736351490021,
+          "quadrant": "video",
+          "gate": "v",
+          "routed": true,
+          "batch_index": 0,
+          "relative_fallback": false,
+          "loss": -2.7404863834381104,
+          "entropy": 1.819779872894287,
+          "diversity": -3.650376319885254,
+          "kl": 2.3610482458025217e-09,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_v": 0.2798217709742722,
+            "external_adapter_v": 1.4520605146602787,
+            "internal_adapter_a": 0.19646004209520312
+          },
+          "calibration": {
+            "target": 0.03,
+            "initial_relative_step": 0.0012811537749125028,
+            "actual_relative_step": 0.028961786489661943,
+            "scale": 24.0,
+            "lr": 0.0024000000000000002,
+            "evaluations": 8,
+            "arrival": 0
+          },
+          "calibration_by_side": {
+            "v": {
+              "target": 0.03,
+              "initial_relative_step": 0.0012811537749125028,
+              "actual_relative_step": 0.028961786489661943,
+              "scale": 24.0,
+              "lr": 0.0024000000000000002,
+              "evaluations": 8,
+              "arrival": 0
+            }
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 1,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 0,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "v": 24.0
+          }
+        },
+        {
+          "r_audio": 0.23254291713237762,
+          "r_video": 0.4576584994792938,
+          "quadrant": "video",
+          "gate": "v",
+          "routed": true,
+          "batch_index": 1,
+          "relative_fallback": false,
+          "loss": -2.7592196464538574,
+          "entropy": 1.80470871925354,
+          "diversity": -3.661578893661499,
+          "kl": 4.68980215373449e-06,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "default",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_v": 0.24980285837168908,
+            "external_adapter_v": 1.38696020468875,
+            "internal_adapter_a": 0.17992314681318772
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 2,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 1,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "v": 24.0
+          }
+        }
+      ],
+      "dual_gaussian_noise_gaussian_noise": [
+        {
+          "r_audio": 0.49079978466033936,
+          "r_video": 0.7447069883346558,
+          "quadrant": "both",
+          "gate": "both",
+          "routed": true,
+          "batch_index": 0,
+          "relative_fallback": false,
+          "loss": -1.8974378108978271,
+          "entropy": 2.809542179107666,
+          "diversity": -3.30220890045166,
+          "kl": 0.0,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "both",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_a": 0.32036716742282006,
+            "ln_v": 0.20116384919022218,
+            "external_adapter_a": 2.458222747729264,
+            "external_adapter_v": 1.7798943296420078
+          },
+          "calibration": {
+            "target": 0.03,
+            "initial_relative_step": 0.0010368015071774463,
+            "actual_relative_step": 0.03147722758655496,
+            "scale": 32.0,
+            "lr": 0.0032,
+            "evaluations": 7,
+            "arrival": 0
+          },
+          "calibration_by_side": {
+            "a": {
+              "target": 0.03,
+              "initial_relative_step": 0.0015233751845243838,
+              "actual_relative_step": 0.029305055677260095,
+              "scale": 20.0,
+              "lr": 0.002,
+              "evaluations": 9,
+              "arrival": 0
+            },
+            "v": {
+              "target": 0.03,
+              "initial_relative_step": 0.0010368015071774463,
+              "actual_relative_step": 0.03147722758655496,
+              "scale": 32.0,
+              "lr": 0.0032,
+              "evaluations": 7,
+              "arrival": 0
+            }
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 1,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 0,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "a": 20.0,
+            "v": 32.0
+          }
+        },
+        {
+          "r_audio": 0.49436938762664795,
+          "r_video": 0.7962603569030762,
+          "quadrant": "both",
+          "gate": "both",
+          "routed": true,
+          "batch_index": 1,
+          "relative_fallback": false,
+          "loss": -2.0877344608306885,
+          "entropy": 3.1422438621520996,
+          "diversity": -3.6588563919067383,
+          "kl": 0.0,
+          "effective_samples": 64,
+          "external_lrs": {
+            "a": 0.0001,
+            "v": 0.0004
+          },
+          "state_lr_branch": "both",
+          "thresholds_used": {
+            "audio": 0.33173286320448964,
+            "video": 0.3511877727270293
+          },
+          "threshold_batch_size": 64,
+          "gradient_norms": {
+            "ln_a": 0.14535396558563524,
+            "ln_v": 0.13830295615436625,
+            "external_adapter_a": 1.1638093199397876,
+            "external_adapter_v": 0.8379725347287991
+          },
+          "optimizer_steps": 1,
+          "updated": true,
+          "total_optimizer_steps": 2,
+          "amp_scale": 65536.0,
+          "expected_optimizer_steps": 1,
+          "extra_steps": 0,
+          "encoder_calls": 1,
+          "history_batches": 0,
+          "arrival": 1,
+          "cache_MiB": 0.0,
+          "calibration_scales": {
+            "a": 20.0,
+            "v": 32.0
+          }
+        }
+      ]
+    }
+  },
+  "transitions": [
+    {
+      "r_audio": 0.49079978466033936,
+      "r_video": 0.7447069883346558,
+      "quadrant": "both",
+      "gate": "both",
+      "routed": true,
+      "batch_index": 0,
+      "relative_fallback": false,
+      "loss": -1.8974378108978271,
+      "entropy": 2.809542179107666,
+      "diversity": -3.30220890045166,
+      "kl": 0.0,
+      "effective_samples": 64,
+      "external_lrs": {
+        "a": 0.0001,
+        "v": 0.0004
+      },
+      "state_lr_branch": "both",
+      "thresholds_used": {
+        "audio": 0.33173286320448964,
+        "video": 0.3511877727270293
+      },
+      "threshold_batch_size": 64,
+      "gradient_norms": {
+        "ln_a": 0.3203669984506393,
+        "ln_v": 0.20116433689660648,
+        "external_adapter_a": 2.4582226507410705,
+        "external_adapter_v": 1.7798943296420078
+      },
+      "calibration": {
+        "target": 0.03,
+        "initial_relative_step": 0.0010362215735207991,
+        "actual_relative_step": 0.03147634499721624,
+        "scale": 32.0,
+        "lr": 0.0032,
+        "evaluations": 7,
+        "arrival": 0
+      },
+      "calibration_by_side": {
+        "a": {
+          "target": 0.03,
+          "initial_relative_step": 0.00152202327821726,
+          "actual_relative_step": 0.02929134466862261,
+          "scale": 20.0,
+          "lr": 0.002,
+          "evaluations": 9,
+          "arrival": 0
+        },
+        "v": {
+          "target": 0.03,
+          "initial_relative_step": 0.0010362215735207991,
+          "actual_relative_step": 0.03147634499721624,
+          "scale": 32.0,
+          "lr": 0.0032,
+          "evaluations": 7,
+          "arrival": 0
+        }
+      },
+      "optimizer_steps": 1,
+      "updated": true,
+      "total_optimizer_steps": 1,
+      "amp_scale": 65536.0,
+      "expected_optimizer_steps": 1,
+      "extra_steps": 0,
+      "encoder_calls": 1,
+      "history_batches": 0,
+      "arrival": 0,
+      "cache_MiB": 0.0,
+      "calibration_scales": {
+        "a": 20.0,
+        "v": 32.0
+      }
+    },
+    {
+      "r_audio": 0.6168141961097717,
+      "r_video": 0.2585814595222473,
+      "quadrant": "audio",
+      "gate": "a",
+      "routed": true,
+      "batch_index": 1,
+      "relative_fallback": false,
+      "loss": -2.8745718002319336,
+      "entropy": 1.6775606870651245,
+      "diversity": -3.7133522033691406,
+      "kl": 8.375877769140061e-10,
+      "effective_samples": 64,
+      "external_lrs": {
+        "a": 0.0001,
+        "v": 0.0004
+      },
+      "state_lr_branch": "default",
+      "thresholds_used": {
+        "audio": 0.33173286320448964,
+        "video": 0.3511877727270293
+      },
+      "threshold_batch_size": 64,
+      "gradient_norms": {
+        "ln_a": 0.1235262166433758,
+        "external_adapter_a": 1.7845272901120517,
+        "internal_adapter_v": 0.16703320161305582
+      },
+      "optimizer_steps": 1,
+      "updated": true,
+      "total_optimizer_steps": 2,
+      "amp_scale": 65536.0,
+      "expected_optimizer_steps": 1,
+      "extra_steps": 0,
+      "encoder_calls": 1,
+      "history_batches": 0,
+      "arrival": 1,
+      "cache_MiB": 0.0,
+      "calibration_scales": {
+        "a": 20.0,
+        "v": 32.0
+      }
+    },
+    {
+      "r_audio": 0.49079978466033936,
+      "r_video": 0.7447069883346558,
+      "quadrant": "both",
+      "gate": "both",
+      "routed": true,
+      "batch_index": 2,
+      "relative_fallback": false,
+      "loss": -2.181365966796875,
+      "entropy": 3.0590193271636963,
+      "diversity": -3.7108755111694336,
+      "kl": 0.0,
+      "effective_samples": 64,
+      "external_lrs": {
+        "a": 0.0001,
+        "v": 0.0004
+      },
+      "state_lr_branch": "both",
+      "thresholds_used": {
+        "audio": 0.33173286320448964,
+        "video": 0.3511877727270293
+      },
+      "threshold_batch_size": 64,
+      "gradient_norms": {
+        "ln_a": 0.16091430593532227,
+        "ln_v": 0.13511724601119102,
+        "external_adapter_a": 1.2846038001986457,
+        "external_adapter_v": 0.9052261620021644
+      },
+      "optimizer_steps": 1,
+      "updated": true,
+      "total_optimizer_steps": 3,
+      "amp_scale": 65536.0,
+      "expected_optimizer_steps": 1,
+      "extra_steps": 0,
+      "encoder_calls": 1,
+      "history_batches": 0,
+      "arrival": 2,
+      "cache_MiB": 0.0,
+      "calibration_scales": {
+        "a": 20.0,
+        "v": 32.0
+      }
+    },
+    {
+      "r_audio": 0.2808142304420471,
+      "r_video": 0.4917736351490021,
+      "quadrant": "video",
+      "gate": "v",
+      "routed": true,
+      "batch_index": 3,
+      "relative_fallback": false,
+      "loss": -2.778799057006836,
+      "entropy": 1.743532419204712,
+      "diversity": -3.6505653858184814,
+      "kl": 2.3610482458025217e-09,
+      "effective_samples": 64,
+      "external_lrs": {
+        "a": 0.0001,
+        "v": 0.0004
+      },
+      "state_lr_branch": "default",
+      "thresholds_used": {
+        "audio": 0.33173286320448964,
+        "video": 0.3511877727270293
+      },
+      "threshold_batch_size": 64,
+      "gradient_norms": {
+        "ln_v": 0.2725658759436255,
+        "external_adapter_v": 1.4066516302685157,
+        "internal_adapter_a": 0.19343933224773202
+      },
+      "optimizer_steps": 1,
+      "updated": true,
+      "total_optimizer_steps": 4,
+      "amp_scale": 65536.0,
+      "expected_optimizer_steps": 1,
+      "extra_steps": 0,
+      "encoder_calls": 1,
+      "history_batches": 0,
+      "arrival": 3,
+      "cache_MiB": 0.0,
+      "calibration_scales": {
+        "a": 20.0,
+        "v": 32.0
+      }
+    },
+    {
+      "r_audio": 0.255036324262619,
+      "r_video": 0.2724408805370331,
+      "quadrant": "clean",
+      "gate": null,
+      "routed": false,
+      "batch_index": 4,
+      "relative_fallback": false,
+      "loss": -3.0777111053466797,
+      "entropy": 1.1533554792404175,
+      "diversity": -3.654388904571533,
+      "kl": 0.0,
+      "effective_samples": 64,
+      "external_lrs": {
+        "a": 0.0001,
+        "v": 0.0004
+      },
+      "state_lr_branch": "default",
+      "thresholds_used": {
+        "audio": 0.33173286320448964,
+        "video": 0.3511877727270293
+      },
+      "threshold_batch_size": 64,
+      "optimizer_steps": 0,
+      "updated": false,
+      "total_optimizer_steps": 4,
+      "amp_scale": 65536.0,
+      "expected_optimizer_steps": 0,
+      "extra_steps": 0,
+      "encoder_calls": 1,
+      "history_batches": 0,
+      "arrival": 4,
+      "cache_MiB": 0.0,
+      "calibration_scales": {
+        "a": 20.0,
+        "v": 32.0
+      }
+    }
+  ],
+  "legacy_logits_and_parameter_parity": true,
+  "deterministic_parity_only": true,
+  "method_sha256": "590c045f1c6ff404ae7f59bf527043847e651a1fc8ee45c74f87d48675b5d8cc"
+}

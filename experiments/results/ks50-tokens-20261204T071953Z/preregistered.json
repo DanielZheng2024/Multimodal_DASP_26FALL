@@ -1,0 +1,48 @@
+{
+  "created_utc": "2026-12-04T07:19:53.058001+00:00",
+  "scope": "Direction1 only, Kinetics50, single-modality corruption; no baseline edits or GitHub commits.",
+  "signals": {
+    "support": "Mean cross-attention probability from reliable queries to damaged keys in frozen first fusion block; detached, computed from original encoder tokens.",
+    "stability": "Negative weak-view feature MSE divided by token energy relative to clip token mean. Add independent Gaussian noise of 2% per-sample RMS to damaged preprocessed input; one extra frozen encoder pass, no labels."
+  },
+  "weighting": "Top half damaged tokens weight1, other half weight0.5; reliable tokens weight1. Apply to attention key probabilities, normalized mean pooling, or both. No token removed; no extra trainable parameters.",
+  "controls": "Original DASP, plastic LR x4, rewritten no-op parity. For best application mode of each signal, random per-sample permutation of same weight multiset and uniform damaged-side weight0.75; controls compute same reliability signal for matched forward cost.",
+  "main_lr": "All token variants use plastic LR x4 with stable LR unchanged; original/default baseline configuration never changes.",
+  "development": "498 fixed existing dev videos; seed1; original six severity5 corruptions+clean. Evaluate both signals in attention-only,pool-only,both, plus three references. Pick best mode per signal by dev damaged mean; then run its two matched controls.",
+  "selection": "At most one signal/mode: dev >=0.2pp over original and >=0.2pp over LR4, >=0.1pp over each matched random/uniform control, clean drop <=0.5pp. Among eligible choose largest gain over LR4. No parameter search after confirmation.",
+  "long_stream_diagnostic": "Always run original-condition holdout seed1 for both dev-chosen signal/modes, their four controls and original/LR4 (8 jobs). This fixed one-seed diagnostic cannot change selection or parameters; report first8,later,all and visual/audio/clean.",
+  "confirmation": "Only a development-qualified selected candidate: complete original holdout seeds2/3 for original,LR4,candidate,random,uniform; then reserved conditions seeds1/2/3 for these five. No full-2466 rerun. Negative long-stream outcomes remain reported.",
+  "reserved_conditions": [
+    {
+      "key": "video_shot_s5",
+      "domain": {
+        "video": "shot_noise"
+      },
+      "severity": 5
+    },
+    {
+      "key": "audio_gaussian_s3",
+      "domain": {
+        "audio": "gaussian_noise"
+      },
+      "severity": 3
+    }
+  ],
+  "reserved_data": "Generate only 1968 holdout videos per condition, once with official operators and deterministic per-video RNG. Audit of prior protocols found these type/severity combinations unused; old contrast5/crowd5 not treated as reserved.",
+  "metrics": [
+    "per_condition",
+    "video_corrupt_mean",
+    "audio_corrupt_mean",
+    "clean",
+    "first8_batches",
+    "later_batches",
+    "all",
+    "actual_optimizer_steps",
+    "runtime",
+    "peak_memory",
+    "trainable_params"
+  ],
+  "label_protocol": "Method receives audio/video tensors only. Current predictions are scored before its update; no future inputs, labels, clean counterpart or true damaged-side identity.",
+  "reset": "Reset adapters, optimizer, dedicated perturbation/permutation RNG and cached weights per domain.",
+  "data_budget": "Only new heldout shot5 images and Gaussian3 audio, below ~1GiB expected; preserve old data."
+}

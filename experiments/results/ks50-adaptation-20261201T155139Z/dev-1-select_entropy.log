@@ -1,0 +1,13 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-01 15:55:52,953 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-01 15:55:52,953 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-01 15:55:53,048 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+RESULT {"phase": "dev", "seed": 1, "variant": "select_entropy", "condition": "video_gaussian", "correct": 237, "n": 498, "seconds": 4.49}
+RESULT {"phase": "dev", "seed": 1, "variant": "select_entropy", "condition": "audio_gaussian", "correct": 377, "n": 498, "seconds": 3.19}
+RESULT {"phase": "dev", "seed": 1, "variant": "select_entropy", "condition": "video_glass", "correct": 320, "n": 498, "seconds": 3.87}
+RESULT {"phase": "dev", "seed": 1, "variant": "select_entropy", "condition": "audio_traffic", "correct": 351, "n": 498, "seconds": 6.99}
+RESULT {"phase": "dev", "seed": 1, "variant": "select_entropy", "condition": "video_fog", "correct": 278, "n": 498, "seconds": 3.85}
+RESULT {"phase": "dev", "seed": 1, "variant": "select_entropy", "condition": "audio_rain", "correct": 367, "n": 498, "seconds": 7.0}
+RESULT {"phase": "dev", "seed": 1, "variant": "select_entropy", "condition": "clean", "correct": 408, "n": 498, "seconds": 3.06}
+COMPLETE {"phase": "dev", "seed": 1, "variant": "select_entropy", "corrupt_mean": 0.645917001338688, "clean": 0.8192771084337349, "seconds": 32.4588320646435, "peak_MiB": 3601.1630859375}

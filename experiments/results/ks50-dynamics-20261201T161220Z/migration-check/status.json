@@ -1,0 +1,27 @@
+{
+  "state": "complete",
+  "jobs": [
+    {
+      "variant": "baseline",
+      "argv": [
+        "/workspace/DASP/.venv/bin/python",
+        "-u",
+        "experiments/ks50_dynamics.py",
+        "--phase",
+        "full",
+        "--seed",
+        "1",
+        "--variant",
+        "baseline",
+        "--run-dir",
+        "/workspace/DASP/logs/ks50-dynamics-20261201T161220Z/migration-check"
+      ],
+      "state": "complete",
+      "exit_code": 0,
+      "seconds": 143.8331671981141
+    }
+  ],
+  "started_utc": "2026-12-02T15:08:44.357089+00:00",
+  "seconds": 143.8331671981141,
+  "finished_utc": "2026-12-02T15:11:08.217674+00:00"
+}

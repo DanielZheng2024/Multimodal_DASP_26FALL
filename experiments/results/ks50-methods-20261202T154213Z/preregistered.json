@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-02T15:42:13.573317+00:00",
+  "scope": "Kinetics50 single-modality corruption only",
+  "hypotheses": [
+    "Protect stable branch from noisy joint loss gradients",
+    "Transfer cross-sample relations from reliable modality rather than class pseudo-labels",
+    "Condition plastic residual on reliable modality features; compare same-size self-context control"
+  ],
+  "reserved_conditions": [
+    "video contrast severity5",
+    "audio crowd severity5"
+  ],
+  "data_generation": "Official repository operators on existing clean files; no new external datasets; generate once and hash",
+  "selection": "Frozen candidate grid and rules in run_ks50_mechanisms.py; no tuning on confirmation scores"
+}

@@ -1,0 +1,17 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-06 17:42:42,709 load cav-mae finetuned weights from ckpt/cav-mae-ft-vgg.pth
+2026-12-06 17:42:42,710 missing keys: [], unexpected keys: []
+2026-12-06 17:42:42,799 #Trainable/total parameters: 1,277,952/166,017,333, Ratio: 0.770% 
+RESULT {"condition": "clean", "correct": 762, "n": 1236, "seconds": 6.690349922049791, "peak_MiB": 2479.1884765625}
+RESULT {"condition": "video_gaussian_noise", "correct": 646, "n": 1236, "seconds": 6.41965372627601, "peak_MiB": 3596.54833984375}
+RESULT {"condition": "video_glass_blur", "correct": 684, "n": 1236, "seconds": 6.335733145941049, "peak_MiB": 3596.54833984375}
+RESULT {"condition": "video_fog", "correct": 696, "n": 1236, "seconds": 6.213664578739554, "peak_MiB": 3596.54833984375}
+Traceback (most recent call last):
+  File "/workspace/DASP-roadmap-20261206/experiments/evaluate_phase3.py", line 163, in <module>
+    a=p.parse_args();evaluate(a.run.resolve(),a.dataset,a.phase,a.seed,a.variant)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/DASP-roadmap-20261206/experiments/evaluate_phase3.py", line 131, in evaluate
+    assert detail['optimizer_steps'] == detail.get('expected_optimizer_steps', 0), detail
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'r_audio': 0.6557591557502747, 'r_video': 0.2313271015882492, 'routed': True, 'expected_optimizer_steps': 1, 'gate': 'a', 'n': 64, 'correct': 28, 'stream_batch': 0, 'domain_batch': 0, 'optimizer_steps': 0}

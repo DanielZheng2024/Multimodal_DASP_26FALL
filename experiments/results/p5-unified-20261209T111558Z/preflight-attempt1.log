@@ -1,0 +1,39 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-09 11:17:53,280 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-09 11:17:53,280 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-09 11:17:53,373 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE ks50 fallback_lr4 passed
+2026-12-09 11:17:59,270 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-09 11:17:59,270 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-09 11:17:59,294 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE ks50 fallback_soft_legacy_lr4 passed
+2026-12-09 11:18:03,624 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-09 11:18:03,624 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-09 11:18:03,647 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE ks50 fallback_soft_entropy_lr4 passed
+2026-12-09 11:18:08,008 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-09 11:18:08,009 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-09 11:18:08,032 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+SMOKE ks50 fallback_modality_lr passed
+2026-12-09 11:18:12,404 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-09 11:18:12,404 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-09 11:18:12,428 #Trainable/total parameters: 1,302,528/165,818,162, Ratio: 0.786% 
+SMOKE ks50 plus passed
+2026-12-09 11:18:19,004 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-09 11:18:19,004 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-09 11:18:19,028 #Trainable/total parameters: 1,302,528/165,818,162, Ratio: 0.786% 
+SMOKE ks50 plus_entropy passed
+2026-12-09 11:18:25,873 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-09 11:18:25,873 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-09 11:18:25,897 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+2026-12-09 11:18:29,241 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-09 11:18:29,241 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-09 11:18:29,265 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+Traceback (most recent call last):
+  File "/workspace/DASP-roadmap-20261206/experiments/smoke_plus.py", line 133, in <module>
+    main(a.run, a.dataset)
+  File "/workspace/DASP-roadmap-20261206/experiments/smoke_plus.py", line 119, in main
+    assert torch.equal(out, parity[item]), (dataset, key, index, 'disabled parity')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('ks50', 'audio_gaussian_noise', 1, 'disabled parity')

@@ -1,0 +1,138 @@
+{
+  "absolute_redundancy_development_separation": {
+    "audio": {
+      "max_unaffected": 0.2808142304420471,
+      "min_affected": 0.4303783178329468,
+      "gap": 0.14956408739089966
+    },
+    "video": {
+      "max_unaffected": 0.2724408805370331,
+      "min_affected": 0.4113556146621704,
+      "gap": 0.13891473412513733
+    }
+  },
+  "threshold_scope": "These intervals use known corruption metadata for retrospective development diagnosis; they are not source-only threshold estimates.",
+  "reranking": {
+    "video_gaussian": {
+      "top5": {
+        "gain_pp": -0.20080321285140562,
+        "rescued": 3,
+        "damaged": 4,
+        "mean_size": 5.0
+      },
+      "nucleus": {
+        "gain_pp": -0.20080321285140562,
+        "rescued": 0,
+        "damaged": 1,
+        "mean_size": 16.08433734939759
+      },
+      "random": {
+        "gain_pp": -42.16867469879518,
+        "rescued": 16,
+        "damaged": 226,
+        "mean_size": 5.0
+      }
+    },
+    "audio_gaussian": {
+      "top5": {
+        "gain_pp": -1.4056224899598393,
+        "rescued": 1,
+        "damaged": 8,
+        "mean_size": 5.0
+      },
+      "nucleus": {
+        "gain_pp": -0.8032128514056225,
+        "rescued": 3,
+        "damaged": 7,
+        "mean_size": 4.0602409638554215
+      },
+      "random": {
+        "gain_pp": -66.26506024096386,
+        "rescued": 10,
+        "damaged": 340,
+        "mean_size": 5.0
+      }
+    },
+    "video_glass": {
+      "top5": {
+        "gain_pp": -5.622489959839357,
+        "rescued": 17,
+        "damaged": 45,
+        "mean_size": 5.0
+      },
+      "nucleus": {
+        "gain_pp": -0.6024096385542169,
+        "rescued": 4,
+        "damaged": 7,
+        "mean_size": 16.08433734939759
+      },
+      "random": {
+        "gain_pp": -58.83534136546185,
+        "rescued": 9,
+        "damaged": 302,
+        "mean_size": 5.0
+      }
+    },
+    "audio_traffic": {
+      "top5": {
+        "gain_pp": 0.0,
+        "rescued": 6,
+        "damaged": 6,
+        "mean_size": 5.0
+      },
+      "nucleus": {
+        "gain_pp": 0.20080321285140562,
+        "rescued": 6,
+        "damaged": 5,
+        "mean_size": 4.0602409638554215
+      },
+      "random": {
+        "gain_pp": -62.24899598393574,
+        "rescued": 9,
+        "damaged": 319,
+        "mean_size": 5.0
+      }
+    },
+    "video_fog": {
+      "top5": {
+        "gain_pp": -3.0120481927710845,
+        "rescued": 18,
+        "damaged": 33,
+        "mean_size": 5.0
+      },
+      "nucleus": {
+        "gain_pp": 0.20080321285140562,
+        "rescued": 3,
+        "damaged": 2,
+        "mean_size": 16.08433734939759
+      },
+      "random": {
+        "gain_pp": -50.803212851405625,
+        "rescued": 20,
+        "damaged": 273,
+        "mean_size": 5.0
+      }
+    },
+    "audio_rain": {
+      "top5": {
+        "gain_pp": -0.8032128514056225,
+        "rescued": 1,
+        "damaged": 5,
+        "mean_size": 5.0
+      },
+      "nucleus": {
+        "gain_pp": -0.40160642570281124,
+        "rescued": 2,
+        "damaged": 4,
+        "mean_size": 4.0602409638554215
+      },
+      "random": {
+        "gain_pp": -62.24899598393574,
+        "rescued": 16,
+        "damaged": 326,
+        "mean_size": 5.0
+      }
+    }
+  },
+  "reranking_source": "candidate-reranking-corrected.json; exact formal-evaluator parity; CPU masks and random generator"
+}

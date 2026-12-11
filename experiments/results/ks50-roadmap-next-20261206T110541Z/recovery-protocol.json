@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-06T11:39:15.310738+00:00",
+  "reason": "The interleaved extra teacher forward diagnostic differed from the formal LR4 evaluation on one of 2988 corrupted predictions. Capture existing teacher and joint outputs using the unchanged evaluator; require exact parity. Preserve all algorithm settings, selection rules, completed results, and failed diagnostic.",
+  "hashes": {
+    "diagnose_candidate_sets_capture.py": "02cc3719bfe05f86189b68d63545b2ef2bdc704fd0827b2a05a84ed9bfcd7b94",
+    "run_ks50_next_resume.py": "1b2a19bdade82d1dc4722faeb0b3bac922d52c1e73d8eddd220e01195b4cf6e1"
+  }
+}

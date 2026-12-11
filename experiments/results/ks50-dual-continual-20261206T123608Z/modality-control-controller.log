@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/DASP-roadmap-20261206/experiments/run_phase3_modality_control.py", line 92, in <module>
+    if __name__=='__main__':main(sys.argv[1])
+                            ^^^^^^^^^^^^^^^^^
+  File "/workspace/DASP-roadmap-20261206/experiments/run_phase3_modality_control.py", line 44, in main
+    if 'failed' in states:raise RuntimeError('Prior controller needs recovery')
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Prior controller needs recovery

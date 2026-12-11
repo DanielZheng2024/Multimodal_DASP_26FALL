@@ -1,0 +1,13 @@
+/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+2026-12-01 16:13:07,402 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
+2026-12-01 16:13:07,402 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
+2026-12-01 16:13:07,501 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
+{"variant": "plastic_linear384", "condition": "video_gaussian", "mismatches": 1, "correct": 239}
+Traceback (most recent call last):
+  File "/workspace/DASP/experiments/ks50_dynamics_probe.py", line 173, in <module>
+    main(args)
+  File "/workspace/DASP/experiments/ks50_dynamics_probe.py", line 159, in main
+    assert mismatches == 0, "Probe changed actual predictions; do not interpret as faithful dynamics"
+           ^^^^^^^^^^^^^^^
+AssertionError: Probe changed actual predictions; do not interpret as faithful dynamics

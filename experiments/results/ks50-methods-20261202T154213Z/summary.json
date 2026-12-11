@@ -1,0 +1,121 @@
+{
+  "development": {
+    "baseline": {
+      "corrupt_mean": 0.6482597054886211,
+      "clean": 0.8192771084337349,
+      "seconds": 32.803548496216536,
+      "peak_MiB": 3595.259765625
+    },
+    "control": {
+      "corrupt_mean": 0.6482597054886211,
+      "clean": 0.8192771084337349,
+      "seconds": 33.64837712328881,
+      "peak_MiB": 3823.27880859375
+    },
+    "plastic_lr4": {
+      "corrupt_mean": 0.6623159303882196,
+      "clean": 0.8192771084337349,
+      "seconds": 32.71880929917097,
+      "peak_MiB": 3823.27880859375
+    },
+    "anchor_lr1": {
+      "corrupt_mean": 0.6479250334672021,
+      "clean": 0.8192771084337349,
+      "seconds": 33.47694513667375,
+      "peak_MiB": 3822.00390625
+    },
+    "anchor_lr4": {
+      "corrupt_mean": 0.6626506024096385,
+      "clean": 0.8192771084337349,
+      "seconds": 32.559261828660965,
+      "peak_MiB": 3822.00390625
+    },
+    "relation_lr1": {
+      "corrupt_mean": 0.6485943775100401,
+      "clean": 0.8192771084337349,
+      "seconds": 34.31975378841162,
+      "peak_MiB": 3888.6025390625
+    },
+    "relation_lr4": {
+      "corrupt_mean": 0.6606425702811245,
+      "clean": 0.8192771084337349,
+      "seconds": 33.936971438117325,
+      "peak_MiB": 3888.6025390625
+    },
+    "relation_strong_lr4": {
+      "corrupt_mean": 0.6606425702811245,
+      "clean": 0.8192771084337349,
+      "seconds": 34.25729654915631,
+      "peak_MiB": 3888.6025390625
+    },
+    "anchor_relation_lr4": {
+      "corrupt_mean": 0.6606425702811245,
+      "clean": 0.8192771084337349,
+      "seconds": 34.01664820872247,
+      "peak_MiB": 3886.77734375
+    },
+    "context_self_lr4": {
+      "corrupt_mean": 0.6613119143239625,
+      "clean": 0.8192771084337349,
+      "seconds": 33.10814168397337,
+      "peak_MiB": 3825.29833984375
+    },
+    "context_cross_lr4": {
+      "corrupt_mean": 0.6613119143239625,
+      "clean": 0.8192771084337349,
+      "seconds": 32.681964034214616,
+      "peak_MiB": 3825.29833984375
+    }
+  },
+  "selected": [],
+  "confirmation": {},
+  "full": {},
+  "routes": {},
+  "optimizer_steps": {
+    "original/dev/anchor_lr1": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/anchor_lr4": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/anchor_relation_lr4": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/context_cross_lr4": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/context_self_lr4": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/control": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/plastic_lr4": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/relation_lr1": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/relation_lr4": {
+      "eligible": 48,
+      "stepped": 48
+    },
+    "original/dev/relation_strong_lr4": {
+      "eligible": 48,
+      "stepped": 48
+    }
+  },
+  "seconds": 457.50349060539156,
+  "jobs": 11,
+  "condition_rows": 77,
+  "max_peak_MiB": 3888.6025390625,
+  "step_control_status": null
+}

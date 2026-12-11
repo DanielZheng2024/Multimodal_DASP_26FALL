@@ -1,0 +1,24 @@
+{
+  "plastic_linear384": {
+    "ratios": {
+      "video_gaussian": 2.580795272672893,
+      "audio_gaussian": 2.3084231369303385,
+      "video_glass": 2.1804591271234512,
+      "audio_traffic": 2.5241688734308605,
+      "video_fog": 2.3698970174697793,
+      "audio_rain": 2.531790875176945
+    },
+    "multiplier": 2.411656440253262
+  },
+  "plastic_relu384": {
+    "ratios": {
+      "video_gaussian": 3.6831068342027478,
+      "audio_gaussian": 3.777130046985015,
+      "video_glass": 2.1856270984176702,
+      "audio_traffic": 3.490118532001286,
+      "video_fog": 2.8086849373934735,
+      "audio_rain": 3.9860885637059464
+    },
+    "multiplier": 3.254421080850099
+  }
+}

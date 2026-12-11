@@ -1,0 +1,20 @@
+{
+  "registered_utc": "2026-12-09T13:04:06.874731+00:00",
+  "matched_controls": {
+    "size_lr4": "fallback_lr4",
+    "size_plus": "plus"
+  },
+  "main_protocol_sha256": "5ee7f8afe313fb8f2aa0c4753dbd619de7d7e43c73b0600bfb5099bf7a0c85cb",
+  "input_sha256": {
+    "/workspace/DASP-roadmap-20261206/experiments/evaluate_plus_size.py": "44c344746dc01892e7644352484a3008e0b6f006e9129332446d961afefea74e",
+    "/workspace/DASP-roadmap-20261206/experiments/run_plus_size.py": "107dcaa2eb1e9f3acebd8d269a71fcf219eb32843d71762c39120d7e6618ba8e",
+    "/workspace/DASP-roadmap-20261206/experiments/P5_SIZE_THRESHOLD_SUPPLEMENT.md": "f21a22e1b9bd4d9610412a7a24f64e553ce3c46ecf2c1d1cf6b582cd243e013f",
+    "/workspace/DASP-roadmap-20261206/experiments/diagnose_plus_thresholds.py": "6b4ea53e6d3ace24c7275d2ef9e226415a6013eb880a80bb8dd441fa09ec102d"
+  },
+  "diagnostic_sha256": "91e02b43caf95588458d3f6903f8db4112fe471b9f4c861b6fa40875691f9c4c",
+  "development_informed": true,
+  "vgg_confirmation_started_at_registration": false,
+  "main_stage_at_registration": "ks50-p5_confirm",
+  "selection_rule": "P5_SIZE_THRESHOLD_SUPPLEMENT.md",
+  "maximum_additional_jobs": 3
+}

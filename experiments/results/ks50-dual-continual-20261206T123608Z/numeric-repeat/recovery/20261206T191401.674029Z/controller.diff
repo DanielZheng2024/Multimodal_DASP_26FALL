@@ -1,0 +1,41 @@
+--- frozen/run_phase3_numeric_repeat.py
++++ resumed/run_phase3_numeric_repeat.py
+@@ -25,24 +25,9 @@
+ 
+ 
+ def main(directory):
+-    parent = Path(directory).resolve()
+-    root = parent.parents[1]
+-    run = parent / 'numeric-repeat'
+-    run.mkdir(exist_ok=False)
+-    names = ['plastic_lr4', 'shift_observer_lr4']
+-    protocol = {'created_utc': datetime.now(timezone.utc).isoformat(),
+-                'purpose': 'Repeat each exact configuration after observing 2/10458 prediction changes (net -1 correct) in the reverse observer control. No parameter or selection changes.',
+-                'dataset': 'ks50', 'phase': 'continual_reverse', 'seed': 1, 'variants': names,
+-                'parent_protocol_sha256': digest(parent / 'protocol.json'),
+-                'method_sha256': digest(root / 'experiments/dasp_phase3.py'),
+-                'evaluator_sha256': digest(root / 'experiments/evaluate_phase3.py'),
+-                'script_sha256': digest(Path(__file__))}
+-    write(run / 'protocol.json', protocol)
+-    shutil.copy2(parent / 'thresholds-ks50.json', run / 'thresholds-ks50.json')
+-    (run / 'code').mkdir()
+-    shutil.copy2(__file__, run / 'code' / Path(__file__).name)
+-    status = {'state': 'waiting_for_main_and_pair_audit', 'jobs': []}
+-    write(run / 'status.json', status)
++    parent=Path(directory).resolve();root=parent.parents[1];run=parent/RESUME_FOLDER
++    protocol=read(run/'protocol.json');status=RESUME_STATUS
++    names=protocol.get('variants',[]);jobs=protocol.get('jobs',[])
+     try:
+         while True:
+             states = [read(base / 'status.json')['state'] for base in (parent, parent / 'pair-audit')]
+@@ -55,8 +40,8 @@
+         status.update(state='running', started_utc=datetime.now(timezone.utc).isoformat())
+         for name in names:
+             label = 'ks50-continual_reverse-1-' + name
+-            argv = [sys.executable, '-u', 'experiments/evaluate_phase3.py', str(run),
+-                    '--dataset', 'ks50', '--phase', 'continual_reverse', '--seed', '1', '--variant', name]
++            argv = numeric_argv([sys.executable, '-u', 'experiments/evaluate_phase3.py', str(run),
++                    '--dataset', 'ks50', '--phase', 'continual_reverse', '--seed', '1', '--variant', name])
+             job = {'label': label, 'state': 'running', 'argv': argv}
+             status['jobs'].append(job)
+             write(run / 'status.json', status)

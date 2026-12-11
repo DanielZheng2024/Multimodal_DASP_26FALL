@@ -1,0 +1,12 @@
+{
+  "frozen_utc": "2026-12-02T16:09:28.126274+00:00",
+  "method": "context_self_lr4",
+  "ratios": {
+    "video_gaussian": 1.2132485262616215,
+    "audio_gaussian": 1.036924883351258
+  },
+  "plastic_lr_multiplier": 4.486508819240043,
+  "calibration": "Geometric mean of unlabeled first-update feature-norm ratios on the two existing smoke batches, fixed before inspecting confirmation accuracies",
+  "execution_rule": "Run only if candidate is positive against original in all three original holdout seeds and has positive mean gain against plastic_lr4 in both original and reserved suites. Three seeds per suite; no new parameter search.",
+  "purpose": "Check whether a global learning-rate rescaling alone explains the global-context mechanism gain"
+}

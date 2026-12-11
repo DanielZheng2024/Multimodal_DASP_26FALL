@@ -1,0 +1,42 @@
+{
+  "records": {
+    "context_cross_lr4": {
+      "video_gaussian": {
+        "context_to_linear_norm": 0.00443160068243742,
+        "context_to_raw_norm": 0.0006547192460857332,
+        "linear_to_raw_norm": 0.14773878455162048,
+        "matched_cosine": 0.539530873298645,
+        "unmatched_cosine": 0.534328281879425,
+        "paired_retrieval_top1": 0.015625
+      },
+      "audio_gaussian": {
+        "context_to_linear_norm": 0.005795551463961601,
+        "context_to_raw_norm": 0.0008365545654669404,
+        "linear_to_raw_norm": 0.1443442702293396,
+        "matched_cosine": 0.5918357372283936,
+        "unmatched_cosine": 0.5885646343231201,
+        "paired_retrieval_top1": 0.015625
+      }
+    },
+    "context_self_lr4": {
+      "video_gaussian": {
+        "context_to_linear_norm": 0.006953401956707239,
+        "context_to_raw_norm": 0.0010272871004417539,
+        "linear_to_raw_norm": 0.14773878455162048,
+        "matched_cosine": 0.539530873298645,
+        "unmatched_cosine": 0.534328281879425,
+        "paired_retrieval_top1": 0.015625
+      },
+      "audio_gaussian": {
+        "context_to_linear_norm": 0.006371606606990099,
+        "context_to_raw_norm": 0.0009197048493660986,
+        "linear_to_raw_norm": 0.1443442702293396,
+        "matched_cosine": 0.5918357372283936,
+        "unmatched_cosine": 0.5885646343231201,
+        "paired_retrieval_top1": 0.015625
+      }
+    }
+  },
+  "scope": "First development batch per modality; no labels used or scored",
+  "diagnostic_sha256": "745f93e51bcad2694abd0f867a475410035cb8cb45a1e247eece2d01a4f0ee1d"
+}
