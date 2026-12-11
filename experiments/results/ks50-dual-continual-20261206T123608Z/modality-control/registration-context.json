@@ -1,5 +1,0 @@
-{
-  "recorded_utc": "2026-12-06T17:09:30.227416+00:00",
-  "context": "Fixed after inspecting development and forward stress scores, before inspecting any closure confirmation score. At registration the main controller had started seed1 baseline initialization; no holdout result was read or used to define the control.",
-  "control_policy": "external audio 1e-4, visual 4e-4, no encoder LN; same online source routing and frozen evaluator"
-}

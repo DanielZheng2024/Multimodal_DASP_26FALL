@@ -1,5 +1,5 @@
 {
-  "description": "Final recipe: active runtime and inputs verified against frozen GPU-run sources; LF normalization for text only.",
+  "description": "Final runtime fingerprints retained from the frozen GPU run; research-only orchestration stays at the archival commit in docs/repository-layout.json.",
   "files": {
     "conf.py": {
       "sha256": "2f47657d9101e455502744c2caed955130d931f5a96b7234e81b30943e9d6fd6",
@@ -226,40 +226,10 @@
       "normalize_lf": true,
       "reference": "experiments/results/state-step-20261209T165551Z/code/tree/experiments/dasp_state.py"
     },
-    "experiments/evaluate_plus.py": {
-      "sha256": "71df2e960401a221c9398f49b1a29548b91dd14639ccd0ddd1cdaf9c6d3da6e4",
-      "normalize_lf": true,
-      "reference": "experiments/results/state-step-20261209T165551Z/code/tree/experiments/evaluate_plus.py"
-    },
-    "experiments/evaluate_plus_size.py": {
-      "sha256": "44c344746dc01892e7644352484a3008e0b6f006e9129332446d961afefea74e",
-      "normalize_lf": true,
-      "reference": "experiments/results/state-step-20261209T165551Z/code/tree/experiments/evaluate_plus_size.py"
-    },
     "experiments/evaluate_state.py": {
       "sha256": "b8077732fec20bdbcaf779524d7acfd3085b7ec1b553975c2ef08d972cfe66d6",
       "normalize_lf": true,
       "reference": "experiments/results/state-step-20261209T165551Z/code/tree/experiments/evaluate_state.py"
-    },
-    "experiments/run_plus.py": {
-      "sha256": "9bca4105edce8fce16f5c2eb8a67a9268c4dce8d6ef63ddcc450677dcea55168",
-      "normalize_lf": true,
-      "reference": "experiments/results/state-step-20261209T165551Z/code/tree/experiments/run_plus.py"
-    },
-    "experiments/run_state.py": {
-      "sha256": "680b4d2c2172a8e80364c5c21f6e4449459cfe3ad1d0c15cd998904400eccd53",
-      "normalize_lf": true,
-      "reference": "experiments/results/state-step-20261209T165551Z/code/tree/experiments/run_state.py"
-    },
-    "experiments/smoke_plus.py": {
-      "sha256": "14d4e10b1efb8da35b71adf9e61dcb95880d1d455beb84d89298eedada7fbc9c",
-      "normalize_lf": true,
-      "reference": "experiments/results/state-step-20261209T165551Z/code/tree/experiments/smoke_plus.py"
-    },
-    "experiments/smoke_state.py": {
-      "sha256": "8a936ec49ad153d266a3e8a9bc2c02d951d94e3c2f1d4f08b1f1ccacf1468bb0",
-      "normalize_lf": true,
-      "reference": "experiments/results/state-step-20261209T165551Z/code/tree/experiments/smoke_state.py"
     },
     "methods/abpem.py": {
       "sha256": "fc7c34a27c334eb09b07316b6fba189aeba18c19d353172a5d6fb874642a98cf",

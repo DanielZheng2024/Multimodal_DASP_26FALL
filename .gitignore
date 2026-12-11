@@ -24,34 +24,56 @@ __pycache__/
 /papers/
 /NotesAndRevise.md
 /image.png
-/experiments/results/*
-!/experiments/results/baseline-B-20261201T142133Z/
-# Explicitly archived measurements only.
-!/experiments/results/ks50-single-20261130T070138Z/
-!/experiments/results/ks50-adaptation-20261201T155139Z/
-!/experiments/results/ks50-dynamics-20261201T161220Z/
-!/experiments/results/ks50-methods-20261202T154213Z/
-!/experiments/results/ks50-pairing-20261202T155915Z/
-!/experiments/results/ks50-fusion-20261202T162912Z/
-!/experiments/results/ks50-tokens-20261204T071953Z/
-# Process handles and launch bookkeeping remain local, including in archives.
-/experiments/results/**/pid
-/experiments/results/**/*process*.json
-/experiments/results/**/launch-status.json
-
-# Published experiment archives (immutable files only).
-!/experiments/results/ks50-roadmap-20261206T092642Z/
-!/experiments/results/ks50-roadmap-next-20261206T110541Z/
-!/experiments/results/ks50-dual-continual-20261206T123608Z/
-!/experiments/results/p5-unified-20261209T111558Z/
+# Main tracks only compact evidence; raw archives remain local.
+/experiments/results/**
+!/experiments/results/**/
+!/experiments/results/baseline-B-20261201T142133Z/artifacts.sha256.json
+!/experiments/results/baseline-B-20261201T142133Z/commands.json
+!/experiments/results/baseline-B-20261201T142133Z/environment.txt
+!/experiments/results/baseline-B-20261201T142133Z/provenance.json
+!/experiments/results/baseline-B-20261201T142133Z/results.csv
+!/experiments/results/baseline-B-20261201T142133Z/results.json
+!/experiments/results/baseline-B-20261201T142133Z/status.json
+!/experiments/results/baseline-B-20261201T142133Z/summary.json
+!/experiments/results/ks50-dual-continual-20261206T123608Z-local-verification.json
+!/experiments/results/ks50-dual-continual-20261206T123608Z/additional-analysis.json
+!/experiments/results/ks50-dual-continual-20261206T123608Z/artifact-manifest.json
+!/experiments/results/ks50-dual-continual-20261206T123608Z/final-audit.json
+!/experiments/results/ks50-dual-continual-20261206T123608Z/final-environment.json
+!/experiments/results/ks50-dual-continual-20261206T123608Z/protocol.json
+!/experiments/results/ks50-dual-continual-20261206T123608Z/results.csv
+!/experiments/results/ks50-dual-continual-20261206T123608Z/summary.json
+!/experiments/results/ks50-dual-continual-20261206T123608Z/thresholds-ks50.json
+!/experiments/results/ks50-dual-continual-20261206T123608Z/thresholds-vggsound.json
 !/experiments/results/p5-unified-20261209T111558Z-local-verification.json
 !/experiments/results/p5-unified-20261209T111558Z-source-verification.json
-!/experiments/results/state-step-20261209T165551Z/
+!/experiments/results/p5-unified-20261209T111558Z/analysis.json
+!/experiments/results/p5-unified-20261209T111558Z/artifact-manifest.json
+!/experiments/results/p5-unified-20261209T111558Z/entropy-selection.json
+!/experiments/results/p5-unified-20261209T111558Z/environment.json
+!/experiments/results/p5-unified-20261209T111558Z/final-audit.json
+!/experiments/results/p5-unified-20261209T111558Z/media-regression-audit.json
+!/experiments/results/p5-unified-20261209T111558Z/protocol.json
+!/experiments/results/p5-unified-20261209T111558Z/results.csv
+!/experiments/results/p5-unified-20261209T111558Z/status.json
+!/experiments/results/p5-unified-20261209T111558Z/summary.csv
+!/experiments/results/p5-unified-20261209T111558Z/threshold-batch-size-diagnostic.json
+!/experiments/results/p5-unified-20261209T111558Z/thresholds-ks50.json
+!/experiments/results/p5-unified-20261209T111558Z/thresholds-vggsound.json
 !/experiments/results/state-step-20261209T165551Z-local-verification.json
 !/experiments/results/state-step-20261209T165551Z-source-verification.json
-/experiments/results/**/*-pid
-/experiments/results/**/*.so
+!/experiments/results/state-step-20261209T165551Z/analysis.json
+!/experiments/results/state-step-20261209T165551Z/artifact-manifest.json
+!/experiments/results/state-step-20261209T165551Z/environment.json
+!/experiments/results/state-step-20261209T165551Z/media-regression-audit.json
+!/experiments/results/state-step-20261209T165551Z/protocol.json
+!/experiments/results/state-step-20261209T165551Z/results.csv
+!/experiments/results/state-step-20261209T165551Z/selection.json
+!/experiments/results/state-step-20261209T165551Z/status.json
+!/experiments/results/state-step-20261209T165551Z/thresholds-ks50.json
+!/experiments/results/state-step-20261209T165551Z/thresholds-vggsound.json
 /cache/
+
 # User-maintained roadmap text and its frozen copies stay local.
 **/DASP_SUMMARY_AND_ROADMAP.md
 **/DASP_ROADMAP_*.md
@@ -60,3 +82,10 @@ __pycache__/
 
 # Native helpers are built locally.
 /experiments/support/*.so
+
+# Generated local diagnostics.
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/

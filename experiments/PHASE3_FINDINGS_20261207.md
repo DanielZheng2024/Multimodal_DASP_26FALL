@@ -1,5 +1,7 @@
 # 第三轮：双模态受损、连续流与跨任务验证
 
+> 2026-12-11主线已精简。下文记录实验完成时的完整归档状态；当前只保留汇总证据，原始预测、历史脚本及完整核验见[固定归档提交](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a)。
+
 日期：2026-12-07（Asia/Shanghai）。Run ID：`ks50-dual-continual-20261206T123608Z`。
 
 **已完成并归档：69项评测、860个条件、822,216条计分实例，328个文件已下载并通过逐文件SHA校验。** 主矩阵54项，另含双损补充5项、数值复跑2项、匹配学习率6项、VGG LN迁移2项。
@@ -8,7 +10,7 @@
 
 ## 协议与恢复
 
-依据新版roadmap第六节执行，冻结计划见[PHASE3_PLAN.md](PHASE3_PLAN.md)。KS50沿用498个开发视频和1,968个既有留出视频；开发seed1、batch64、severity5。每批先预测计分，再无标签更新；标签用于分层划分、离线诊断与计分。既有留出已在早期轮次使用，本轮作为重复确认。VGGSound为309类、每类4个开发和4个互斥确认视频，两组各1,236，固定参数迁移。
+依据新版roadmap第六节执行，冻结计划见[PHASE3_PLAN.md](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/experiments/PHASE3_PLAN.md)。KS50沿用498个开发视频和1,968个既有留出视频；开发seed1、batch64、severity5。每批先预测计分，再无标签更新；标签用于分层划分、离线诊断与计分。既有留出已在早期轮次使用，本轮作为重复确认。VGGSound为309类、每类4个开发和4个互斥确认视频，两组各1,236，固定参数迁移。
 
 关机时已完成16项评测，倒序原版DASP留有18域partial。恢复时核对全部冻结代码、权重、数据清单、素材与阈值，保留完整输出，将中断日志和partial归档后整项重跑。原18域的8,964条预测与重跑结果逐条一致。恢复器只替换冻结控制器的初始化与任务派发，保留选型和评测逻辑；生成代码及差异随恢复记录保存。
 
@@ -179,11 +181,11 @@ VGG阈值仍按同一干净规则独立标定，音频0.296942、视觉0.308996�
 
 正式评测峰值allocated显存14.51GiB，来自PTA。封存时GPU利用率0%，无计算进程。封存目录不再改写，下载校验记录与本文放在目录之外。
 
-- [主矩阵与原始记录](results/ks50-dual-continual-20261206T123608Z/README.md)
+- [主矩阵与原始记录](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/experiments/results/ks50-dual-continual-20261206T123608Z/README.md)
 - [补充分析与配对区间](results/ks50-dual-continual-20261206T123608Z/additional-analysis.json)
 - [最终实验审计](results/ks50-dual-continual-20261206T123608Z/final-audit.json)
 - [本地下载校验](results/ks50-dual-continual-20261206T123608Z-local-verification.json)
-- [运行与恢复说明](RUN_PHASE3.md)
+- [运行与恢复说明](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/experiments/RUN_PHASE3.md)
 
 ## 本轮之后
 

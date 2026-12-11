@@ -2,6 +2,8 @@
 
 更新：2026-12-11。用户授权将最强实验分支和最终方法合并到 `main`；`exp_dual_continual` 的P5及状态步长代码、完整结果和历史已并入主线。37项最终矩阵完成并通过无GPU离线审计。roadmap原文及快照留在本地。
 
+随后按用户要求精简main：只跟踪运行代码和紧凑证据，完整原始归档与研究脚本仍在[清理前固定提交](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a)及下表实验分支。当前main入口见[最终方法](VALIDATED_RESULTS.md)，文件范围见[整理说明](REPOSITORY_LAYOUT.md)。
+
 | 分支 | 代码修改 | 最终结果与用途 |
 | --- | --- | --- |
 | [main](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/main) | 最终 `state_plus` 组合、独立校准LN、VGG批大小阈值/双损态音频LR；公共 `final` 入口与匹配对照；保留旧dual/LN入口 | severity5三种子九双损：KS50 **39.282%**、VGG **17.053%**；相对同轮旧双侧+2.849/+0.827pp |
@@ -26,7 +28,7 @@
 - `codex/roadmap-pilot-20261206` → `exp_dual_continual`；前两轮另分为 `exp_ln_bias_queue` 和 `exp_ln_sets_replay`。
 - 原本地上游 `main` 工作区另保留为 `exp_upstream_reference`（仅本地），用户未跟踪文件留在原目录；用户仓库的 `main` 在独立 `DASP-main` 工作区整理。
 
-各分支保留基线/早期实验的共同提交历史。阅读当前方向从该分支 `docs/BRANCH_RESULT.md` 开始；历史归档内的旧分支名、“未发布”等文字保持原字节，当前发布状态以本索引和根目录状态为准。
+各分支保留基线/早期实验的共同提交历史。实验分支从各自 `docs/BRANCH_RESULT.md` 开始阅读，main从 `docs/VALIDATED_RESULTS.md` 开始；历史归档内的旧分支名、“未发布”等文字保持原字节，当前发布状态以本索引和根目录状态为准。
 
 结果目录不做换行转换。原主线子集清单保留为 `docs/publication-20261207.json`，合并实验分支的完整第三轮清单另存为 `docs/publication-20261207-experiments.json`，两者原字节不变；Token旧归档另见 `docs/experiment-publication.json`。数据媒体、权重及运行时PID未发布。
 

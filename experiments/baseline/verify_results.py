@@ -1,4 +1,4 @@
-"""Verify archived baseline hashes and recompute all reported accuracies (no GPU)."""
+"""Verify retained baseline evidence and recompute reported accuracies (no GPU)."""
 import argparse
 import csv
 import hashlib
@@ -24,18 +24,26 @@ def verify(directory):
     read=lambda name:json.loads((run/name).read_text(encoding='utf-8'))
     hashes=read('artifacts.sha256.json')
     omitted={}
+    retained=None
+    verified=0
+    archive_only=[]
     if run.resolve()==DEFAULT.resolve():
         publication=json.loads((ROOT/'docs/baseline-publication-omissions.json').read_text(encoding='utf-8'))
         assert digest(run/'artifacts.sha256.json')==publication['original_manifest_sha256']
         omitted=publication['omitted_files']
         assert set(omitted)=={'pid'}, 'Only the historical process handle is excluded'
+        retained=json.loads((ROOT/'docs/repository-layout.json').read_text(encoding='utf-8'))['retained_artifacts']
     for name,expected in hashes.items():
         if name in omitted:
             assert omitted[name]['sha256']==expected
             if (run/name).exists():
                 assert (run/name).stat().st_size==omitted[name]['bytes'] and digest(run/name)==expected
             continue
+        if retained is not None and (run/name).relative_to(ROOT).as_posix() not in retained:
+            archive_only.append(name)
+            continue
         if digest(run/name)!=expected:raise ValueError(f'Archive hash mismatch: {name}')
+        verified+=1
     rows=read('results.json');summary=read('summary.json');status=read('status.json')
     assert status['state']=='complete' and len(rows)==28 and len(status['completed'])==8
     expected_conditions={('video','gaussian_noise'),('video','glass_blur'),('video','fog'),
@@ -67,7 +75,7 @@ def verify(directory):
         assert source_hash_matches(ROOT/name,expected),name
         source_matches.append(name)
     for name,expected in provenance['noise_sha256'].items():assert digest(ROOT/name)==expected,name
-    return {'archive_files_verified':len(hashes)-len(omitted),'publication_omissions':omitted,'condition_rows_verified':len(rows),
+    return {'archive_files_verified':verified,'publication_omissions':omitted,'historical_files_at_archive_commit':archive_only,'condition_rows_verified':len(rows),
             'historical_source_files_matched':len(source_matches),'noise_assets_matched':len(provenance['noise_sha256']),
             'historical_wrapper_not_in_publication':'prep/run_dual.py',
             'replacement':'experiments/baseline/audio_overlay.py; GPU replay of new runner not yet performed',

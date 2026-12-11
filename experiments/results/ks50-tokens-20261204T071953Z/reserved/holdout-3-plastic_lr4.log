@@ -1,9 +1,0 @@
-/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
-  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
-2026-12-04 08:14:23,053 load cav-mae finetuned weights from ckpt/cav-mae-ft-ks50.pth
-2026-12-04 08:14:23,053 missing keys: [], unexpected keys: ['module.blocks_u.0.attn.q.weight', 'module.blocks_u.0.attn.q.bias', 'module.blocks_u.0.attn.k.weight', 'module.blocks_u.0.attn.k.bias', 'module.blocks_u.0.attn.v.weight', 'module.blocks_u.0.attn.v.bias']
-2026-12-04 08:14:23,159 #Trainable/total parameters: 1,277,952/165,818,162, Ratio: 0.771% 
-RESULT {"condition": "video_shot_s5", "correct": 1094, "n": 1968}
-RESULT {"condition": "audio_gaussian_s3", "correct": 1518, "n": 1968}
-RESULT {"condition": "clean", "correct": 1620, "n": 1968}
-COMPLETE {"corrupt_mean": 0.6636178861788617, "video_mean": 0.5558943089430894, "audio_mean": 0.7713414634146342, "clean": 0.823170731707317}

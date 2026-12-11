@@ -1,5 +1,0 @@
-{
-  "state": "failed",
-  "jobs": [],
-  "error": "Traceback (most recent call last):\n  File \"/workspace/DASP-roadmap-20261206/experiments/run_phase3_modality_control.py\", line 44, in main\n    if 'failed' in states:raise RuntimeError('Prior controller needs recovery')\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Prior controller needs recovery\n"
-}

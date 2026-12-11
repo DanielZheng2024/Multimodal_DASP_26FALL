@@ -1,8 +1,0 @@
-/workspace/DASP/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
-  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
-JOB_COMPLETE {"phase": "dev", "seed": 1, "variant": "cap_off", "corrupt_mean": 0.6623159303882196, "clean": 0.8192771084337349, "seconds": 37.72998264618218, "peak_MiB": 3823.27880859375}
-JOB_COMPLETE {"phase": "dev", "seed": 1, "variant": "cap_006", "corrupt_mean": 0.6562918340026772, "clean": 0.8192771084337349, "seconds": 35.69526873156428, "peak_MiB": 3821.52880859375}
-JOB_COMPLETE {"phase": "dev", "seed": 1, "variant": "cap_010", "corrupt_mean": 0.6589692101740295, "clean": 0.8192771084337349, "seconds": 33.14727060496807, "peak_MiB": 3821.52880859375}
-JOB_COMPLETE {"phase": "dev", "seed": 1, "variant": "cap_014", "corrupt_mean": 0.6616465863453815, "clean": 0.8192771084337349, "seconds": 33.31994746811688, "peak_MiB": 3821.52880859375}
-SELECTION []
-EXPERIMENT_COMPLETE

@@ -1,5 +1,7 @@
 # 有效方案、代码修改与最终结果
 
+> 2026-12-11主线已精简。下文记录实验完成时的完整归档状态；当前只保留汇总证据，原始预测、历史脚本及完整核验见[固定归档提交](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a)。
+
 2026-12-07 发布。`main` 收录双模态受损的固定双侧适应与 KS50 单损的校准 LN；完整探索见[分支索引](BRANCHES.md)。原始实验为 `ks50-dual-continual-20261206T123608Z`，在发布前完成，全部第三轮共69项、860条件、822,216条计分实例。
 
 ## 最终结果
@@ -62,7 +64,7 @@ python experiments/run_validated.py --recipe ln --dataset vggsound --run-dir log
 ## 结果与发布校验
 
 - [逐条件汇总](../experiments/results/ks50-dual-continual-20261206T123608Z/results.csv)、[完整附加统计](../experiments/results/ks50-dual-continual-20261206T123608Z/additional-analysis.json)、[最终审计](../experiments/results/ks50-dual-continual-20261206T123608Z/final-audit.json)。
-- [KS50双损原始预测](../experiments/results/ks50-dual-continual-20261206T123608Z/pair-audit/)、[匹配LR对照](../experiments/results/ks50-dual-continual-20261206T123608Z/modality-control/)、[VGG LN迁移](../experiments/results/ks50-dual-continual-20261206T123608Z/vgg-ln-transfer/)。
+- [KS50双损原始预测](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/experiments/results/ks50-dual-continual-20261206T123608Z/pair-audit)、[匹配LR对照](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/experiments/results/ks50-dual-continual-20261206T123608Z/modality-control)、[VGG LN迁移](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/experiments/results/ks50-dual-continual-20261206T123608Z/vgg-ln-transfer)。
 - [完整第三轮报告与所有尝试](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/exp_dual_continual/experiments/PHASE3_FINDINGS_20261207.md)。
 - [发布文件SHA及省略清单](publication-20261207.json)、[活动运行源码指纹](validated-runtime.json)、[发布检查记录](publication-validation-20261207.json)。
 

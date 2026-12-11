@@ -1,12 +1,14 @@
 # 状态感知双损步长：多种子确认与强度扩展
 
+> 2026-12-11主线已精简。下文记录实验完成时的完整归档状态；当前只保留汇总证据，原始预测、历史脚本及完整核验见[固定归档提交](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a)。
+
 日期：2026-12-10（Asia/Shanghai）。Run ID：`state-step-20261209T165551Z`。
 
 **37/37项已完成并通过CPU离线总审计：592条件、848,832条计分实例。** 包括6项VGG开发、15项VGG三种子确认、6项KS50三种子回归及10项severity3/4扩展。控制器状态complete、退出码0，无缺项或partial文件。
 
-后台实际运行于北京时间2026-12-10 00:57:27至04:00:43，耗时3小时3分16秒，在原定04:24:37关机前完成。前次只观察到21项，后来用户重启为无GPU模式，本次只读取现有结果、复算统计与归档，没有运行新的模型评测。[早先阶段摘要](../docs/state-progress-20261210.json)作为历史观察保留，当前状态以本报告和[完整审计](results/state-step-20261209T165551Z/analysis.json)为准。
+后台实际运行于北京时间2026-12-10 00:57:27至04:00:43，耗时3小时3分16秒，在原定04:24:37关机前完成。前次只观察到21项，后来用户重启为无GPU模式，本次只读取现有结果、复算统计与归档，没有运行新的模型评测。[早先阶段摘要](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/docs/state-progress-20261210.json)作为历史观察保留，当前状态以本报告和[完整审计](results/state-step-20261209T165551Z/analysis.json)为准。
 
-计划见[冻结协议](STATE_PLAN_20261210.md)，代码见[方法](dasp_state.py)、[评测器](evaluate_state.py)、[控制器](run_state.py)及[运行说明](RUN_STATE.md)。
+计划见[冻结协议](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/experiments/STATE_PLAN_20261210.md)，代码见[方法](dasp_state.py)、[评测器](evaluate_state.py)、[控制器](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/experiments/run_state.py)及[运行说明](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/experiments/RUN_STATE.md)。
 
 ## 核心结论
 
@@ -117,7 +119,7 @@ VGG相对size_plus的额外双损增益在强度3为+0.225pp，[-0.333,0.791]，
 
 方法训练不读取标签；标签仅用于预先数据划分、开发选择和离线计分。真实batch预检覆盖四状态、更新前计分、两侧梯度、干净零更新、双侧独立校准、源LN不变、reset，以及both→single的LR恢复、Adam状态保留和LN校准LR不变。新旧预测/参数逐条兼容性使用确定性内核；正式运行仍沿用原FP16设置，VGG scaler4096、KS65536。
 
-本次[分析器](analyze_state.py)在CPU上复算全部37项任务、开发门槛、逐条计数和配对；13,600批、12,539次计划更新全部匹配，无AMP跳步；437次LN校准最大相对目标误差4.968%；7,920个新方法批次的实际LR及批大小阈值通过核验。64个冻结输入SHA通过，所有同轮同种子方法的干净预测逐条一致。未改动冻结的模型方法、评测器或原始评分记录。
+本次[分析器](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/experiments/analyze_state.py)在CPU上复算全部37项任务、开发门槛、逐条计数和配对；13,600批、12,539次计划更新全部匹配，无AMP跳步；437次LN校准最大相对目标误差4.968%；7,920个新方法批次的实际LR及批大小阈值通过核验。64个冻结输入SHA通过，所有同轮同种子方法的干净预测逐条一致。未改动冻结的模型方法、评测器或原始评分记录。
 
 P5完整结果与新方法/控制器代码在提交`270357b`，早先阶段记录在`2685a28`。本次补充完整原始结果、CPU审计与最终报告；roadmap原文和快照留在本地，发布清单记录省略项。
 

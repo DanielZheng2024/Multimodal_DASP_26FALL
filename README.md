@@ -31,7 +31,6 @@ python experiments/run_validated.py --recipe final --dataset vggsound --run-dir 
 
 ```bash
 python experiments/verify_publication.py
-python experiments/verify_final_publication.py
 python experiments/baseline/verify_results.py
 ```
 
@@ -40,3 +39,5 @@ python experiments/baseline/verify_results.py
 全量六类单损、seed1、每条件重置：KS50 Source60.962% → DASP67.356%；VGGSound40.967% → 47.390%。该全量baseline与上表确认子集分别报告。
 
 本仓库基于 [he4cs/DASP](https://github.com/he4cs/DASP) 的 `f43db39`，保留原作者提交历史、算法默认配置与引用。旧 `dual` / `ln` 入口和[第三轮结果](docs/PHASE3_RESULTS_20261207.md)继续保留。结果来自已完成GPU实验，归档保留原字节；本次合并只进行CPU离线验证，新公共入口未整套GPU重跑。roadmap原文及快照保留本地并加入gitignore，数据与模型权重另行准备。
+
+主线只跟踪运行代码、汇总结果、协议和阈值。逐样本预测、日志、重复源码快照及历史研究脚本保存在[固定归档提交](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a)。原始归档继续留在本地并被忽略；当前离线检查复核汇总计数和运行接口，不声称重新计算了逐样本预测。目录用途、完整证据获取方式及12M行来源见[仓库整理说明](docs/REPOSITORY_LAYOUT.md)。

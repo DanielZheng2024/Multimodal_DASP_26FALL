@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-11",
+  "archive_commit": "c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a",
+  "archive_url": "https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a",
+  "policy": "Only listed summary, protocol and calibration artifacts stay tracked on main. All other original result files remain unchanged locally and at archive_commit; original publication manifests describe their hashes. Research-only scripts and historical plans are available at the same commit.",
+  "retained_artifacts": {
+    "experiments/results/baseline-B-20261201T142133Z/artifacts.sha256.json": {
+      "bytes": 3896,
+      "sha256": "966332e39a84b54e4ff2cc2379ba773f962fb23cba308de3ba08fb26c8435dcc"
+    },
+    "experiments/results/baseline-B-20261201T142133Z/commands.json": {
+      "bytes": 7163,
+      "sha256": "48fc26a79628812f3ac4c9b8d8ab832928639388a0250aa23b039c2bfad0cd81"
+    },
+    "experiments/results/baseline-B-20261201T142133Z/environment.txt": {
+      "bytes": 1342,
+      "sha256": "70f7cd10e4c946cd4bf0b8f0c8e7a90c4c7797bdaf98e5df2b4f321cb54012d9"
+    },
+    "experiments/results/baseline-B-20261201T142133Z/provenance.json": {
+      "bytes": 3441,
+      "sha256": "6ad28adc832bc766bad4ff8b219c4d904333df3c2e26a43ffe6ce07b92be481d"
+    },
+    "experiments/results/baseline-B-20261201T142133Z/results.csv": {
+      "bytes": 2990,
+      "sha256": "4f217179549de6ea2dd1505d9440f73a9f24e11650c2be9447f06f0db44251f1"
+    },
+    "experiments/results/baseline-B-20261201T142133Z/results.json": {
+      "bytes": 8950,
+      "sha256": "45753475e416070242702512f91465c2efabe072822a571e56a52053a72f1eb8"
+    },
+    "experiments/results/baseline-B-20261201T142133Z/status.json": {
+      "bytes": 806,
+      "sha256": "97193483436e518cbfe284d50b1ebb366d605dd1bcc6a62d3f7d65ebd5e3de1b"
+    },
+    "experiments/results/baseline-B-20261201T142133Z/summary.json": {
+      "bytes": 1096,
+      "sha256": "b6259185cea679da28b00b7da626222225d98949035cc7e16effaf75eaa1282c"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z-local-verification.json": {
+      "bytes": 2881,
+      "sha256": "fa98107b6743b982995993561f982571acfe5201cc9ecc87d6a0e86cc39ad4d6"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/additional-analysis.json": {
+      "bytes": 46090,
+      "sha256": "bbd2724f67ee0f0e34b8895fd12863379859c0cd597fc5f842a4d1562808b8a8"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/artifact-manifest.json": {
+      "bytes": 52745,
+      "sha256": "883c9d485db0795b2d1394ea1085d172f063e2edd1c727fd0ad2a8f982033774"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/final-audit.json": {
+      "bytes": 11136,
+      "sha256": "ea636ee3b948e1f82ab85b7e380665f39301ee7dd2c5d044e2750dfc214efa90"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/final-environment.json": {
+      "bytes": 4372,
+      "sha256": "2e2a13c90767bc8f9edc4f62b92e6c6fc5b4e766bfb1fb167316c56f9493b471"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/protocol.json": {
+      "bytes": 434066,
+      "sha256": "1c618360cf1236c48de0b0975e905ccb10b6517e965cc1bee984cd675bb7e87a"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/results.csv": {
+      "bytes": 83982,
+      "sha256": "e1694219a8b6d1b598fc633f02c7dfe5496d2fd7c6f925081ae06941e66c4530"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/summary.json": {
+      "bytes": 36186,
+      "sha256": "5cc848f40d8289d63ee1cbfecae6a0ac104efc93f3f3e6ad7c28469c7ed5b537"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/thresholds-ks50.json": {
+      "bytes": 26850,
+      "sha256": "e3cc0587de3c78df09e274638889160424eb11c037b55b4f0a51ec0718389613"
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z/thresholds-vggsound.json": {
+      "bytes": 72781,
+      "sha256": "6d795ec6c196452112c7731ee9cd7a4520e4ea1dd7f4bd7ee5046f4728e88274"
+    },
+    "experiments/results/p5-unified-20261209T111558Z-local-verification.json": {
+      "bytes": 310,
+      "sha256": "aa501138f0f17824454dfac751469607061c0bd99e5696bf6a2d69fee2523200"
+    },
+    "experiments/results/p5-unified-20261209T111558Z-source-verification.json": {
+      "bytes": 26274,
+      "sha256": "d7f520bc0f11fddb98b2eaa2f21783ebe56813ff3764bcca6be60d2ab2c019e8"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/analysis.json": {
+      "bytes": 64973,
+      "sha256": "406966c72e44b8145dc15a882f47d191a72a2b387716822050defb1d362ad56a"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/artifact-manifest.json": {
+      "bytes": 34017,
+      "sha256": "9362e54d4f7b82765ff452913d8b42605b35cf3373483c621bb8978d2f529cb0"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/entropy-selection.json": {
+      "bytes": 359,
+      "sha256": "d1ca2935f9eb81afbf920b76dec0751e20122987c4082fef04af1042b6b4f550"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/environment.json": {
+      "bytes": 2206,
+      "sha256": "9aea54ca351f4324515e7c3bd00bf62d3c2b50c619db5911f29c4a32135ad9a4"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/final-audit.json": {
+      "bytes": 5288,
+      "sha256": "826d7a6df9ccdb5a24f9e0d1ad78bb992070044af5ba2c963f880a20801c91ae"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/media-regression-audit.json": {
+      "bytes": 203,
+      "sha256": "4ea386a0727c4d2169ab2f80a7585ba0876e6aec83263f4c99e7c84727e89f22"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/protocol.json": {
+      "bytes": 438146,
+      "sha256": "5ee7f8afe313fb8f2aa0c4753dbd619de7d7e43c73b0600bfb5099bf7a0c85cb"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/results.csv": {
+      "bytes": 95924,
+      "sha256": "89393b656c5056603c339470b496b7d1d03295e4a822841215c88d0ebbd0e01f"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/status.json": {
+      "bytes": 23564,
+      "sha256": "2e2c4b1b89ba8291e9ee2412e3f483b5d897c66b7e7265476bfdfb71c22e214c"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/summary.csv": {
+      "bytes": 9989,
+      "sha256": "8c9777e2b618556a7c0b780ccd7a40a4f48c00a73b481220bfac736982c8971b"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/threshold-batch-size-diagnostic.json": {
+      "bytes": 14214,
+      "sha256": "91e02b43caf95588458d3f6903f8db4112fe471b9f4c861b6fa40875691f9c4c"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/thresholds-ks50.json": {
+      "bytes": 26850,
+      "sha256": "e3cc0587de3c78df09e274638889160424eb11c037b55b4f0a51ec0718389613"
+    },
+    "experiments/results/p5-unified-20261209T111558Z/thresholds-vggsound.json": {
+      "bytes": 72781,
+      "sha256": "6d795ec6c196452112c7731ee9cd7a4520e4ea1dd7f4bd7ee5046f4728e88274"
+    },
+    "experiments/results/state-step-20261209T165551Z-local-verification.json": {
+      "bytes": 310,
+      "sha256": "e03bd75d89fb9e37a2de7db4eb058a2ce863593dbd782650c10bb8753a36210a"
+    },
+    "experiments/results/state-step-20261209T165551Z-source-verification.json": {
+      "bytes": 22094,
+      "sha256": "4d5649ae8e093b5e7212136ee645013dea90dd7f2678e351d19e4f1e218c3a6a"
+    },
+    "experiments/results/state-step-20261209T165551Z/analysis.json": {
+      "bytes": 73150,
+      "sha256": "a43d39ff38c7b3a696a4c048ca88aa1fa626f7a979019a0978c40ba86a711b8d"
+    },
+    "experiments/results/state-step-20261209T165551Z/artifact-manifest.json": {
+      "bytes": 25361,
+      "sha256": "efadfe939480e6f2b7526787eb16565e4b163b04f0e15f365868b0bb1f1871cf"
+    },
+    "experiments/results/state-step-20261209T165551Z/environment.json": {
+      "bytes": 641,
+      "sha256": "e16d3d19e0b32d0b331d41fb642443e5e2f9b417fae2e5a72d265dba071b654c"
+    },
+    "experiments/results/state-step-20261209T165551Z/media-regression-audit.json": {
+      "bytes": 266,
+      "sha256": "7834207b1de10a841f13101d994b9a2db67045c2334d8f0efa88cbf4b7d506b7"
+    },
+    "experiments/results/state-step-20261209T165551Z/protocol.json": {
+      "bytes": 438843,
+      "sha256": "00d365c5e222a31cba7369b2b354fba66b45d876f1cd195872bf77c37005beba"
+    },
+    "experiments/results/state-step-20261209T165551Z/results.csv": {
+      "bytes": 96926,
+      "sha256": "9508daca52de6fd056f93470a0efcdd6ddbaff5f21b2ad4d66ad491db6aae9b3"
+    },
+    "experiments/results/state-step-20261209T165551Z/selection.json": {
+      "bytes": 282,
+      "sha256": "9846de79165f9319c643220fdc8344fc1acf95518ff44ef9741db5b10769a169"
+    },
+    "experiments/results/state-step-20261209T165551Z/status.json": {
+      "bytes": 27387,
+      "sha256": "a38a3c7d4427754a347a1e16311ecf36f09f2b0fc6e0482c6b65c0da3c821b6b"
+    },
+    "experiments/results/state-step-20261209T165551Z/thresholds-ks50.json": {
+      "bytes": 26850,
+      "sha256": "e3cc0587de3c78df09e274638889160424eb11c037b55b4f0a51ec0718389613"
+    },
+    "experiments/results/state-step-20261209T165551Z/thresholds-vggsound.json": {
+      "bytes": 72781,
+      "sha256": "6d795ec6c196452112c7731ee9cd7a4520e4ea1dd7f4bd7ee5046f4728e88274"
+    }
+  },
+  "untracked_artifact_groups": {
+    "experiments/results/baseline-B-20261201T142133Z": {
+      "files": 31,
+      "bytes": 96113
+    },
+    "experiments/results/ks50-adaptation-20261201T155139Z": {
+      "files": 35,
+      "bytes": 4409549
+    },
+    "experiments/results/ks50-dual-continual-20261206T123608Z": {
+      "files": 305,
+      "bytes": 59458439
+    },
+    "experiments/results/ks50-dynamics-20261201T161220Z": {
+      "files": 131,
+      "bytes": 19214416
+    },
+    "experiments/results/ks50-fusion-20261202T162912Z": {
+      "files": 66,
+      "bytes": 5577416
+    },
+    "experiments/results/ks50-methods-20261202T154213Z": {
+      "files": 69,
+      "bytes": 6169861
+    },
+    "experiments/results/ks50-pairing-20261202T155915Z": {
+      "files": 109,
+      "bytes": 18125202
+    },
+    "experiments/results/ks50-roadmap-20261206T092642Z-local-verification.json": {
+      "files": 1,
+      "bytes": 338
+    },
+    "experiments/results/ks50-roadmap-20261206T092642Z": {
+      "files": 68,
+      "bytes": 3551376
+    },
+    "experiments/results/ks50-roadmap-next-20261206T110541Z-local-verification.json": {
+      "files": 1,
+      "bytes": 1059
+    },
+    "experiments/results/ks50-roadmap-next-20261206T110541Z": {
+      "files": 135,
+      "bytes": 16917013
+    },
+    "experiments/results/ks50-single-20261130T070138Z": {
+      "files": 13,
+      "bytes": 100385
+    },
+    "experiments/results/ks50-tokens-20261204T071953Z": {
+      "files": 132,
+      "bytes": 34480106
+    },
+    "experiments/results/p5-unified-20261209T111558Z": {
+      "files": 191,
+      "bytes": 62261602
+    },
+    "experiments/results/state-step-20261209T165551Z": {
+      "files": 138,
+      "bytes": 59635109
+    }
+  },
+  "removed_research_files": [
+    "experiments/P5_PLAN_20261209.md",
+    "experiments/P5_SIZE_THRESHOLD_SUPPLEMENT.md",
+    "experiments/P5_VGG_LR_SUPPLEMENT.md",
+    "experiments/PHASE3_PLAN.md",
+    "experiments/ROADMAP_EXECUTION_PLAN.md",
+    "experiments/ROADMAP_FINDINGS_20261206.md",
+    "experiments/ROADMAP_NEXT_FINDINGS_20261206.md",
+    "experiments/ROADMAP_NEXT_PLAN.md",
+    "experiments/RUN_PHASE3.md",
+    "experiments/RUN_PLUS.md",
+    "experiments/RUN_ROADMAP.md",
+    "experiments/RUN_ROADMAP_NEXT.md",
+    "experiments/RUN_STATE.md",
+    "experiments/STATE_PLAN_20261210.md",
+    "experiments/analyze_phase3.py",
+    "experiments/analyze_plus.py",
+    "experiments/analyze_plus_size.py",
+    "experiments/analyze_plus_vgg_lr.py",
+    "experiments/analyze_state.py",
+    "experiments/archive_phase3.py",
+    "experiments/archive_plus.py",
+    "experiments/archive_state.py",
+    "experiments/audit_ks50_next.py",
+    "experiments/audit_phase3.py",
+    "experiments/audit_plus_completion.py",
+    "experiments/calibrate_phase3.py",
+    "experiments/diagnose_candidate_sets.py",
+    "experiments/diagnose_candidate_sets_capture.py",
+    "experiments/diagnose_dual_redundancy.py",
+    "experiments/diagnose_ks50_layer_steps.py",
+    "experiments/diagnose_ks50_roadmap.py",
+    "experiments/diagnose_plus_thresholds.py",
+    "experiments/evaluate_phase3_modality_control.py",
+    "experiments/evaluate_phase3_vgg_ln.py",
+    "experiments/evaluate_plus.py",
+    "experiments/evaluate_plus_size.py",
+    "experiments/evaluate_plus_vgg_lr.py",
+    "experiments/ks50_dynamics.py",
+    "experiments/ks50_mechanisms.py",
+    "experiments/ks50_next.py",
+    "experiments/ks50_roadmap.py",
+    "experiments/ks50_tokens.py",
+    "experiments/prepare_ks50_token_reserved.py",
+    "experiments/resume_phase3.py",
+    "experiments/resume_phase3_numerics.py",
+    "experiments/run_dual_pair_audit.py",
+    "experiments/run_ks50_next.py",
+    "experiments/run_ks50_next_resume.py",
+    "experiments/run_ks50_next_v2.py",
+    "experiments/run_ks50_roadmap.py",
+    "experiments/run_ks50_tokens.py",
+    "experiments/run_phase3.py",
+    "experiments/run_phase3_modality_control.py",
+    "experiments/run_phase3_numeric_repeat.py",
+    "experiments/run_phase3_vgg_ln.py",
+    "experiments/run_plus.py",
+    "experiments/run_plus_size.py",
+    "experiments/run_plus_vgg_lr.py",
+    "experiments/run_state.py",
+    "experiments/smoke_ks50_next.py",
+    "experiments/smoke_ks50_roadmap.py",
+    "experiments/smoke_ks50_tokens.py",
+    "experiments/smoke_phase3.py",
+    "experiments/smoke_phase3_vgg_amp.py",
+    "experiments/smoke_plus.py",
+    "experiments/smoke_state.py",
+    "experiments/summarize_ks50_next.py",
+    "experiments/summarize_ks50_roadmap.py",
+    "experiments/summarize_ks50_tokens.py",
+    "experiments/summarize_phase3.py",
+    "experiments/verify_final_publication.py",
+    "experiments/verify_phase3_archive.py",
+    "docs/BRANCH_RESULT.md",
+    "docs/EXPERIMENTS.md",
+    "docs/HISTORICAL_LINKS.md",
+    "docs/state-progress-20261210.json"
+  ],
+  "before": {
+    "tracked_files": 1653,
+    "tracked_bytes": 319409988,
+    "artifact_files": 1470,
+    "artifact_bytes": 292398746
+  }
+}

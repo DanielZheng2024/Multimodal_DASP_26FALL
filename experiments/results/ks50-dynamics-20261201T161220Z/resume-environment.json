@@ -1,8 +1,0 @@
-{
-  "captured_utc": "2026-12-02T15:13:26.663408+00:00",
-  "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]",
-  "torch": "2.7.0+cu128",
-  "torch_cuda": "12.8",
-  "gpu": "NVIDIA GeForce RTX 4090, GPU-d54af87b-dd29-eb57-6cd7-553080a6acb4, 24564 MiB, 610.57.04",
-  "resumed_scope": "Interrupted full plastic_lr4 evaluation plus post-migration original baseline; no hyperparameter changes"
-}

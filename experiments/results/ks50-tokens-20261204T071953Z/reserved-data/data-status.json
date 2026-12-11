@@ -1,9 +1,0 @@
-{
-  "state": "complete",
-  "expected": 3936,
-  "completed": 3936,
-  "started_utc": "2026-12-04T07:23:56.429473+00:00",
-  "seconds": 26.384801706299186,
-  "bytes": 783539496,
-  "manifest_sha256": "81c59d21026a028f8651d34c45547e982742bbdb3dbf835d00c23412eb6ccc53"
-}

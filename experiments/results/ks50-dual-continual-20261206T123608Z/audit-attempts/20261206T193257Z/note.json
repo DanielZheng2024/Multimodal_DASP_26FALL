@@ -1,6 +1,0 @@
-{
-  "created_utc": "2026-12-06T19:32:57.815293+00:00",
-  "reason": "Stop serial CPU-only image hashing before completion and retry with bounded parallel reads; same SHA algorithm and checks, no evaluation rerun.",
-  "script_sha256": "0cb08187f0ab30ddf33f9745819603fbb928483c6f7560a671d0b9f9fd0e89bd",
-  "final_audit_existed": false
-}

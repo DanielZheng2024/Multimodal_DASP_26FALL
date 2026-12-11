@@ -1,6 +1,0 @@
-{
-  "variant": "dual_lr4",
-  "selected_on_ks50": false,
-  "fallback": "dual_lr4 preregistered if no KS50 dual candidate passes",
-  "vgg_threshold_sha256": "6d795ec6c196452112c7731ee9cd7a4520e4ea1dd7f4bd7ee5046f4728e88274"
-}

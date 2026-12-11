@@ -1,8 +1,0 @@
-{
-  "verified_utc": "2026-12-02T15:14:13.835956+00:00",
-  "server_files_verified": 123,
-  "archive_sha256": "27738721e105f7ce0b026c59348f1203acc5f2ff37e01a109f8d1c150ff468a4",
-  "state": "complete",
-  "gpu_processes_at_completion": [],
-  "prior_local_report_preserved": "local-history\\paused-report-before-resume-20261202"
-}

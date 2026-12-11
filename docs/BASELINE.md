@@ -6,7 +6,7 @@
 
 历史实验目录：[baseline-B-20261201T142133Z](../experiments/results/baseline-B-20261201T142133Z/)。Source不做适应，DASP使用原默认超参数。每项全量、种子1，六种5级单模态损坏等权平均。
 
-2026-12-11合并时按仓库约定将历史进程句柄 `pid` 停止Git跟踪、保留本地；原始哈希清单及所有实验结果保持原字节。[省略记录](baseline-publication-omissions.json)解释这一项差异，离线验证器支持缺少该句柄的全新克隆。
+2026-12-11主线整理后仅保留baseline汇总、清单、环境和来源信息，日志与源码副本留在固定归档提交和本地。`pid` 同样不再跟踪。原始哈希清单及结果字节不变；[当前文件范围](repository-layout.json)和[历史句柄省略记录](baseline-publication-omissions.json)解释差异，离线验证器仅复核保留证据及汇总准确率，支持精简后的全新克隆。
 
 | 条件 | Kinetics50 Source % | Kinetics50 DASP % | VGGSound Source % | VGGSound DASP % |
 |---|---:|---:|---:|---:|

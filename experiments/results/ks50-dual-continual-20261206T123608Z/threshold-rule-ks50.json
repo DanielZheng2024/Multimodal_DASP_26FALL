@@ -1,8 +1,0 @@
-{
-  "rule": "max(clean maximum + 0.05, clean mean + 6 * population std)",
-  "calibration": "clean dev, order seed 1, batch sizes 64 and 32",
-  "validation": "severity 3/4, seed 2 batch64 and seed3 batch32; no threshold retuning",
-  "script_sha256": "46070291f1cf1802d811d480deb622516b0e975977f2985288ceaaac7e5e7d66",
-  "data_sha256": "521a84a238c05739b301a1e388e35f531e78f9f1eeb8b449f5580f974afae4bc",
-  "historical_exposure": "Severity5 redundancy distributions and clean+0.005 failure were observed in the previous round; the rule is frozen before severity3/4 validation."
-}

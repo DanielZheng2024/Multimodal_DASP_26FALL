@@ -1,6 +1,6 @@
 # 最终方法、主线入口与实验结果
 
-2026-12-11：按用户要求，将 `exp_dual_continual` 的最终代码、实验结果与历史合并到main。公共 `final` 配置使用冻结的 `state_plus`，并暴露同轮对照。37项评测已在2026-12-10完成，本次合并只做CPU离线检查。
+2026-12-11：按用户要求，将 `exp_dual_continual` 的最终代码、实验结果与历史合并到main，随后精简主线文件。公共 `final` 配置使用冻结的 `state_plus`，并暴露同轮对照。37项评测已在2026-12-10完成，本次只做CPU离线检查。完整原始归档与研究脚本保存在[固定提交](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/tree/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a)，主线保留汇总及运行所需文件。
 
 ## 最终结果
 
@@ -57,7 +57,7 @@ python experiments/run_validated.py --recipe final --dataset vggsound --run-dir 
 python experiments/run_validated.py --recipe final --dataset vggsound --severity 3 --run-dir logs/final-vgg-s3
 ```
 
-KS50的final矩阵为旧双侧和state_plus；VGG severity5还包括原版DASP、size_plus及匹配无LN。合计severity5为21项，severity3/4为10项，与已完成的31项确认/扩展一致；六项开发及晋级选择留在[原冻结协议](../experiments/STATE_PLAN_20261210.md)，公开入口不重新选型。`--seeds` 可指定其他流顺序，其结果属于新评测。
+KS50的final矩阵为旧双侧和state_plus；VGG severity5还包括原版DASP、size_plus及匹配无LN。合计severity5为21项，severity3/4为10项，与已完成的31项确认/扩展一致；六项开发及晋级选择留在[原冻结协议](https://github.com/DanielZheng2024/Multimodal_DASP_26FALL/blob/c0c330231ed6f58c7c1ddecfdf527fce5b7a2c3a/experiments/STATE_PLAN_20261210.md)，公开入口不重新选型。`--seeds` 可指定其他流顺序，其结果属于新评测。
 
 每项独立进程，目录记录协议、输入SHA、日志及原始预测；`status.json` 的state为complete、各结果complete=true才表示完整结束。历史 `--recipe dual` 和 `--recipe ln` 继续可用，范围与旧成绩见[第三轮主线说明](PHASE3_RESULTS_20261207.md)。
 
@@ -68,11 +68,10 @@ KS50的final矩阵为旧双侧和state_plus；VGG severity5还包括原版DASP�
 - [本次离线验证记录](publication-validation-20261211.json)、[历史主线发布清单](publication-20261207.json)、[合并实验分支第三轮完整清单](publication-20261207-experiments.json)。
 
 ```bash
-python experiments/verify_final_publication.py
 python experiments/verify_publication.py
 python experiments/baseline/verify_results.py
 ```
 
-新检查核对P5/状态步长发布文件SHA、原37项预测与计数、68份运行源码/输入指纹、31项公开矩阵，以及用模型边界替身检查真实公共worker的调度行为。原GPU审计另覆盖13,600批、12,539次计划更新、437次LN校准和7,920批实际LR/阈值；其原始记录不改写。
+当前检查核对45份保留证据的SHA、37项结果CSV与统计报告的计数/均值、62项最终运行文件指纹、31项公开确认/扩展矩阵，以及原dual/LN入口与模型边界替身调度。检查不依赖被忽略的本地原始记录。逐样本完整核验的历史记录仍在[合并时校验](publication-validation-20261211.json)，原GPU审计覆盖13,600批、12,539次计划更新、437次LN校准和7,920批实际LR/阈值。当前汇总检查不替代逐样本或bootstrap重算；见[精简后校验](repository-validation-20261211.json)及[证据范围](REPOSITORY_LAYOUT.md)。
 
 本次未启动GPU或重新跑模型，新公共入口尚未整套GPU重跑；无卡收尾未重新读取外部媒体缓存。roadmap原文和快照已停止跟踪并被gitignore排除，历史提交未改写；发布清单解释原完整归档中的省略项，结果文件保持原字节。

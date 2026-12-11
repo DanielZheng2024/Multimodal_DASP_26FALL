@@ -1,3 +1,0 @@
-{
-  "reason": "Diagnostic asserted one update for every corrupted batch; absolute routing legitimately bypasses a glass-blur batch. Corrected diagnostic to compare actual steps with the routed planned-step count. Numerical policy unchanged at 4096."
-}
