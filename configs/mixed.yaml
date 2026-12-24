@@ -1,0 +1,8 @@
+pairs:
+  GF: [gaussian_noise, fog]
+  TG: [traffic, gaussian_noise]
+streams:
+  sparse: [GF]
+  balanced: [GF, TG]
+tail_probability: 0.05
+count_limits: [11, 9]

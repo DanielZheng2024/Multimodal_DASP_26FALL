@@ -1,0 +1,18 @@
+classes: 50
+directory: Kinetics50
+checkpoint: cav-mae-ft-ks50.pth
+audio: audio_val256_k=50
+video: image_mulframe_val256_k=50
+amp_scale: 65536
+
+# Pairs use [audio, video]. LR values multiply the DASP learning rate.
+thresholds: [0.33173286320448964, 0.3511877727270293]
+single_lr: [1, 4]
+both_lr: [1, 4]
+
+main_seeds:
+  source: [1]
+  dasp: [1]
+  dual: [1, 2, 3]
+  no_ln: [1]
+  batch: [1, 2, 3]

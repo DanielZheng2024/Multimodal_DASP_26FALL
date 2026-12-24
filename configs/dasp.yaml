@@ -1,0 +1,7 @@
+batch_size: 64
+lr: 0.0001
+delta: 0.05
+lambda_kl: 1.0
+lambda_ent:
+  ks50: 0.5
+  vggsound: 0.8
