@@ -1,0 +1,57 @@
+{
+  "complete": true,
+  "commit": "f5a68dc49051739b086d75c40494ce2d2daa74d2",
+  "verified_runs": 60,
+  "original_csv_exact": 33,
+  "original_csv_rows": 44,
+  "instrumented_exact": 44,
+  "input_files": 7178,
+  "unique_scored_clips": 2560,
+  "unique_scored_videos": 2556,
+  "unique_clean_reference_clips": 1029,
+  "unique_clean_reference_videos": 1024,
+  "shared_videos_across_different_splits_only": 5,
+  "paired_split_checks": {
+    "sparse_GF": {
+      "test_clips": 1024,
+      "test_videos": 1020,
+      "reference_clips": 1024,
+      "reference_videos": 1019,
+      "shared_videos": 0
+    },
+    "balanced_GF": {
+      "test_clips": 1536,
+      "test_videos": 1536,
+      "reference_clips": 1024,
+      "reference_videos": 1019,
+      "shared_videos": 0
+    },
+    "balanced_TG": {
+      "test_clips": 1536,
+      "test_videos": 1536,
+      "reference_clips": 1024,
+      "reference_videos": 1019,
+      "shared_videos": 0
+    }
+  },
+  "all_orders_use_shared_frozen_inputs": true,
+  "oracle_restricted_to_both_route": true,
+  "metrics": {
+    "replay_jobs": 12,
+    "replay_instances": 16384,
+    "instances": 83968,
+    "batches": 1312,
+    "steps": 1040,
+    "overflows": 0,
+    "masks_checked": 67584,
+    "flagged_batches_checked": 864,
+    "order_jobs": 24,
+    "order_instances": 32768,
+    "baseline_jobs": 12,
+    "baseline_instances": 16384,
+    "oracle_jobs": 6,
+    "oracle_instances": 9216,
+    "sensitivity_jobs": 6,
+    "sensitivity_instances": 9216
+  }
+}

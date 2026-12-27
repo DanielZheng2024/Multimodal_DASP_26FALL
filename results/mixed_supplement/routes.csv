@@ -1,0 +1,13 @@
+condition,order,batches,original_both,promoted,final_both,audio_only,video_only,bypass,steps,raw_marked,actual_selected
+sparse_GF,all_orders,48,0,48,48,0,0,0,48,998,998
+sparse_GF,1,16,0,16,16,0,0,0,16,336,336
+sparse_GF,2,16,0,16,16,0,0,0,16,337,337
+sparse_GF,3,16,0,16,16,0,0,0,16,325,325
+balanced_GF,all_orders,72,8,64,72,0,0,0,72,3403,3403
+balanced_GF,1,24,2,22,24,0,0,0,24,1131,1131
+balanced_GF,2,24,3,21,24,0,0,0,24,1136,1136
+balanced_GF,3,24,3,21,24,0,0,0,24,1136,1136
+balanced_TG,all_orders,72,72,0,72,0,0,0,72,3425,3425
+balanced_TG,1,24,24,0,24,0,0,0,24,1146,1146
+balanced_TG,2,24,24,0,24,0,0,0,24,1141,1141
+balanced_TG,3,24,24,0,24,0,0,0,24,1138,1138

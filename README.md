@@ -96,6 +96,8 @@ python evaluate.py --dataset vggsound --protocol mixed --table
 
 结果默认保存至 `outputs/`。更多参数见 `python evaluate.py --help`。
 
+VGGSound 混合批次补充实验见[复现与消融结果](results/mixed_supplement/README.md)和[运行与校验步骤](experiments/mixed/README.md)，包含三种输入顺序、Source 和 DASP 对照、Oracle 掩码与检测阈值消融。
+
 ## Acknowledgements
 
 本项目基于 [he4cs/DASP](https://github.com/he4cs/DASP/tree/f43db39) 实现。
